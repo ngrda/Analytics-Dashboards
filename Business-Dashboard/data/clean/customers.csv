@@ -1,0 +1,2201 @@
+customer_id,name,city,email,signup_date,acquisition_channel,segment
+780,Roberto Aguilar,Tijuana,roberto.aguilar780@mail.com,2025-06-23,Organic,Returning
+390,Francisco Gomez,Queretaro,francisco.gomez390@mail.com,2025-03-08,Referral,Returning
+511,Sergio Flores,Tijuana,sergio.flores511@mail.com,2024-08-29,Not specified,New
+1554,Gabriela Torres,Guadalajara,gabriela.torres1554@mail.com,2025-07-14,Organic,Returning
+1173,Mariana Gomez,Puebla,mariana.gomez1173@mail.com,2024-10-02,Email Marketing,New
+1205,Sofia Sanchez,Queretaro,sofia.sanchez1205@mail.com,2024-10-05,Not specified,VIP
+2058,Sergio Gutierrez,Leon,sergio.gutierrez2058@mail.com,2024-11-29,Referral,Returning
+1961,Carlos Vasquez,Tijuana,carlos.vasquez1961@mail.com,2024-08-04,Marketplace Ads,VIP
+616,Luis Castillo,Puebla,luis.castillo616@mail.com,2025-02-25,Email Marketing,New
+762,Patricia Mendoza,Merida,patricia.mendoza762@mail.com,2024-11-15,Marketplace Ads,Returning
+2086,Javier Torres,Guadalajara,javier.torres2086@mail.com,2025-09-02,Organic,Returning
+1905,Isabella Diaz,Merida,isabella.diaz1905@mail.com,2025-11-01,Organic,VIP
+769,Luis Gonzalez,Leon,luis.gonzalez769@mail.com,2024-01-14,Marketplace Ads,Returning
+7,Andrea Lopez,Puebla,andrea.lopez7@mail.com,2025-07-05,Referral,Returning
+1040,Juan Perez,Puebla,juan.perez1040@mail.com,2025-05-18,Social Media,New
+121,Diego Garcia,Cancun,diego.garcia121@mail.com,2025-03-24,Social Media,New
+1129,Fernando Vargas,Monterrey,fernando.vargas1129@mail.com,2024-07-27,Marketplace Ads,New
+259,Sergio Vargas,Mexico City,sergio.vargas259@mail.com,2024-10-29,Referral,Inactive
+841,Gabriela Lopez,Mexico City,gabriela.lopez841@mail.com,2024-01-22,Organic,New
+127,Monica Ramos,Monterrey,monica.ramos127@mail.com,2024-02-26,Social Media,Returning
+1168,Sergio Cruz,Queretaro,Not specified,2024-12-11,Social Media,New
+469,Valentina Medina,Monterrey,valentina.medina469@mail.com,2024-02-12,Referral,Returning
+1916,Natalia Vasquez,Leon,natalia.vasquez1916@mail.com,2025-01-24,Email Marketing,Inactive
+1045,Manuel Ortiz,Puebla,manuel.ortiz1045@mail.com,2024-04-19,Social Media,VIP
+973,Sofia Martinez,Guadalajara,sofia.martinez973@mail.com,2024-10-09,Email Marketing,New
+1988,Jorge Chavez,Leon,jorge.chavez1988@mail.com,2025-12-18,Social Media,Returning
+1907,JORGE CHAVEZ,Queretaro,jorge.chavez1907@mail.com,2024-09-04,Referral,Returning
+1001,Eduardo Cruz,Leon,eduardo.cruz1001@mail.com,2025-04-19,Referral,New
+1197,Raul Chavez,Tijuana,raul.chavez1197@mail.com,2025-08-09,Organic,VIP
+621,Francisco Rodriguez,Mexico City,francisco.rodriguez621@mail.com,2024-07-25,Google Ads,Returning
+1267,Raul Chavez,Cancun,raul.chavez1267@mail.com,2024-01-18,Social Media,New
+550,Carlos Medina,Toluca,carlos.medina550@mail.com,2025-10-07,Social Media,VIP
+2020,Carlos Castillo,Merida,carlos.castillo2020@mail.com,2024-09-04,Social Media,VIP
+242,PAULA SANCHEZ,Tijuana,PAULA.SANCHEZ242@MAIL.COM,2025-05-17,Google Ads,New
+727,Valentina Jimenez,Tijuana,valentina.jimenez727@mail.com,2024-07-23,Organic,New
+336,Maria Garcia,Tijuana,maria.garcia336@mail.com,2024-11-29,Referral,Returning
+1403,Alejandro Medina,Leon,Not specified,2024-03-05,Social Media,Inactive
+1028,Sergio Ramos,Leon,sergio.ramos1028@mail.com,2025-07-22,Referral,Returning
+672,Roberto Gonzalez,Toluca,roberto.gonzalez672@mail.com,2025-02-16,Organic,Returning
+2182,Patricia Gutierrez,Tijuana,patricia.gutierrez2182@mail.com,2024-08-07,Marketplace Ads,Returning
+1430,Fernando Diaz,Puebla,fernando.diaz1430@mail.com,2024-12-04,Referral,VIP
+903,Luis Garcia,Tijuana,luis.garcia903@mail.com,2025-04-26,Organic,New
+526,Daniela Jimenez,Tijuana,daniela.jimenez526@mail.com,2024-09-26,Email Marketing,VIP
+637,Patricia Vargas,Mexico City,patricia.vargas637@mail.com,2025-10-21,Marketplace Ads,Inactive
+814,Alejandro Morales,Toluca,alejandro.morales814@mail.com,2024-02-29,Email Marketing,Inactive
+2176,Daniela Cruz,Toluca,daniela.cruz2176@mail.com,2025-09-05,Referral,VIP
+1795,Eduardo Vargas,Monterrey,Not specified,2025-05-27,Organic,New
+1196,Pedro Rivera,Cancun,pedro.rivera1196@mail.com,2024-10-23,Referral,Returning
+445,Ana Vasquez,Guadalajara,ana.vasquez445@mail.com,2024-06-23,Email Marketing,New
+1284,Pedro Vargas,Queretaro,PEDRO.VARGAS1284@MAIL.COM,2024-04-26,Email Marketing,Returning
+66,Francisco Ortiz,Merida,francisco.ortiz66@mail.com,2025-07-10,Organic,Returning
+2049,Ana Martinez,Not specified,ana.martinez2049@mail.com,2024-10-08,Social Media,VIP
+570,Ricardo Martinez,Guadalajara,ricardo.martinez570@mail.com,2024-10-19,Google Ads,New
+404,Andrea Aguilar,Mexico City,andrea.aguilar404@mail.com,2024-11-02,Email Marketing,Returning
+822,Francisco Jimenez,Tijuana,francisco.jimenez822@mail.com,2024-12-26,Email Marketing,Returning
+1366,Fernando Torres,Merida,fernando.torres1366@mail.com,2024-01-22,Social Media,Returning
+986,JORGE GARCIA,Queretaro,jorge.garcia986@mail.com,2025-07-04,Social Media,VIP
+1683,Maria Martinez,Merida,maria.martinez1683@mail.com,2024-01-03,Organic,Returning
+1844,Miguel Chavez,Monterrey,miguel.chavez1844@mail.com,2025-12-07,Email Marketing,Returning
+2022,JUAN PEREZ,Queretaro,juan.perez2022@mail.com,2025-03-27,Email Marketing,New
+1142,Valentina Ramos,Guadalajara,valentina.ramos1142@mail.com,2024-01-18,Organic,New
+1118,Francisco Lopez,Guadalajara,francisco.lopez1118@mail.com,2025-12-05,Referral,Returning
+1966,Diego Chavez,Queretaro,diego.chavez1966@mail.com,2025-05-30,Google Ads,New
+304,Pedro Lopez,Puebla,pedro.lopez304@mail.com,2024-09-15,Google Ads,New
+2154,Paula Rivera,Merida,Not specified,2025-01-09,Organic,New
+1074,Monica Martinez,Monterrey,monica.martinez1074@mail.com,2024-02-10,Referral,New
+298,JORGE ORTIZ,Guadalajara,jorge.ortiz298@mail.com,2024-08-06,Marketplace Ads,Returning
+1119,Paula Castillo,Leon,paula.castillo1119@mail.com,2025-01-07,Google Ads,Returning
+786,Valentina Medina,Toluca,Not specified,2025-09-19,Marketplace Ads,Returning
+2025,Carlos Garcia,Guadalajara,carlos.garcia2025@mail.com,2025-01-26,Marketplace Ads,Returning
+1546,Eduardo Ramirez,Tijuana,Not specified,2025-06-10,Marketplace Ads,Returning
+2024,Monica Jimenez,Cancun,monica.jimenez2024@mail.com,2024-05-24,Organic,Inactive
+1368,Valentina Vargas,Not specified,Not specified,2024-11-11,Referral,VIP
+1350,Ricardo Ramirez,Guadalajara,ricardo.ramirez1350@mail.com,2024-03-31,Email Marketing,VIP
+2019,JUAN JIMENEZ,Puebla,juan.jimenez2019@mail.com,2024-03-07,Referral,VIP
+725,SERGIO RIVERA,Tijuana,sergio.rivera725@mail.com,2024-09-26,Not specified,New
+580,JAVIER JIMENEZ,Queretaro,javier.jimenez580@mail.com,2025-12-27,Referral,New
+855,Monica Vasquez,Mexico City,monica.vasquez855@mail.com,2024-10-08,Referral,VIP
+1774,Paula Medina,Leon,paula.medina1774@mail.com,2024-02-29,Marketplace Ads,Returning
+2158,Patricia Ortiz,Cancun,patricia.ortiz2158@mail.com,2025-02-15,Not specified,Returning
+1081,Daniela Reyes,Puebla,daniela.reyes1081@mail.com,2025-03-13,Marketplace Ads,Inactive
+978,Not specified,Cancun,Not specified,2025-07-24,Social Media,Returning
+1547,ANDREA RAMIREZ,Not specified,andrea.ramirez1547@mail.com,2025-11-04,Email Marketing,Inactive
+1124,Patricia Ortiz,Leon,patricia.ortiz1124@mail.com,2024-12-06,Social Media,Returning
+714,Juan Chavez,Toluca,juan.chavez714@mail.com,2025-02-09,Organic,Returning
+949,Laura Ortiz,Monterrey,laura.ortiz949@mail.com,2024-11-10,Organic,Returning
+415,Raul Lopez,Tijuana,raul.lopez415@mail.com,2024-04-19,Referral,Returning
+1116,Javier Castillo,Tijuana,javier.castillo1116@mail.com,2025-11-11,Google Ads,Returning
+1061,Victoria Mendoza,Leon,victoria.mendoza1061@mail.com,2024-04-04,Social Media,New
+761,Isabella Vargas,Puebla,ISABELLA.VARGAS761@MAIL.COM,2024-03-17,Organic,New
+1914,Juan Garcia,Leon,juan.garcia1914@mail.com,2024-01-21,Google Ads,VIP
+293,Lucia Ramirez,Monterrey,lucia.ramirez293@mail.com,2024-01-06,Referral,Returning
+433,Daniela Flores,Guadalajara,daniela.flores433@mail.com,2025-02-04,Organic,VIP
+237,Sergio Aguilar,Puebla,sergio.aguilar237@mail.com,2024-04-16,Organic,New
+1163,Patricia Flores,Monterrey,patricia.flores1163@mail.com,2025-08-31,Email Marketing,Returning
+57,Andres Diaz,Puebla,andres.diaz57@mail.com,2024-09-29,Google Ads,New
+170,Jose Garcia,Tijuana,jose.garcia170@mail.com,2025-06-26,Marketplace Ads,New
+1569,CAMILA RIVERA,Tijuana,camila.rivera1569@mail.com,2024-04-21,Email Marketing,New
+481,VALENTINA MENDOZA,Monterrey,valentina.mendoza481@mail.com,2024-11-19,Marketplace Ads,VIP
+655,Gabriela Lopez,Puebla,gabriela.lopez655@mail.com,2024-08-18,Marketplace Ads,Returning
+1898,Not specified,Cancun,juan.gutierrez1898@mail.com,2024-03-08,Email Marketing,Returning
+847,Natalia Mendoza,Guadalajara,natalia.mendoza847@mail.com,2025-08-14,Social Media,Returning
+1419,Valentina Rodriguez,Mexico City,valentina.rodriguez1419@mail.com,2024-01-19,Referral,New
+1612,PATRICIA RIVERA,Mexico City,PATRICIA.RIVERA1612@MAIL.COM,2025-07-13,Organic,New
+1125,Raul Sanchez,Cancun,raul.sanchez1125@mail.com,2024-09-28,Referral,VIP
+1481,Daniela Ramos,Cancun,daniela.ramos1481@mail.com,2025-08-27,Referral,New
+1733,Victoria Martinez,Toluca,victoria.martinez1733@mail.com,2024-05-11,Google Ads,Returning
+112,Carmen Garcia,Monterrey,carmen.garcia112@mail.com,2025-09-15,Email Marketing,Returning
+1454,Victoria Gomez,Puebla,victoria.gomez1454@mail.com,2025-04-10,Google Ads,New
+196,Victoria Ortiz,Cancun,victoria.ortiz196@mail.com,2025-07-10,Referral,Returning
+1849,Not specified,Queretaro,natalia.rivera1849@mail.com,2025-08-16,Email Marketing,VIP
+243,Jose Perez,Queretaro,jose.perez243@mail.com,2025-04-29,Social Media,New
+1819,Lucia Perez,Puebla,lucia.perez1819@mail.com,2024-03-22,Social Media,Inactive
+829,Roberto Flores,Monterrey,roberto.flores829@mail.com,2024-08-03,Organic,Returning
+944,Javier Reyes,Monterrey,javier.reyes944@mail.com,2024-04-07,Marketplace Ads,Returning
+1598,Elena Diaz,Leon,elena.diaz1598@mail.com,2025-02-20,Marketplace Ads,Returning
+1447,Patricia Aguilar,Mexico City,patricia.aguilar1447@mail.com,2024-06-16,Marketplace Ads,VIP
+1489,Raul Perez,Toluca,raul.perez1489@mail.com,2024-10-28,Organic,Returning
+109,Ricardo Rodriguez,Merida,ricardo.rodriguez109@mail.com,2024-04-15,Marketplace Ads,VIP
+1184,Andres Morales,Tijuana,andres.morales1184@mail.com,2024-08-19,Social Media,VIP
+1484,Fernando Mendoza,Mexico City,fernando.mendoza1484@mail.com,2024-01-11,Email Marketing,New
+1658,Carmen Vargas,Merida,carmen.vargas1658@mail.com,2025-10-17,Not specified,Returning
+1335,Manuel Rodriguez,Mexico City,manuel.rodriguez1335@mail.com,2025-03-16,Organic,Returning
+2191,Carmen Castro,Mexico City,carmen.castro2191@mail.com,2025-07-23,Email Marketing,New
+1608,Not specified,Monterrey,laura.castro1608@mail.com,2025-03-30,Organic,Inactive
+1046,RAUL GONZALEZ,Merida,raul.gonzalez1046@mail.com,2024-07-14,Organic,Returning
+1422,Jorge Chavez,Toluca,jorge.chavez1422@mail.com,2024-08-30,Marketplace Ads,Inactive
+620,Valentina Perez,Toluca,valentina.perez620@mail.com,2025-12-14,Social Media,VIP
+1292,ALEJANDRO DIAZ,Toluca,alejandro.diaz1292@mail.com,2024-06-30,Organic,New
+886,Ricardo Diaz,Queretaro,ricardo.diaz886@mail.com,2024-01-25,Email Marketing,New
+1383,Alejandro Gomez,Guadalajara,alejandro.gomez1383@mail.com,2024-08-17,Google Ads,VIP
+2060,Isabella Torres,Merida,isabella.torres2060@mail.com,2025-08-30,Organic,Returning
+858,Diego Morales,Merida,diego.morales858@mail.com,2024-02-23,Google Ads,Returning
+853,Natalia Reyes,Leon,natalia.reyes853@mail.com,2024-12-04,Marketplace Ads,Returning
+1416,Valentina Gomez,Toluca,valentina.gomez1416@mail.com,2025-11-10,Organic,New
+1471,Elena Vasquez,Mexico City,elena.vasquez1471@mail.com,2025-07-20,Marketplace Ads,New
+1437,Gabriela Gutierrez,Leon,gabriela.gutierrez1437@mail.com,2025-07-22,Organic,Inactive
+487,Daniela Gutierrez,Monterrey,daniela.gutierrez487@mail.com,2025-09-19,Google Ads,Returning
+1924,Gabriela Garcia,Toluca,gabriela.garcia1924@mail.com,2024-08-02,Referral,New
+680,Not specified,Puebla,maria.hernandez680@mail.com,2025-06-10,Google Ads,Returning
+1648,Elena Jimenez,Mexico City,elena.jimenez1648@mail.com,2024-06-01,Organic,Returning
+135,Natalia Rodriguez,Cancun,natalia.rodriguez135@mail.com,2025-01-06,Email Marketing,New
+206,Not specified,Queretaro,carlos.hernandez206@mail.com,2025-10-18,Marketplace Ads,New
+1657,Maria Ortiz,Queretaro,maria.ortiz1657@mail.com,2024-06-24,Organic,Returning
+1866,Sofia Mendoza,Leon,sofia.mendoza1866@mail.com,2024-06-08,Marketplace Ads,New
+496,Jorge Flores,Toluca,jorge.flores496@mail.com,2024-02-02,Not specified,VIP
+629,Not specified,Puebla,isabella.aguilar629@mail.com,2025-01-25,Not specified,New
+1060,Jose Ramirez,Tijuana,jose.ramirez1060@mail.com,2024-04-10,Organic,Returning
+276,Manuel Aguilar,Leon,manuel.aguilar276@mail.com,2025-01-23,Referral,Returning
+1404,Manuel Castro,Not specified,manuel.castro1404@mail.com,2024-11-23,Organic,Returning
+675,Ana Martinez,Toluca,ana.martinez675@mail.com,2024-01-11,Organic,Returning
+407,Carmen Cruz,Leon,carmen.cruz407@mail.com,2024-06-06,Google Ads,New
+202,Victoria Ramirez,Queretaro,Not specified,2024-05-13,Not specified,VIP
+422,Roberto Medina,Tijuana,roberto.medina422@mail.com,2025-11-17,Google Ads,New
+1266,Fernando Gomez,Cancun,fernando.gomez1266@mail.com,2025-01-10,Referral,Returning
+2009,Eduardo Gomez,Tijuana,eduardo.gomez2009@mail.com,2024-05-30,Marketplace Ads,Returning
+1308,Maria Medina,Queretaro,maria.medina1308@mail.com,2025-05-16,Organic,New
+2033,Lucia Gomez,Queretaro,lucia.gomez2033@mail.com,2025-02-02,Referral,Returning
+927,Luis Castro,Merida,luis.castro927@mail.com,2025-01-04,Organic,Returning
+916,Laura Jimenez,Puebla,laura.jimenez916@mail.com,2025-10-12,Email Marketing,VIP
+305,Monica Martinez,Guadalajara,monica.martinez305@mail.com,2025-08-17,Organic,Inactive
+554,DIEGO DIAZ,Mexico City,diego.diaz554@mail.com,2025-10-18,Google Ads,Inactive
+703,Diego Torres,Monterrey,diego.torres703@mail.com,2025-12-09,Referral,Returning
+1725,Fernando Martinez,Not specified,fernando.martinez1725@mail.com,2025-12-26,Referral,Returning
+2178,Javier Ramos,Cancun,javier.ramos2178@mail.com,2025-09-01,Google Ads,VIP
+593,Manuel Castillo,Leon,manuel.castillo593@mail.com,2024-12-05,Email Marketing,Returning
+2052,Mariana Castillo,Queretaro,mariana.castillo2052@mail.com,2024-03-05,Social Media,Returning
+538,Francisco Chavez,Merida,francisco.chavez538@mail.com,2024-07-10,Not specified,New
+1838,Natalia Cruz,Guadalajara,natalia.cruz1838@mail.com,2025-03-30,Not specified,New
+651,Lucia Aguilar,Queretaro,lucia.aguilar651@mail.com,2024-04-24,Social Media,New
+195,Eduardo Castillo,Leon,eduardo.castillo195@mail.com,2025-08-01,Social Media,VIP
+794,Sergio Hernandez,Tijuana,sergio.hernandez794@mail.com,2025-10-14,Email Marketing,Returning
+1852,Gabriela Rodriguez,Leon,gabriela.rodriguez1852@mail.com,2025-03-04,Social Media,New
+702,Daniela Lopez,Cancun,daniela.lopez702@mail.com,2024-01-10,Social Media,Returning
+1644,Gabriela Ramos,Leon,gabriela.ramos1644@mail.com,2024-10-01,Google Ads,New
+983,Patricia Hernandez,Guadalajara,patricia.hernandez983@mail.com,2024-11-24,Email Marketing,Returning
+18,Ricardo Aguilar,Queretaro,ricardo.aguilar18@mail.com,2025-07-23,Marketplace Ads,Returning
+820,Carmen Martinez,Puebla,carmen.martinez820@mail.com,2025-08-11,Marketplace Ads,Returning
+852,Maria Torres,Queretaro,maria.torres852@mail.com,2025-11-23,Referral,Returning
+342,Gabriela Diaz,Cancun,gabriela.diaz342@mail.com,2024-03-14,Social Media,New
+997,Sofia Vasquez,Puebla,sofia.vasquez997@mail.com,2024-01-04,Email Marketing,New
+1519,Maria Ramos,Merida,maria.ramos1519@mail.com,2025-03-16,Social Media,Returning
+2066,Victoria Vargas,Not specified,victoria.vargas2066@mail.com,2024-05-07,Email Marketing,New
+662,Manuel Ramirez,Guadalajara,manuel.ramirez662@mail.com,2024-07-04,Organic,Returning
+1526,Maria Gutierrez,Toluca,maria.gutierrez1526@mail.com,2024-10-11,Email Marketing,Returning
+1922,Andres Ramirez,Cancun,andres.ramirez1922@mail.com,2025-08-03,Social Media,Returning
+558,Paula Jimenez,Toluca,paula.jimenez558@mail.com,2024-03-02,Referral,New
+1653,Pedro Mendoza,Tijuana,PEDRO.MENDOZA1653@MAIL.COM,2024-11-18,Marketplace Ads,New
+1209,Francisco Cruz,Tijuana,francisco.cruz1209@mail.com,2025-04-04,Google Ads,Returning
+1319,Isabella Vargas,Monterrey,isabella.vargas1319@mail.com,2024-02-01,Google Ads,VIP
+1513,Jose Jimenez,Cancun,jose.jimenez1513@mail.com,2024-06-19,Social Media,Returning
+103,Ana Aguilar,Merida,ana.aguilar103@mail.com,2024-04-06,Email Marketing,Returning
+987,JUAN PEREZ,Monterrey,Not specified,2025-12-30,Referral,New
+486,Manuel Hernandez,Mexico City,manuel.hernandez486@mail.com,2024-04-08,Social Media,Inactive
+971,Carlos Aguilar,Leon,carlos.aguilar971@mail.com,2024-04-17,Email Marketing,New
+1232,Manuel Gonzalez,Merida,manuel.gonzalez1232@mail.com,2025-08-12,Google Ads,Returning
+166,Manuel Mendoza,Puebla,manuel.mendoza166@mail.com,2025-02-27,Social Media,Returning
+1164,Ricardo Chavez,Mexico City,ricardo.chavez1164@mail.com,2025-01-19,Email Marketing,Returning
+485,Paula Lopez,Guadalajara,Not specified,2024-04-24,Social Media,New
+803,Lucia Ortiz,Leon,lucia.ortiz803@mail.com,2025-09-22,Referral,Returning
+1139,Valentina Gutierrez,Guadalajara,valentina.gutierrez1139@mail.com,2024-11-14,Email Marketing,VIP
+1172,LUCIA CRUZ,Cancun,lucia.cruz1172@mail.com,2025-11-08,Referral,VIP
+573,Jose Ramirez,Cancun,jose.ramirez573@mail.com,2024-09-09,Email Marketing,Returning
+1177,Luis Lopez,Cancun,luis.lopez1177@mail.com,2024-06-23,Email Marketing,Returning
+1798,Gabriela Gutierrez,Queretaro,gabriela.gutierrez1798@mail.com,2025-02-03,Google Ads,Returning
+368,Daniela Ortiz,Cancun,daniela.ortiz368@mail.com,2024-06-07,Social Media,New
+1624,Carlos Torres,Mexico City,carlos.torres1624@mail.com,2025-03-28,Organic,Inactive
+2187,Mariana Perez,Toluca,mariana.perez2187@mail.com,2025-04-03,Social Media,New
+731,Eduardo Morales,Monterrey,eduardo.morales731@mail.com,2025-03-23,Referral,Inactive
+896,Jorge Lopez,Guadalajara,jorge.lopez896@mail.com,2024-08-04,Social Media,Returning
+1273,Laura Rodriguez,Guadalajara,LAURA.RODRIGUEZ1273@MAIL.COM,2025-06-10,Social Media,New
+583,Jorge Chavez,Toluca,jorge.chavez583@mail.com,2024-01-03,Organic,Returning
+108,Andres Rivera,Cancun,andres.rivera108@mail.com,2025-04-17,Referral,VIP
+1618,Daniela Mendoza,Monterrey,daniela.mendoza1618@mail.com,2024-02-28,Organic,VIP
+1863,Jose Chavez,Puebla,jose.chavez1863@mail.com,2024-10-02,Google Ads,New
+281,MARIA MEDINA,Cancun,maria.medina281@mail.com,2025-10-14,Referral,VIP
+2093,Not specified,Cancun,pedro.cruz2093@mail.com,2024-05-12,Referral,Inactive
+1912,PATRICIA PEREZ,Guadalajara,Not specified,2024-06-02,Referral,Returning
+734,Andres Vargas,Mexico City,andres.vargas734@mail.com,2024-01-17,Referral,VIP
+76,Jorge Vasquez,Toluca,jorge.vasquez76@mail.com,2024-10-06,Google Ads,New
+1088,Luis Chavez,Tijuana,luis.chavez1088@mail.com,2025-02-17,Google Ads,New
+1331,Carmen Gutierrez,Mexico City,carmen.gutierrez1331@mail.com,2024-10-09,Organic,VIP
+1564,Lucia Diaz,Puebla,LUCIA.DIAZ1564@MAIL.COM,2024-09-21,Referral,Returning
+1893,MANUEL GUTIERREZ,Queretaro,manuel.gutierrez1893@mail.com,2025-06-01,Organic,Inactive
+1038,Camila Cruz,Queretaro,Not specified,2025-10-22,Marketplace Ads,Returning
+1457,Roberto Mendoza,Merida,roberto.mendoza1457@mail.com,2024-11-16,Google Ads,VIP
+429,Sofia Vargas,Monterrey,sofia.vargas429@mail.com,2024-08-29,Organic,New
+1247,Carmen Rodriguez,Mexico City,carmen.rodriguez1247@mail.com,2025-06-16,Google Ads,Returning
+443,Jorge Ramos,Not specified,jorge.ramos443@mail.com,2025-04-05,Social Media,New
+286,Roberto Diaz,Puebla,roberto.diaz286@mail.com,2024-12-17,Referral,Returning
+48,Sergio Gonzalez,Not specified,sergio.gonzalez48@mail.com,2024-12-14,Referral,VIP
+1018,PEDRO GARCIA,Puebla,pedro.garcia1018@mail.com,2025-07-09,Email Marketing,Inactive
+574,Sofia Rivera,Monterrey,sofia.rivera574@mail.com,2025-07-04,Organic,Inactive
+440,Mariana Castro,Guadalajara,mariana.castro440@mail.com,2024-01-04,Organic,Inactive
+1145,Laura Gomez,Queretaro,laura.gomez1145@mail.com,2025-08-13,Google Ads,VIP
+926,Sofia Gutierrez,Puebla,sofia.gutierrez926@mail.com,2025-03-24,Google Ads,New
+561,CARMEN MARTINEZ,Monterrey,carmen.martinez561@mail.com,2025-04-01,Social Media,Returning
+779,Lucia Vargas,Cancun,lucia.vargas779@mail.com,2024-07-23,Referral,New
+1722,JAVIER HERNANDEZ,Tijuana,javier.hernandez1722@mail.com,2024-09-08,Google Ads,Returning
+88,Sergio Vargas,Monterrey,sergio.vargas88@mail.com,2025-04-30,Social Media,New
+77,Andrea Martinez,Puebla,Not specified,2025-11-21,Organic,Inactive
+509,Valentina Ramos,Leon,valentina.ramos509@mail.com,2024-02-26,Social Media,New
+41,Mariana Gutierrez,Mexico City,mariana.gutierrez41@mail.com,2024-05-18,Organic,New
+1012,GABRIELA ORTIZ,Cancun,gabriela.ortiz1012@mail.com,2025-08-10,Social Media,New
+1587,Diego Torres,Guadalajara,Not specified,2024-08-15,Email Marketing,New
+1395,DANIELA LOPEZ,Merida,DANIELA.LOPEZ1395@MAIL.COM,2024-01-23,Email Marketing,Returning
+1130,Luis Lopez,Mexico City,luis.lopez1130@mail.com,2024-03-08,Referral,Inactive
+1091,ROBERTO RIVERA,Puebla,roberto.rivera1091@mail.com,2024-06-11,Social Media,Returning
+1597,Luis Castro,Puebla,luis.castro1597@mail.com,2024-08-01,Marketplace Ads,Returning
+201,Victoria Flores,Guadalajara,victoria.flores201@mail.com,2025-04-14,Marketplace Ads,Returning
+1793,Valentina Rodriguez,Monterrey,valentina.rodriguez1793@mail.com,2024-04-07,Marketplace Ads,Returning
+826,Fernando Hernandez,Merida,FERNANDO.HERNANDEZ826@MAIL.COM,2025-09-23,Social Media,Inactive
+1237,Lucia Cruz,Mexico City,lucia.cruz1237@mail.com,2024-06-02,Marketplace Ads,VIP
+1808,Patricia Ramos,Mexico City,patricia.ramos1808@mail.com,2025-06-01,Marketplace Ads,New
+1541,Paula Sanchez,Monterrey,paula.sanchez1541@mail.com,2024-11-04,Not specified,VIP
+1294,Ricardo Chavez,Queretaro,RICARDO.CHAVEZ1294@MAIL.COM,2024-11-15,Google Ads,New
+1110,Carlos Castillo,Merida,carlos.castillo1110@mail.com,2025-02-13,Organic,Returning
+330,Francisco Gomez,Puebla,francisco.gomez330@mail.com,2025-04-14,Marketplace Ads,Returning
+1225,Francisco Martinez,Monterrey,Not specified,2025-02-15,Organic,Returning
+1339,Raul Rivera,Guadalajara,raul.rivera1339@mail.com,2025-01-04,Referral,Returning
+764,Carlos Jimenez,Mexico City,carlos.jimenez764@mail.com,2024-07-10,Referral,New
+1374,Elena Aguilar,Cancun,elena.aguilar1374@mail.com,2024-01-05,Marketplace Ads,Returning
+1133,Lucia Hernandez,Tijuana,lucia.hernandez1133@mail.com,2024-07-13,Email Marketing,Returning
+227,Andrea Rodriguez,Cancun,andrea.rodriguez227@mail.com,2025-02-08,Organic,New
+1629,Pedro Ramirez,Monterrey,pedro.ramirez1629@mail.com,2024-06-21,Referral,New
+1080,Luis Ramirez,Tijuana,luis.ramirez1080@mail.com,2025-02-06,Social Media,New
+920,Sergio Gonzalez,Tijuana,sergio.gonzalez920@mail.com,2024-06-10,Email Marketing,Returning
+645,Laura Castro,Puebla,laura.castro645@mail.com,2025-09-25,Not specified,Returning
+1104,RAUL REYES,Monterrey,raul.reyes1104@mail.com,2025-01-21,Referral,Returning
+608,Alejandro Flores,Tijuana,alejandro.flores608@mail.com,2025-02-17,Marketplace Ads,Returning
+556,Jorge Chavez,Leon,jorge.chavez556@mail.com,2025-10-26,Organic,VIP
+397,Eduardo Gonzalez,Queretaro,eduardo.gonzalez397@mail.com,2025-12-09,Marketplace Ads,Returning
+182,Andres Morales,Tijuana,andres.morales182@mail.com,2024-10-25,Marketplace Ads,Returning
+1502,Monica Diaz,Guadalajara,monica.diaz1502@mail.com,2025-03-31,Marketplace Ads,New
+1013,Gabriela Rivera,Tijuana,gabriela.rivera1013@mail.com,2024-12-16,Google Ads,Inactive
+960,Patricia Medina,Guadalajara,patricia.medina960@mail.com,2024-04-30,Google Ads,Returning
+873,Sergio Castillo,Merida,sergio.castillo873@mail.com,2024-01-09,Google Ads,Returning
+271,Carlos Morales,Puebla,carlos.morales271@mail.com,2025-06-19,Google Ads,Returning
+1985,Natalia Chavez,Leon,natalia.chavez1985@mail.com,2024-01-09,Google Ads,Returning
+1627,Monica Diaz,Merida,monica.diaz1627@mail.com,2024-02-28,Google Ads,New
+307,Javier Castillo,Tijuana,javier.castillo307@mail.com,2025-01-03,Google Ads,Returning
+587,Francisco Gutierrez,Mexico City,francisco.gutierrez587@mail.com,2025-01-21,Referral,VIP
+859,Mariana Gomez,Leon,mariana.gomez859@mail.com,2025-06-18,Referral,Returning
+1413,Raul Lopez,Monterrey,raul.lopez1413@mail.com,2025-02-18,Social Media,Returning
+937,Natalia Morales,Guadalajara,natalia.morales937@mail.com,2024-01-17,Social Media,Returning
+1290,Mariana Martinez,Guadalajara,mariana.martinez1290@mail.com,2025-06-07,Organic,Returning
+984,Francisco Mendoza,Tijuana,francisco.mendoza984@mail.com,2025-01-21,Social Media,Returning
+1214,Ana Jimenez,Cancun,ANA.JIMENEZ1214@MAIL.COM,2024-05-24,Organic,New
+1919,Paula Reyes,Monterrey,paula.reyes1919@mail.com,2025-04-16,Organic,Returning
+914,Andres Jimenez,Guadalajara,andres.jimenez914@mail.com,2024-05-15,Email Marketing,New
+269,Ana Chavez,Guadalajara,ana.chavez269@mail.com,2024-01-21,Social Media,Returning
+2175,MARIANA SANCHEZ,Mexico City,Not specified,2025-10-21,Not specified,New
+1021,Carmen Flores,Merida,carmen.flores1021@mail.com,2025-09-12,Marketplace Ads,Inactive
+1005,Elena Jimenez,Mexico City,elena.jimenez1005@mail.com,2024-03-07,Social Media,New
+2083,Luis Ramos,Not specified,luis.ramos2083@mail.com,2024-02-12,Referral,Returning
+1848,ANA RAMOS,Cancun,ana.ramos1848@mail.com,2025-03-16,Social Media,Returning
+514,Laura Ortiz,Leon,laura.ortiz514@mail.com,2025-02-06,Referral,New
+141,Elena Perez,Leon,elena.perez141@mail.com,2024-11-17,Google Ads,Returning
+994,Pedro Mendoza,Puebla,pedro.mendoza994@mail.com,2024-02-14,Email Marketing,New
+162,Javier Torres,Monterrey,javier.torres162@mail.com,2024-02-29,Email Marketing,Returning
+654,Juan Chavez,Toluca,juan.chavez654@mail.com,2024-05-06,Not specified,Inactive
+369,Paula Martinez,Cancun,paula.martinez369@mail.com,2024-03-20,Marketplace Ads,New
+928,Ricardo Ramirez,Mexico City,ricardo.ramirez928@mail.com,2025-03-13,Not specified,VIP
+1160,Diego Sanchez,Monterrey,Not specified,2024-07-21,Google Ads,New
+1770,Gabriela Ortiz,Queretaro,gabriela.ortiz1770@mail.com,2024-08-20,Google Ads,New
+349,Monica Diaz,Monterrey,monica.diaz349@mail.com,2025-10-23,Organic,VIP
+746,Francisco Aguilar,Queretaro,francisco.aguilar746@mail.com,2025-11-06,Email Marketing,Returning
+564,Paula Rivera,Leon,paula.rivera564@mail.com,2024-05-26,Google Ads,VIP
+419,Sofia Cruz,Tijuana,sofia.cruz419@mail.com,2025-04-02,Google Ads,New
+663,Jorge Gonzalez,Mexico City,jorge.gonzalez663@mail.com,2024-03-06,Email Marketing,VIP
+1497,Alejandro Lopez,Merida,alejandro.lopez1497@mail.com,2024-04-28,Email Marketing,New
+2188,Javier Chavez,Queretaro,javier.chavez2188@mail.com,2025-05-01,Marketplace Ads,VIP
+613,Andrea Ramirez,Monterrey,andrea.ramirez613@mail.com,2025-02-12,Not specified,VIP
+1094,Monica Mendoza,Monterrey,monica.mendoza1094@mail.com,2024-09-08,Social Media,New
+1222,Jorge Mendoza,Puebla,jorge.mendoza1222@mail.com,2025-09-15,Email Marketing,New
+1465,Maria Rodriguez,Monterrey,maria.rodriguez1465@mail.com,2025-05-29,Organic,Returning
+25,Monica Garcia,Monterrey,monica.garcia25@mail.com,2025-01-13,Email Marketing,Returning
+536,Elena Diaz,Mexico City,elena.diaz536@mail.com,2024-02-16,Email Marketing,New
+1482,Andrea Torres,Leon,andrea.torres1482@mail.com,2024-12-26,Marketplace Ads,Returning
+1977,Daniela Garcia,Cancun,daniela.garcia1977@mail.com,2024-11-12,Organic,Returning
+1345,Victoria Reyes,Toluca,victoria.reyes1345@mail.com,2025-12-06,Referral,Returning
+1656,Raul Medina,Monterrey,raul.medina1656@mail.com,2025-07-29,Google Ads,Returning
+465,ANDREA MARTINEZ,Monterrey,andrea.martinez465@mail.com,2024-04-21,Google Ads,New
+1590,Eduardo Ramirez,Monterrey,eduardo.ramirez1590@mail.com,2025-08-22,Organic,VIP
+1389,Monica Castillo,Monterrey,MONICA.CASTILLO1389@MAIL.COM,2025-06-09,Marketplace Ads,VIP
+1917,Luis Ramirez,Tijuana,luis.ramirez1917@mail.com,2025-07-03,Marketplace Ads,VIP
+1213,Pedro Vargas,Leon,pedro.vargas1213@mail.com,2025-08-10,Referral,Returning
+178,CARLOS LOPEZ,Tijuana,CARLOS.LOPEZ178@MAIL.COM,2025-07-22,Email Marketing,Returning
+586,Gabriela Medina,Guadalajara,gabriela.medina586@mail.com,2024-12-14,Social Media,VIP
+821,Elena Reyes,Queretaro,elena.reyes821@mail.com,2024-10-27,Google Ads,New
+4,Natalia Gutierrez,Guadalajara,natalia.gutierrez4@mail.com,2024-10-23,Social Media,VIP
+694,Pedro Gomez,Tijuana,pedro.gomez694@mail.com,2024-10-05,Google Ads,New
+1904,Carlos Gomez,Tijuana,carlos.gomez1904@mail.com,2024-04-10,Email Marketing,Returning
+1998,Ricardo Gomez,Cancun,ricardo.gomez1998@mail.com,2024-09-07,Google Ads,New
+1476,Jose Gomez,Leon,jose.gomez1476@mail.com,2024-04-07,Marketplace Ads,New
+1992,Jose Ramos,Not specified,jose.ramos1992@mail.com,2025-12-25,Email Marketing,VIP
+1072,RICARDO DIAZ,Tijuana,ricardo.diaz1072@mail.com,2024-11-24,Organic,New
+1958,Carmen Ortiz,Monterrey,carmen.ortiz1958@mail.com,2024-10-14,Organic,New
+1630,Mariana Gonzalez,Monterrey,mariana.gonzalez1630@mail.com,2024-01-09,Social Media,Returning
+679,Pedro Medina,Leon,Not specified,2025-05-14,Social Media,Returning
+2140,Victoria Rodriguez,Queretaro,victoria.rodriguez2140@mail.com,2025-12-16,Social Media,New
+1860,Isabella Morales,Merida,isabella.morales1860@mail.com,2024-11-17,Organic,Returning
+1960,Diego Castro,Leon,diego.castro1960@mail.com,2024-10-12,Email Marketing,VIP
+1148,Sofia Perez,Puebla,sofia.perez1148@mail.com,2025-11-09,Google Ads,Returning
+2003,Francisco Rivera,Guadalajara,francisco.rivera2003@mail.com,2024-07-31,Marketplace Ads,VIP
+1855,Elena Jimenez,Toluca,Not specified,2024-08-13,Organic,New
+9,Maria Vargas,Toluca,maria.vargas9@mail.com,2025-10-18,Referral,New
+1253,Jorge Perez,Queretaro,jorge.perez1253@mail.com,2025-05-15,Marketplace Ads,Returning
+614,Carmen Torres,Leon,carmen.torres614@mail.com,2025-12-29,Referral,Returning
+49,Eduardo Morales,Puebla,eduardo.morales49@mail.com,2025-10-23,Marketplace Ads,Returning
+639,Raul Mendoza,Not specified,raul.mendoza639@mail.com,2025-02-11,Marketplace Ads,New
+1202,Alejandro Diaz,Guadalajara,alejandro.diaz1202@mail.com,2025-12-12,Email Marketing,Returning
+1336,Roberto Chavez,Mexico City,roberto.chavez1336@mail.com,2025-07-06,Organic,Returning
+1703,Juan Gomez,Tijuana,juan.gomez1703@mail.com,2025-01-14,Social Media,New
+187,Patricia Castillo,Merida,patricia.castillo187@mail.com,2025-05-09,Social Media,New
+1264,Raul Perez,Merida,raul.perez1264@mail.com,2024-01-14,Marketplace Ads,New
+681,Paula Rivera,Monterrey,paula.rivera681@mail.com,2024-10-02,Social Media,Inactive
+1231,Javier Castro,Toluca,javier.castro1231@mail.com,2025-08-09,Social Media,New
+302,Javier Lopez,Toluca,javier.lopez302@mail.com,2025-10-11,Google Ads,New
+1760,Juan Castro,Leon,juan.castro1760@mail.com,2024-08-12,Organic,VIP
+791,Manuel Chavez,Cancun,manuel.chavez791@mail.com,2025-06-03,Marketplace Ads,Returning
+1933,Carlos Gonzalez,Puebla,carlos.gonzalez1933@mail.com,2024-08-22,Email Marketing,Inactive
+120,Juan Jimenez,Merida,juan.jimenez120@mail.com,2025-03-21,Referral,Returning
+354,Carlos Reyes,Puebla,carlos.reyes354@mail.com,2025-11-28,Referral,Inactive
+1920,Eduardo Mendoza,Toluca,eduardo.mendoza1920@mail.com,2025-10-26,Not specified,New
+416,Monica Gonzalez,Tijuana,monica.gonzalez416@mail.com,2024-08-01,Marketplace Ads,Returning
+1766,Juan Gutierrez,Leon,juan.gutierrez1766@mail.com,2025-07-04,Social Media,VIP
+371,Maria Ramos,Tijuana,maria.ramos371@mail.com,2025-06-20,Social Media,New
+1275,Carlos Flores,Leon,carlos.flores1275@mail.com,2025-06-04,Social Media,Returning
+559,Maria Cruz,Puebla,maria.cruz559@mail.com,2025-08-18,Email Marketing,Returning
+988,LAURA TORRES,Puebla,Not specified,2024-12-04,Google Ads,Inactive
+1996,Raul Gomez,Guadalajara,raul.gomez1996@mail.com,2025-09-17,Marketplace Ads,New
+1720,Not specified,Leon,miguel.perez1720@mail.com,2025-09-11,Email Marketing,Returning
+1750,Natalia Jimenez,Cancun,natalia.jimenez1750@mail.com,2024-06-18,Organic,Returning
+364,Javier Ortiz,Puebla,javier.ortiz364@mail.com,2024-09-11,Email Marketing,Returning
+919,Andres Mendoza,Puebla,andres.mendoza919@mail.com,2025-05-28,Referral,New
+1834,Javier Mendoza,Toluca,javier.mendoza1834@mail.com,2024-01-26,Marketplace Ads,Inactive
+1744,Roberto Chavez,Mexico City,roberto.chavez1744@mail.com,2025-04-20,Google Ads,Returning
+1227,Lucia Reyes,Not specified,lucia.reyes1227@mail.com,2024-05-12,Referral,Returning
+670,Gabriela Mendoza,Puebla,gabriela.mendoza670@mail.com,2024-04-10,Organic,Inactive
+2099,Paula Aguilar,Guadalajara,paula.aguilar2099@mail.com,2025-05-10,Email Marketing,Returning
+224,Paula Medina,Cancun,paula.medina224@mail.com,2024-12-01,Google Ads,New
+1824,Mariana Perez,Toluca,mariana.perez1824@mail.com,2024-05-29,Google Ads,Returning
+2087,Jorge Lopez,Leon,jorge.lopez2087@mail.com,2025-04-18,Referral,New
+230,Jose Flores,Mexico City,jose.flores230@mail.com,2024-10-14,Social Media,VIP
+1380,ANDRES CASTILLO,Monterrey,andres.castillo1380@mail.com,2024-01-14,Google Ads,New
+1727,Andres Aguilar,Merida,andres.aguilar1727@mail.com,2025-02-17,Referral,Inactive
+1458,Camila Gonzalez,Cancun,camila.gonzalez1458@mail.com,2025-02-28,Google Ads,New
+953,Ricardo Castillo,Queretaro,ricardo.castillo953@mail.com,2025-09-19,Email Marketing,Inactive
+1676,Monica Sanchez,Toluca,monica.sanchez1676@mail.com,2025-02-13,Not specified,Returning
+426,Jorge Aguilar,Cancun,jorge.aguilar426@mail.com,2024-12-17,Email Marketing,VIP
+860,Lucia Ortiz,Queretaro,lucia.ortiz860@mail.com,2025-07-25,Organic,Returning
+698,Patricia Hernandez,Tijuana,patricia.hernandez698@mail.com,2024-09-20,Marketplace Ads,Returning
+1596,Sofia Vasquez,Toluca,sofia.vasquez1596@mail.com,2024-11-03,Social Media,Returning
+615,Andrea Gomez,Monterrey,ANDREA.GOMEZ615@MAIL.COM,2024-04-07,Organic,Returning
+478,Manuel Hernandez,Queretaro,MANUEL.HERNANDEZ478@MAIL.COM,2025-05-18,Marketplace Ads,Returning
+1957,Laura Vargas,Leon,laura.vargas1957@mail.com,2025-01-27,Referral,Returning
+2085,Sergio Castillo,Not specified,sergio.castillo2085@mail.com,2024-01-21,Organic,VIP
+635,Laura Gomez,Monterrey,laura.gomez635@mail.com,2024-09-18,Marketplace Ads,New
+1298,Camila Castillo,Puebla,camila.castillo1298@mail.com,2025-02-21,Social Media,New
+1811,Eduardo Medina,Puebla,eduardo.medina1811@mail.com,2024-10-07,Email Marketing,VIP
+548,Luis Flores,Cancun,luis.flores548@mail.com,2025-07-29,Google Ads,Returning
+588,Lucia Martinez,Mexico City,lucia.martinez588@mail.com,2024-10-28,Not specified,Returning
+1663,Sofia Diaz,Mexico City,sofia.diaz1663@mail.com,2024-02-19,Google Ads,New
+1223,Juan Chavez,Puebla,juan.chavez1223@mail.com,2025-07-09,Organic,Inactive
+1552,Raul Mendoza,Guadalajara,raul.mendoza1552@mail.com,2025-02-19,Social Media,New
+895,Jose Lopez,Monterrey,jose.lopez895@mail.com,2025-08-01,Organic,Returning
+207,Sofia Diaz,Leon,sofia.diaz207@mail.com,2024-03-29,Social Media,New
+1952,Andres Ortiz,Toluca,andres.ortiz1952@mail.com,2024-10-20,Social Media,New
+1115,Victoria Hernandez,Queretaro,victoria.hernandez1115@mail.com,2025-06-22,Social Media,VIP
+942,Elena Gonzalez,Mexico City,elena.gonzalez942@mail.com,2024-04-04,Organic,Inactive
+2107,Miguel Chavez,Monterrey,MIGUEL.CHAVEZ2107@MAIL.COM,2024-09-05,Organic,Returning
+448,Diego Garcia,Guadalajara,diego.garcia448@mail.com,2024-04-01,Marketplace Ads,Returning
+2079,Camila Ortiz,Toluca,camila.ortiz2079@mail.com,2025-08-30,Google Ads,Returning
+2183,Andrea Perez,Queretaro,andrea.perez2183@mail.com,2025-12-12,Google Ads,New
+1861,Daniela Medina,Queretaro,daniela.medina1861@mail.com,2024-05-03,Social Media,New
+255,CARMEN TORRES,Mexico City,carmen.torres255@mail.com,2024-08-14,Marketplace Ads,New
+2007,Pedro Gutierrez,Tijuana,pedro.gutierrez2007@mail.com,2024-03-23,Social Media,Returning
+1913,Jose Gomez,Cancun,jose.gomez1913@mail.com,2024-07-04,Google Ads,New
+1179,Natalia Mendoza,Mexico City,natalia.mendoza1179@mail.com,2025-11-22,Referral,New
+704,EDUARDO LOPEZ,Puebla,eduardo.lopez704@mail.com,2025-03-13,Organic,New
+1944,FRANCISCO GONZALEZ,Merida,francisco.gonzalez1944@mail.com,2024-09-07,Referral,Returning
+1589,Fernando Gomez,Puebla,fernando.gomez1589@mail.com,2025-09-21,Referral,New
+454,Victoria Rodriguez,Monterrey,victoria.rodriguez454@mail.com,2025-04-10,Google Ads,Returning
+577,Gabriela Ramos,Not specified,gabriela.ramos577@mail.com,2025-11-09,Referral,New
+2174,MARIANA TORRES,Tijuana,mariana.torres2174@mail.com,2024-06-20,Organic,VIP
+1241,Lucia Rivera,Merida,lucia.rivera1241@mail.com,2025-09-20,Referral,New
+232,Sergio Aguilar,Merida,sergio.aguilar232@mail.com,2024-01-29,Marketplace Ads,Returning
+1518,Roberto Mendoza,Leon,roberto.mendoza1518@mail.com,2025-12-07,Referral,Returning
+661,Roberto Ramirez,Leon,Not specified,2024-05-02,Social Media,New
+373,Lucia Mendoza,Monterrey,lucia.mendoza373@mail.com,2024-07-21,Organic,Returning
+138,Pedro Medina,Leon,pedro.medina138@mail.com,2024-11-02,Organic,VIP
+1926,Andrea Medina,Toluca,andrea.medina1926@mail.com,2025-11-22,Organic,Inactive
+1490,Diego Diaz,Mexico City,diego.diaz1490@mail.com,2025-03-13,Referral,VIP
+326,Ana Mendoza,Leon,ana.mendoza326@mail.com,2024-07-25,Marketplace Ads,Inactive
+1453,Alejandro Hernandez,Cancun,alejandro.hernandez1453@mail.com,2025-12-12,Referral,New
+352,Victoria Perez,Queretaro,victoria.perez352@mail.com,2025-05-25,Referral,Returning
+1144,Miguel Gomez,Tijuana,miguel.gomez1144@mail.com,2024-10-21,Not specified,New
+1544,Andrea Chavez,Toluca,andrea.chavez1544@mail.com,2025-11-24,Not specified,New
+2115,Diego Jimenez,Mexico City,diego.jimenez2115@mail.com,2025-01-04,Not specified,Returning
+2069,Carlos Gomez,Monterrey,carlos.gomez2069@mail.com,2025-08-15,Google Ads,Returning
+1666,Patricia Vargas,Not specified,Not specified,2025-01-29,Social Media,New
+1813,CARMEN MENDOZA,Queretaro,carmen.mendoza1813@mail.com,2024-06-14,Social Media,New
+193,Sofia Reyes,Cancun,sofia.reyes193@mail.com,2025-01-27,Organic,New
+1879,Alejandro Diaz,Monterrey,alejandro.diaz1879@mail.com,2024-09-09,Referral,Inactive
+2036,Carmen Mendoza,Mexico City,carmen.mendoza2036@mail.com,2024-07-31,Referral,New
+835,Ricardo Morales,Monterrey,ricardo.morales835@mail.com,2024-10-16,Google Ads,New
+1897,Andres Sanchez,Tijuana,andres.sanchez1897@mail.com,2024-08-10,Not specified,Returning
+1349,Raul Aguilar,Merida,raul.aguilar1349@mail.com,2024-08-20,Marketplace Ads,New
+1941,SERGIO RODRIGUEZ,Monterrey,sergio.rodriguez1941@mail.com,2025-01-21,Marketplace Ads,VIP
+1550,MARIA GONZALEZ,Monterrey,Not specified,2025-05-18,Marketplace Ads,Inactive
+1786,Patricia Flores,Leon,patricia.flores1786@mail.com,2025-03-21,Organic,New
+1580,Monica Reyes,Leon,monica.reyes1580@mail.com,2024-01-04,Organic,New
+956,Laura Ortiz,Leon,LAURA.ORTIZ956@MAIL.COM,2024-12-15,Referral,Inactive
+809,Roberto Gomez,Puebla,roberto.gomez809@mail.com,2024-07-07,Marketplace Ads,Returning
+2106,Roberto Gutierrez,Queretaro,roberto.gutierrez2106@mail.com,2025-11-27,Social Media,Returning
+1269,Diego Morales,Leon,diego.morales1269@mail.com,2024-06-19,Not specified,Returning
+1344,Ana Cruz,Monterrey,ana.cruz1344@mail.com,2024-06-30,Not specified,New
+1280,Victoria Vargas,Queretaro,victoria.vargas1280@mail.com,2025-11-01,Referral,Returning
+1297,Luis Martinez,Puebla,luis.martinez1297@mail.com,2024-04-25,Email Marketing,VIP
+1206,Pedro Diaz,Tijuana,pedro.diaz1206@mail.com,2024-02-26,Social Media,VIP
+912,Andres Rivera,Tijuana,andres.rivera912@mail.com,2024-12-03,Email Marketing,New
+68,Patricia Flores,Leon,patricia.flores68@mail.com,2025-04-12,Social Media,Returning
+767,Isabella Martinez,Queretaro,isabella.martinez767@mail.com,2025-12-17,Marketplace Ads,Returning
+1287,Francisco Garcia,Toluca,francisco.garcia1287@mail.com,2025-08-24,Referral,Inactive
+1003,Andres Perez,Monterrey,andres.perez1003@mail.com,2025-06-13,Organic,New
+2084,RAUL SANCHEZ,Monterrey,raul.sanchez2084@mail.com,2025-11-01,Referral,VIP
+901,Andres Castro,Leon,andres.castro901@mail.com,2024-09-02,Google Ads,Returning
+332,Valentina Morales,Puebla,valentina.morales332@mail.com,2024-10-02,Google Ads,Inactive
+191,Jorge Gonzalez,Puebla,jorge.gonzalez191@mail.com,2024-09-25,Marketplace Ads,VIP
+310,Patricia Jimenez,Monterrey,patricia.jimenez310@mail.com,2025-06-06,Social Media,Returning
+1662,Ricardo Vasquez,Monterrey,RICARDO.VASQUEZ1662@MAIL.COM,2025-10-31,Email Marketing,New
+1270,Javier Lopez,Queretaro,javier.lopez1270@mail.com,2024-04-19,Referral,New
+1007,Laura Ortiz,Tijuana,laura.ortiz1007@mail.com,2025-07-19,Marketplace Ads,Returning
+808,Francisco Ramos,Guadalajara,francisco.ramos808@mail.com,2024-10-03,Referral,Returning
+2018,Laura Gomez,Cancun,laura.gomez2018@mail.com,2025-07-04,Google Ads,Inactive
+958,Carlos Castro,Queretaro,Not specified,2025-10-17,Email Marketing,New
+701,Elena Lopez,Mexico City,Not specified,2025-01-21,Organic,New
+1006,Sofia Perez,Guadalajara,sofia.perez1006@mail.com,2025-08-20,Organic,Returning
+1448,Ricardo Vargas,Leon,ricardo.vargas1448@mail.com,2024-04-14,Organic,Returning
+624,Daniela Ramos,Mexico City,daniela.ramos624@mail.com,2025-02-24,Referral,VIP
+1884,Javier Ortiz,Monterrey,javier.ortiz1884@mail.com,2025-05-01,Organic,Returning
+126,Luis Torres,Leon,luis.torres126@mail.com,2025-02-23,Email Marketing,New
+401,FERNANDO PEREZ,Mexico City,fernando.perez401@mail.com,2024-04-30,Marketplace Ads,VIP
+713,Valentina Morales,Toluca,valentina.morales713@mail.com,2024-11-02,Organic,Returning
+599,Fernando Aguilar,Puebla,fernando.aguilar599@mail.com,2024-10-13,Google Ads,VIP
+1806,Daniela Gutierrez,Monterrey,daniela.gutierrez1806@mail.com,2024-10-19,Organic,VIP
+221,Elena Diaz,Merida,elena.diaz221@mail.com,2024-03-27,Email Marketing,New
+793,Valentina Jimenez,Tijuana,VALENTINA.JIMENEZ793@MAIL.COM,2024-03-04,Email Marketing,New
+322,LAURA REYES,Puebla,laura.reyes322@mail.com,2024-11-19,Organic,Returning
+150,Daniela Flores,Cancun,daniela.flores150@mail.com,2025-10-31,Referral,Returning
+1711,ANDRES VARGAS,Leon,andres.vargas1711@mail.com,2025-10-12,Social Media,Returning
+830,Victoria Cruz,Monterrey,victoria.cruz830@mail.com,2025-09-12,Not specified,Inactive
+1069,LAURA ORTIZ,Puebla,LAURA.ORTIZ1069@MAIL.COM,2024-05-16,Marketplace Ads,Returning
+1559,Fernando Garcia,Tijuana,fernando.garcia1559@mail.com,2025-06-27,Referral,Returning
+1379,Carmen Ramirez,Queretaro,carmen.ramirez1379@mail.com,2024-05-14,Marketplace Ads,VIP
+1326,Carmen Castro,Cancun,carmen.castro1326@mail.com,2025-01-25,Marketplace Ads,New
+1736,Francisco Lopez,Guadalajara,francisco.lopez1736@mail.com,2024-03-01,Email Marketing,VIP
+376,Ana Sanchez,Monterrey,ana.sanchez376@mail.com,2024-10-21,Social Media,New
+1785,Andres Lopez,Guadalajara,andres.lopez1785@mail.com,2025-04-13,Email Marketing,Returning
+38,Jorge Martinez,Puebla,jorge.martinez38@mail.com,2024-06-05,Marketplace Ads,New
+283,Natalia Castillo,Monterrey,natalia.castillo283@mail.com,2025-02-23,Social Media,New
+817,Luis Reyes,Toluca,luis.reyes817@mail.com,2024-07-27,Referral,Returning
+367,FRANCISCO GOMEZ,Mexico City,francisco.gomez367@mail.com,2025-09-02,Not specified,Returning
+969,Francisco Diaz,Cancun,francisco.diaz969@mail.com,2024-07-09,Email Marketing,Returning
+560,Raul Vargas,Tijuana,raul.vargas560@mail.com,2024-09-10,Social Media,New
+673,Daniela Rodriguez,Merida,daniela.rodriguez673@mail.com,2024-09-12,Marketplace Ads,Returning
+768,Camila Rivera,Cancun,camila.rivera768@mail.com,2024-01-04,Social Media,New
+51,Jorge Mendoza,Puebla,jorge.mendoza51@mail.com,2025-05-10,Referral,Returning
+1896,Sergio Martinez,Toluca,sergio.martinez1896@mail.com,2024-10-13,Google Ads,VIP
+2177,Elena Martinez,Puebla,elena.martinez2177@mail.com,2024-04-19,Social Media,Inactive
+528,Alejandro Castillo,Leon,alejandro.castillo528@mail.com,2024-05-31,Social Media,New
+737,Jorge Hernandez,Toluca,jorge.hernandez737@mail.com,2024-02-03,Marketplace Ads,New
+2131,Daniela Cruz,Monterrey,daniela.cruz2131@mail.com,2025-10-14,Google Ads,VIP
+265,Lucia Ramos,Not specified,lucia.ramos265@mail.com,2025-01-27,Social Media,New
+228,Sofia Rodriguez,Cancun,sofia.rodriguez228@mail.com,2024-10-29,Organic,Returning
+300,Eduardo Gomez,Tijuana,eduardo.gomez300@mail.com,2024-01-18,Not specified,Returning
+706,Valentina Vargas,Queretaro,valentina.vargas706@mail.com,2024-10-20,Referral,VIP
+1645,Javier Morales,Queretaro,javier.morales1645@mail.com,2024-02-21,Referral,Returning
+590,Luis Gutierrez,Puebla,luis.gutierrez590@mail.com,2024-05-09,Marketplace Ads,Returning
+399,CAMILA CHAVEZ,Cancun,camila.chavez399@mail.com,2025-10-06,Email Marketing,Inactive
+1027,Miguel Reyes,Merida,miguel.reyes1027@mail.com,2024-05-11,Referral,Returning
+1272,Francisco Gutierrez,Merida,francisco.gutierrez1272@mail.com,2025-03-11,Google Ads,Inactive
+203,Diego Cruz,Tijuana,diego.cruz203@mail.com,2025-12-06,Google Ads,VIP
+348,Jorge Garcia,Leon,Not specified,2025-05-03,Referral,New
+846,Raul Morales,Tijuana,raul.morales846@mail.com,2025-02-20,Email Marketing,New
+2088,Gabriela Gonzalez,Mexico City,gabriela.gonzalez2088@mail.com,2025-03-09,Email Marketing,Returning
+802,Ana Garcia,Puebla,ANA.GARCIA802@MAIL.COM,2025-01-23,Marketplace Ads,Returning
+61,Mariana Medina,Mexico City,mariana.medina61@mail.com,2024-11-18,Referral,New
+1082,Ana Rodriguez,Queretaro,ana.rodriguez1082@mail.com,2024-10-01,Not specified,VIP
+1210,Carmen Jimenez,Leon,Not specified,2024-02-18,Google Ads,Returning
+2001,Fernando Ramos,Queretaro,fernando.ramos2001@mail.com,2025-12-30,Referral,New
+383,Paula Castillo,Toluca,paula.castillo383@mail.com,2025-03-16,Google Ads,Returning
+1463,Sofia Hernandez,Monterrey,sofia.hernandez1463@mail.com,2025-01-16,Marketplace Ads,New
+1146,JUAN JIMENEZ,Tijuana,juan.jimenez1146@mail.com,2024-08-11,Referral,Inactive
+268,Javier Jimenez,Not specified,javier.jimenez268@mail.com,2025-08-26,Email Marketing,New
+1556,Ricardo Flores,Cancun,Not specified,2024-11-12,Google Ads,Inactive
+1945,Diego Rivera,Monterrey,diego.rivera1945@mail.com,2024-07-20,Marketplace Ads,Returning
+1244,Fernando Torres,Toluca,fernando.torres1244@mail.com,2025-01-27,Organic,Returning
+805,Miguel Chavez,Guadalajara,miguel.chavez805@mail.com,2024-03-19,Referral,Inactive
+99,Victoria Cruz,Cancun,victoria.cruz99@mail.com,2025-08-01,Marketplace Ads,Returning
+2045,Sergio Mendoza,Guadalajara,sergio.mendoza2045@mail.com,2025-09-25,Organic,Returning
+261,Ricardo Jimenez,Monterrey,ricardo.jimenez261@mail.com,2024-12-09,Marketplace Ads,New
+1495,Isabella Gomez,Monterrey,isabella.gomez1495@mail.com,2024-03-10,Marketplace Ads,VIP
+159,Juan Gomez,Toluca,juan.gomez159@mail.com,2024-02-27,Google Ads,Returning
+789,Alejandro Lopez,Leon,alejandro.lopez789@mail.com,2024-06-11,Referral,Returning
+1987,Miguel Ortiz,Leon,miguel.ortiz1987@mail.com,2024-10-08,Referral,Returning
+1553,Miguel Vargas,Leon,miguel.vargas1553@mail.com,2025-08-18,Not specified,Returning
+850,Victoria Ortiz,Puebla,victoria.ortiz850@mail.com,2025-12-26,Organic,Returning
+709,Monica Morales,Leon,monica.morales709@mail.com,2024-08-23,Organic,New
+1071,Luis Lopez,Toluca,luis.lopez1071@mail.com,2024-03-10,Organic,Returning
+1669,Natalia Perez,Mexico City,natalia.perez1669@mail.com,2024-06-08,Google Ads,Returning
+773,Lucia Rivera,Guadalajara,lucia.rivera773@mail.com,2025-10-16,Social Media,Inactive
+83,Sofia Aguilar,Not specified,Not specified,2024-05-13,Email Marketing,New
+1614,ISABELLA CHAVEZ,Queretaro,isabella.chavez1614@mail.com,2024-02-05,Email Marketing,New
+1462,Andres Perez,Puebla,andres.perez1462@mail.com,2024-02-11,Social Media,New
+1970,Monica Ramirez,Guadalajara,monica.ramirez1970@mail.com,2024-02-23,Email Marketing,New
+996,Fernando Ortiz,Toluca,fernando.ortiz996@mail.com,2024-02-28,Social Media,Returning
+105,Elena Martinez,Tijuana,elena.martinez105@mail.com,2024-01-19,Referral,New
+2040,Sofia Gutierrez,Merida,sofia.gutierrez2040@mail.com,2025-11-09,Email Marketing,Returning
+1943,Andrea Vargas,Guadalajara,andrea.vargas1943@mail.com,2024-05-29,Google Ads,VIP
+1242,Jose Lopez,Mexico City,jose.lopez1242@mail.com,2024-02-13,Google Ads,VIP
+1724,Jose Aguilar,Puebla,JOSE.AGUILAR1724@MAIL.COM,2024-02-23,Google Ads,Returning
+1635,MARIA CASTILLO,Mexico City,MARIA.CASTILLO1635@MAIL.COM,2024-05-27,Organic,Returning
+2095,Maria Gomez,Queretaro,maria.gomez2095@mail.com,2025-08-24,Marketplace Ads,Returning
+628,Gabriela Lopez,Mexico City,gabriela.lopez628@mail.com,2025-02-28,Marketplace Ads,VIP
+1037,Natalia Rivera,Tijuana,natalia.rivera1037@mail.com,2024-03-12,Organic,Returning
+1674,Victoria Castro,Monterrey,victoria.castro1674@mail.com,2024-09-19,Google Ads,Returning
+1603,Luis Medina,Merida,luis.medina1603@mail.com,2025-05-16,Organic,Returning
+1455,Ricardo Gutierrez,Tijuana,RICARDO.GUTIERREZ1455@MAIL.COM,2024-07-15,Google Ads,Returning
+758,Carmen Perez,Merida,carmen.perez758@mail.com,2025-07-04,Social Media,Inactive
+1126,ELENA SANCHEZ,Leon,elena.sanchez1126@mail.com,2024-01-03,Not specified,New
+331,Javier Aguilar,Merida,javier.aguilar331@mail.com,2024-01-10,Marketplace Ads,VIP
+1938,Francisco Perez,Toluca,francisco.perez1938@mail.com,2025-03-13,Google Ads,Returning
+1483,Paula Hernandez,Puebla,paula.hernandez1483@mail.com,2025-04-14,Email Marketing,Inactive
+1555,Javier Sanchez,Guadalajara,javier.sanchez1555@mail.com,2024-09-07,Organic,New
+134,ALEJANDRO RODRIGUEZ,Leon,alejandro.rodriguez134@mail.com,2025-10-31,Marketplace Ads,Returning
+1755,Francisco Diaz,Merida,Not specified,2025-06-21,Social Media,Inactive
+2057,Lucia Ramirez,Monterrey,lucia.ramirez2057@mail.com,2025-11-20,Google Ads,Returning
+631,Isabella Torres,Leon,isabella.torres631@mail.com,2024-07-25,Referral,VIP
+471,Jorge Reyes,Queretaro,jorge.reyes471@mail.com,2024-10-23,Email Marketing,Returning
+1249,Roberto Lopez,Mexico City,roberto.lopez1249@mail.com,2025-06-07,Marketplace Ads,Returning
+871,Raul Perez,Tijuana,raul.perez871@mail.com,2025-11-29,Referral,New
+92,Jose Martinez,Puebla,jose.martinez92@mail.com,2025-04-09,Referral,New
+436,Valentina Vasquez,Monterrey,valentina.vasquez436@mail.com,2025-11-07,Social Media,Returning
+1536,Camila Rodriguez,Monterrey,Not specified,2025-04-04,Marketplace Ads,Returning
+1507,Diego Ramos,Queretaro,diego.ramos1507@mail.com,2025-06-10,Email Marketing,New
+2186,Andrea Chavez,Guadalajara,andrea.chavez2186@mail.com,2024-01-26,Organic,Returning
+1691,Francisco Ramirez,Cancun,francisco.ramirez1691@mail.com,2025-01-09,Not specified,Returning
+12,Jorge Mendoza,Leon,jorge.mendoza12@mail.com,2024-06-18,Referral,Returning
+211,Pedro Mendoza,Tijuana,pedro.mendoza211@mail.com,2025-07-03,Email Marketing,Returning
+54,RAUL TORRES,Puebla,raul.torres54@mail.com,2025-03-02,Email Marketing,Returning
+2169,Juan Sanchez,Queretaro,juan.sanchez2169@mail.com,2025-06-12,Social Media,New
+387,Javier Jimenez,Puebla,javier.jimenez387@mail.com,2024-03-08,Google Ads,Inactive
+1594,Manuel Ortiz,Puebla,manuel.ortiz1594@mail.com,2024-03-03,Google Ads,New
+890,Andres Gutierrez,Queretaro,ANDRES.GUTIERREZ890@MAIL.COM,2025-07-06,Google Ads,Returning
+1730,Eduardo Mendoza,Queretaro,eduardo.mendoza1730@mail.com,2024-08-15,Email Marketing,New
+1789,Eduardo Ramos,Mexico City,eduardo.ramos1789@mail.com,2025-08-15,Not specified,New
+1147,Gabriela Perez,Monterrey,gabriela.perez1147@mail.com,2024-05-06,Referral,New
+578,MARIA VASQUEZ,Monterrey,maria.vasquez578@mail.com,2025-12-14,Not specified,Returning
+1655,Luis Gomez,Cancun,luis.gomez1655@mail.com,2025-11-23,Social Media,Returning
+792,LUIS RODRIGUEZ,Monterrey,luis.rodriguez792@mail.com,2024-04-18,Organic,Inactive
+168,Alejandro Gonzalez,Toluca,alejandro.gonzalez168@mail.com,2025-07-09,Marketplace Ads,Inactive
+1282,Mariana Aguilar,Leon,mariana.aguilar1282@mail.com,2025-10-25,Social Media,New
+597,Laura Flores,Queretaro,laura.flores597@mail.com,2025-01-13,Referral,Returning
+1433,Manuel Jimenez,Cancun,manuel.jimenez1433@mail.com,2025-06-29,Marketplace Ads,VIP
+881,Lucia Martinez,Monterrey,lucia.martinez881@mail.com,2024-10-18,Referral,Returning
+1166,Ana Reyes,Toluca,ana.reyes1166@mail.com,2024-09-04,Email Marketing,Returning
+686,Pedro Chavez,Cancun,pedro.chavez686@mail.com,2024-06-01,Google Ads,New
+2149,Carmen Reyes,Merida,carmen.reyes2149@mail.com,2025-09-02,Social Media,Inactive
+1840,Victoria Castro,Merida,victoria.castro1840@mail.com,2024-01-10,Email Marketing,New
+1911,Valentina Ramirez,Monterrey,valentina.ramirez1911@mail.com,2025-04-02,Email Marketing,VIP
+2081,Diego Ortiz,Tijuana,diego.ortiz2081@mail.com,2024-01-02,Not specified,Returning
+1784,Maria Torres,Puebla,maria.torres1784@mail.com,2024-03-08,Referral,Inactive
+684,ALEJANDRO REYES,Puebla,alejandro.reyes684@mail.com,2024-12-16,Organic,Inactive
+1392,ISABELLA MARTINEZ,Merida,isabella.martinez1392@mail.com,2025-06-25,Organic,Returning
+1874,Gabriela Perez,Guadalajara,gabriela.perez1874@mail.com,2024-08-10,Organic,New
+1388,Andrea Perez,Monterrey,andrea.perez1388@mail.com,2024-04-30,Social Media,New
+1090,FRANCISCO DIAZ,Queretaro,francisco.diaz1090@mail.com,2025-01-10,Referral,Returning
+249,Carlos Hernandez,Guadalajara,carlos.hernandez249@mail.com,2025-07-02,Referral,VIP
+1634,Carmen Gutierrez,Merida,carmen.gutierrez1634@mail.com,2025-07-05,Email Marketing,New
+60,Valentina Gutierrez,Leon,valentina.gutierrez60@mail.com,2025-04-26,Referral,Returning
+1265,Fernando Gonzalez,Not specified,fernando.gonzalez1265@mail.com,2025-11-30,Organic,Returning
+726,Carlos Torres,Cancun,carlos.torres726@mail.com,2024-03-15,Google Ads,Returning
+282,Andrea Flores,Cancun,andrea.flores282@mail.com,2025-11-03,Referral,Returning
+775,Alejandro Torres,Mexico City,alejandro.torres775@mail.com,2025-12-02,Google Ads,Returning
+1283,Carlos Diaz,Guadalajara,carlos.diaz1283@mail.com,2024-10-20,Social Media,Returning
+1642,Andres Reyes,Cancun,andres.reyes1642@mail.com,2025-08-06,Social Media,New
+1371,Valentina Martinez,Cancun,valentina.martinez1371@mail.com,2024-11-15,Google Ads,Returning
+442,Roberto Vasquez,Merida,roberto.vasquez442@mail.com,2025-10-09,Organic,Returning
+693,Diego Chavez,Monterrey,diego.chavez693@mail.com,2024-03-03,Marketplace Ads,New
+1562,Juan Rodriguez,Monterrey,juan.rodriguez1562@mail.com,2025-03-12,Organic,New
+1029,Javier Castillo,Puebla,javier.castillo1029@mail.com,2024-09-12,Organic,Returning
+2108,Monica Flores,Leon,monica.flores2108@mail.com,2024-12-14,Google Ads,New
+1180,Manuel Gomez,Not specified,manuel.gomez1180@mail.com,2025-06-09,Email Marketing,Inactive
+303,Monica Lopez,Mexico City,monica.lopez303@mail.com,2025-02-07,Email Marketing,Returning
+1444,MARIA SANCHEZ,Puebla,maria.sanchez1444@mail.com,2025-04-24,Organic,New
+1451,Victoria Sanchez,Leon,victoria.sanchez1451@mail.com,2024-03-19,Not specified,New
+260,Javier Vargas,Leon,javier.vargas260@mail.com,2025-11-18,Referral,Returning
+750,Camila Jimenez,Leon,camila.jimenez750@mail.com,2024-10-05,Referral,Returning
+1868,Sofia Garcia,Mexico City,sofia.garcia1868@mail.com,2025-11-23,Email Marketing,New
+2042,Eduardo Ramos,Mexico City,eduardo.ramos2042@mail.com,2025-02-12,Referral,New
+2010,Jose Reyes,Guadalajara,JOSE.REYES2010@MAIL.COM,2025-12-19,Google Ads,Returning
+1783,GABRIELA FLORES,Puebla,gabriela.flores1783@mail.com,2024-10-04,Referral,Inactive
+867,Monica Rivera,Leon,monica.rivera867@mail.com,2025-12-14,Social Media,Returning
+50,Natalia Morales,Merida,natalia.morales50@mail.com,2025-07-17,Referral,Returning
+547,Carlos Aguilar,Leon,CARLOS.AGUILAR547@MAIL.COM,2024-08-02,Not specified,New
+1931,Ana Diaz,Guadalajara,ana.diaz1931@mail.com,2025-03-17,Google Ads,New
+535,Sofia Morales,Toluca,sofia.morales535@mail.com,2025-04-24,Organic,New
+1506,Raul Garcia,Puebla,raul.garcia1506@mail.com,2025-12-01,Marketplace Ads,New
+1033,Camila Lopez,Mexico City,camila.lopez1033@mail.com,2025-03-07,Social Media,Returning
+2163,Pedro Vasquez,Merida,pedro.vasquez2163@mail.com,2025-02-16,Organic,New
+936,Patricia Jimenez,Monterrey,patricia.jimenez936@mail.com,2024-05-03,Organic,Returning
+425,Natalia Hernandez,Guadalajara,natalia.hernandez425@mail.com,2025-06-23,Referral,Returning
+417,Luis Jimenez,Cancun,luis.jimenez417@mail.com,2024-04-27,Email Marketing,Returning
+1689,Monica Castro,Merida,monica.castro1689@mail.com,2025-12-12,Google Ads,Inactive
+1,Laura Garcia,Not specified,laura.garcia1@mail.com,2024-04-14,Marketplace Ads,Returning
+1469,Diego Reyes,Guadalajara,diego.reyes1469@mail.com,2024-01-21,Social Media,New
+1409,Ana Ortiz,Mexico City,ana.ortiz1409@mail.com,2025-02-02,Email Marketing,Returning
+386,Manuel Castillo,Monterrey,Not specified,2025-05-18,Organic,New
+1592,Juan Mendoza,Cancun,juan.mendoza1592@mail.com,2024-08-20,Marketplace Ads,Returning
+1565,Not specified,Tijuana,javier.castro1565@mail.com,2024-01-26,Social Media,Returning
+177,ISABELLA CASTILLO,Not specified,isabella.castillo177@mail.com,2025-10-11,Google Ads,Returning
+1105,Roberto Ramirez,Mexico City,roberto.ramirez1105@mail.com,2024-05-16,Google Ads,Returning
+513,Jose Ramos,Cancun,jose.ramos513@mail.com,2025-11-09,Social Media,Returning
+537,Patricia Martinez,Mexico City,PATRICIA.MARTINEZ537@MAIL.COM,2024-07-02,Google Ads,VIP
+1095,Diego Rodriguez,Monterrey,diego.rodriguez1095@mail.com,2025-01-11,Email Marketing,VIP
+2000,Mariana Cruz,Mexico City,mariana.cruz2000@mail.com,2025-07-21,Email Marketing,Returning
+362,PATRICIA RAMIREZ,Puebla,patricia.ramirez362@mail.com,2024-03-13,Social Media,Inactive
+1748,Luis Reyes,Queretaro,luis.reyes1748@mail.com,2025-12-04,Email Marketing,Returning
+116,Valentina Medina,Leon,Not specified,2025-05-05,Not specified,New
+1740,MANUEL TORRES,Puebla,MANUEL.TORRES1740@MAIL.COM,2025-02-20,Email Marketing,Inactive
+337,Valentina Morales,Tijuana,valentina.morales337@mail.com,2025-01-16,Referral,VIP
+2032,Ricardo Cruz,Tijuana,ricardo.cruz2032@mail.com,2025-09-13,Referral,New
+435,Carmen Rodriguez,Puebla,carmen.rodriguez435@mail.com,2025-10-15,Social Media,Returning
+1892,Andrea Castro,Puebla,andrea.castro1892@mail.com,2024-10-22,Email Marketing,Returning
+31,Luis Vargas,Cancun,luis.vargas31@mail.com,2024-05-07,Marketplace Ads,Inactive
+1153,VICTORIA REYES,Mexico City,victoria.reyes1153@mail.com,2025-08-04,Referral,New
+1305,Ana Sanchez,Toluca,ana.sanchez1305@mail.com,2025-07-22,Organic,New
+1677,Laura Sanchez,Monterrey,laura.sanchez1677@mail.com,2025-09-14,Google Ads,New
+408,Not specified,Puebla,elena.vargas408@mail.com,2025-04-15,Organic,Returning
+1066,Miguel Jimenez,Cancun,miguel.jimenez1066@mail.com,2025-03-24,Organic,Returning
+892,Sergio Hernandez,Mexico City,sergio.hernandez892@mail.com,2024-08-14,Social Media,Returning
+1324,Laura Lopez,Toluca,laura.lopez1324@mail.com,2024-09-18,Email Marketing,Returning
+2161,Roberto Gonzalez,Not specified,ROBERTO.GONZALEZ2161@MAIL.COM,2024-12-01,Not specified,Returning
+294,Paula Morales,Toluca,paula.morales294@mail.com,2025-12-25,Referral,Returning
+306,Sergio Morales,Cancun,sergio.morales306@mail.com,2025-12-11,Email Marketing,New
+1578,Roberto Vasquez,Merida,roberto.vasquez1578@mail.com,2025-09-23,Social Media,Returning
+147,FERNANDO VASQUEZ,Queretaro,fernando.vasquez147@mail.com,2024-04-19,Referral,New
+1220,Diego Gonzalez,Not specified,diego.gonzalez1220@mail.com,2024-06-12,Social Media,Inactive
+2063,Sofia Sanchez,Toluca,sofia.sanchez2063@mail.com,2025-01-16,Referral,Returning
+878,Monica Castro,Mexico City,monica.castro878@mail.com,2024-12-18,Social Media,Returning
+2050,Francisco Jimenez,Toluca,francisco.jimenez2050@mail.com,2025-05-12,Social Media,Inactive
+1638,Carmen Diaz,Puebla,carmen.diaz1638@mail.com,2025-02-02,Referral,New
+479,Patricia Morales,Not specified,patricia.morales479@mail.com,2025-05-02,Not specified,VIP
+2120,Jose Chavez,Guadalajara,jose.chavez2120@mail.com,2024-02-17,Social Media,VIP
+1044,Ricardo Perez,Queretaro,ricardo.perez1044@mail.com,2024-12-07,Google Ads,Returning
+1681,Maria Flores,Monterrey,MARIA.FLORES1681@MAIL.COM,2024-08-27,Referral,VIP
+626,Jose Chavez,Leon,jose.chavez626@mail.com,2025-10-17,Marketplace Ads,New
+643,ELENA AGUILAR,Cancun,elena.aguilar643@mail.com,2024-09-29,Organic,Returning
+40,Javier Morales,Tijuana,javier.morales40@mail.com,2025-02-02,Referral,Returning
+862,Natalia Ramirez,Mexico City,natalia.ramirez862@mail.com,2024-02-04,Marketplace Ads,New
+457,Isabella Sanchez,Not specified,isabella.sanchez457@mail.com,2025-08-28,Not specified,Inactive
+1955,Jose Medina,Merida,jose.medina1955@mail.com,2025-08-01,Not specified,Returning
+1106,Camila Garcia,Monterrey,camila.garcia1106@mail.com,2024-09-28,Marketplace Ads,Returning
+81,Francisco Sanchez,Guadalajara,francisco.sanchez81@mail.com,2025-01-11,Email Marketing,Inactive
+74,Raul Castro,Mexico City,raul.castro74@mail.com,2025-05-23,Referral,VIP
+102,GABRIELA CASTILLO,Monterrey,gabriela.castillo102@mail.com,2025-03-24,Organic,Returning
+557,Jorge Torres,Toluca,jorge.torres557@mail.com,2025-06-17,Referral,VIP
+2167,Isabella Vargas,Mexico City,isabella.vargas2167@mail.com,2024-09-27,Organic,Inactive
+229,Elena Sanchez,Toluca,elena.sanchez229@mail.com,2025-01-26,Marketplace Ads,Returning
+2118,Camila Gomez,Mexico City,camila.gomez2118@mail.com,2024-03-31,Referral,New
+738,Laura Rivera,Leon,laura.rivera738@mail.com,2025-10-22,Marketplace Ads,VIP
+1245,Francisco Jimenez,Tijuana,francisco.jimenez1245@mail.com,2024-01-07,Google Ads,Returning
+1098,Laura Chavez,Tijuana,laura.chavez1098@mail.com,2025-01-17,Social Media,New
+542,Patricia Sanchez,Cancun,patricia.sanchez542@mail.com,2025-02-05,Social Media,New
+1228,Maria Gomez,Puebla,maria.gomez1228@mail.com,2025-12-13,Referral,VIP
+508,Jose Sanchez,Queretaro,Not specified,2025-07-27,Organic,Returning
+2111,ISABELLA VASQUEZ,Leon,isabella.vasquez2111@mail.com,2024-04-05,Email Marketing,Inactive
+1337,LUIS RIVERA,Not specified,luis.rivera1337@mail.com,2025-01-06,Not specified,VIP
+1871,Ana Hernandez,Monterrey,ana.hernandez1871@mail.com,2024-04-05,Email Marketing,Inactive
+1865,Miguel Rivera,Toluca,miguel.rivera1865@mail.com,2025-11-02,Social Media,Returning
+234,SERGIO RODRIGUEZ,Cancun,sergio.rodriguez234@mail.com,2024-05-25,Social Media,VIP
+1883,Lucia Hernandez,Mexico City,LUCIA.HERNANDEZ1883@MAIL.COM,2025-04-23,Google Ads,Inactive
+1995,Eduardo Castro,Mexico City,eduardo.castro1995@mail.com,2024-07-19,Referral,Returning
+1356,Carlos Vasquez,Not specified,carlos.vasquez1356@mail.com,2025-04-18,Email Marketing,Inactive
+1779,FRANCISCO CHAVEZ,Monterrey,francisco.chavez1779@mail.com,2024-10-09,Organic,New
+1311,Sofia Torres,Leon,sofia.torres1311@mail.com,2025-05-04,Marketplace Ads,Returning
+1363,Gabriela Vasquez,Monterrey,gabriela.vasquez1363@mail.com,2025-01-02,Referral,VIP
+1649,Andrea Ramos,Toluca,Not specified,2024-10-24,Google Ads,Returning
+463,Camila Mendoza,Puebla,camila.mendoza463@mail.com,2024-09-30,Email Marketing,Returning
+1671,Lucia Ramirez,Guadalajara,lucia.ramirez1671@mail.com,2025-03-26,Referral,VIP
+894,Juan Vargas,Guadalajara,juan.vargas894@mail.com,2025-07-28,Referral,New
+1468,Raul Mendoza,Guadalajara,raul.mendoza1468@mail.com,2025-04-02,Google Ads,VIP
+1504,Roberto Gonzalez,Tijuana,roberto.gonzalez1504@mail.com,2024-03-07,Referral,New
+1078,Fernando Perez,Merida,fernando.perez1078@mail.com,2025-07-20,Referral,New
+284,Carlos Mendoza,Cancun,carlos.mendoza284@mail.com,2025-04-06,Organic,Returning
+447,Laura Ramirez,Tijuana,laura.ramirez447@mail.com,2025-01-13,Email Marketing,New
+907,Raul Ramirez,Monterrey,raul.ramirez907@mail.com,2024-01-27,Google Ads,VIP
+882,Elena Medina,Guadalajara,elena.medina882@mail.com,2024-04-13,Marketplace Ads,VIP
+1717,Camila Aguilar,Puebla,camila.aguilar1717@mail.com,2025-02-18,Referral,New
+1601,Manuel Reyes,Leon,Not specified,2024-12-13,Referral,New
+65,Daniela Mendoza,Tijuana,daniela.mendoza65@mail.com,2025-06-03,Referral,VIP
+59,Javier Vargas,Cancun,javier.vargas59@mail.com,2024-01-22,Marketplace Ads,VIP
+1771,Ricardo Ortiz,Tijuana,ricardo.ortiz1771@mail.com,2024-01-25,Organic,Inactive
+256,Miguel Ramos,Mexico City,miguel.ramos256@mail.com,2025-12-30,Marketplace Ads,Returning
+1364,Juan Rodriguez,Leon,juan.rodriguez1364@mail.com,2025-08-14,Social Media,Returning
+1794,Javier Gutierrez,Puebla,javier.gutierrez1794@mail.com,2025-01-07,Google Ads,Returning
+1178,Miguel Rivera,Not specified,miguel.rivera1178@mail.com,2024-04-16,Referral,Inactive
+2114,Jorge Ortiz,Leon,jorge.ortiz2114@mail.com,2024-11-27,Social Media,Returning
+1397,Daniela Lopez,Cancun,daniela.lopez1397@mail.com,2024-09-29,Google Ads,Returning
+1997,Elena Gomez,Mexico City,elena.gomez1997@mail.com,2025-01-31,Referral,Returning
+995,Ana Gomez,Not specified,ana.gomez995@mail.com,2024-08-18,Google Ads,Returning
+644,Natalia Vargas,Cancun,NATALIA.VARGAS644@MAIL.COM,2024-12-30,Not specified,VIP
+840,Ana Ramirez,Puebla,ana.ramirez840@mail.com,2024-02-16,Referral,Returning
+1087,Daniela Perez,Leon,daniela.perez1087@mail.com,2025-06-20,Referral,New
+1951,Lucia Sanchez,Not specified,lucia.sanchez1951@mail.com,2025-02-15,Organic,Inactive
+1194,Fernando Jimenez,Guadalajara,fernando.jimenez1194@mail.com,2024-01-06,Email Marketing,Inactive
+632,Pedro Chavez,Monterrey,pedro.chavez632@mail.com,2025-05-08,Social Media,VIP
+2002,Isabella Morales,Tijuana,isabella.morales2002@mail.com,2024-10-15,Social Media,New
+35,Maria Vasquez,Guadalajara,maria.vasquez35@mail.com,2024-08-12,Google Ads,VIP
+899,Carlos Gomez,Tijuana,carlos.gomez899@mail.com,2025-02-24,Google Ads,Returning
+1790,Juan Rodriguez,Mexico City,juan.rodriguez1790@mail.com,2024-12-09,Marketplace Ads,Returning
+2043,Manuel Flores,Puebla,manuel.flores2043@mail.com,2024-07-24,Social Media,Inactive
+676,Mariana Garcia,Mexico City,mariana.garcia676@mail.com,2025-12-20,Email Marketing,Returning
+1436,ANA MEDINA,Merida,ana.medina1436@mail.com,2024-04-27,Google Ads,Returning
+656,Diego Garcia,Merida,diego.garcia656@mail.com,2025-04-29,Referral,VIP
+20,Raul Sanchez,Mexico City,raul.sanchez20@mail.com,2025-03-05,Marketplace Ads,Returning
+623,Jorge Gomez,Guadalajara,jorge.gomez623@mail.com,2024-12-31,Referral,New
+370,Paula Rodriguez,Cancun,paula.rodriguez370@mail.com,2024-02-27,Referral,New
+251,Victoria Castro,Guadalajara,victoria.castro251@mail.com,2024-08-21,Google Ads,New
+2075,Luis Lopez,Toluca,luis.lopez2075@mail.com,2025-08-20,Social Media,New
+1532,Miguel Garcia,Queretaro,miguel.garcia1532@mail.com,2025-12-25,Marketplace Ads,Returning
+164,Monica Perez,Merida,monica.perez164@mail.com,2024-01-16,Google Ads,Inactive
+730,Francisco Castro,Puebla,francisco.castro730@mail.com,2024-09-22,Google Ads,VIP
+1877,Roberto Diaz,Toluca,roberto.diaz1877@mail.com,2024-04-25,Social Media,Returning
+1545,Carlos Hernandez,Guadalajara,carlos.hernandez1545@mail.com,2025-08-18,Social Media,New
+925,Carlos Rodriguez,Queretaro,carlos.rodriguez925@mail.com,2025-03-24,Referral,New
+209,FERNANDO RAMOS,Puebla,fernando.ramos209@mail.com,2024-04-25,Google Ads,Returning
+289,ELENA HERNANDEZ,Monterrey,elena.hernandez289@mail.com,2024-07-23,Referral,VIP
+1248,Manuel Gomez,Guadalajara,manuel.gomez1248@mail.com,2024-06-30,Google Ads,VIP
+1885,Miguel Castillo,Toluca,miguel.castillo1885@mail.com,2024-07-22,Social Media,VIP
+749,Victoria Diaz,Tijuana,victoria.diaz749@mail.com,2024-09-13,Google Ads,New
+1103,Andrea Rivera,Queretaro,andrea.rivera1103@mail.com,2025-08-22,Social Media,VIP
+409,Gabriela Cruz,Guadalajara,gabriela.cruz409@mail.com,2025-11-05,Marketplace Ads,New
+1158,Daniela Ortiz,Mexico City,daniela.ortiz1158@mail.com,2025-05-16,Google Ads,VIP
+23,Monica Torres,Guadalajara,monica.torres23@mail.com,2024-05-17,Referral,New
+205,Patricia Sanchez,Leon,patricia.sanchez205@mail.com,2025-12-13,Referral,VIP
+189,Carlos Vargas,Puebla,carlos.vargas189@mail.com,2025-07-19,Google Ads,New
+1503,Pedro Rodriguez,Cancun,pedro.rodriguez1503@mail.com,2024-12-30,Organic,Returning
+341,Jorge Gonzalez,Queretaro,jorge.gonzalez341@mail.com,2025-06-06,Organic,VIP
+642,LUIS FLORES,Puebla,luis.flores642@mail.com,2025-11-19,Social Media,New
+1968,Luis Medina,Monterrey,luis.medina1968@mail.com,2025-10-06,Marketplace Ads,VIP
+1895,Victoria Vargas,Mexico City,victoria.vargas1895@mail.com,2025-12-06,Marketplace Ads,Returning
+2197,Mariana Aguilar,Guadalajara,mariana.aguilar2197@mail.com,2024-09-03,Organic,Returning
+1615,ISABELLA RIVERA,Monterrey,isabella.rivera1615@mail.com,2025-10-29,Referral,New
+813,Ricardo Aguilar,Cancun,Not specified,2024-11-10,Email Marketing,Returning
+1700,Miguel Ramos,Guadalajara,miguel.ramos1700@mail.com,2024-03-06,Referral,Returning
+532,Roberto Martinez,Monterrey,roberto.martinez532@mail.com,2024-04-01,Social Media,VIP
+2074,Monica Medina,Mexico City,monica.medina2074@mail.com,2024-12-16,Google Ads,Inactive
+82,Camila Ramos,Mexico City,camila.ramos82@mail.com,2024-09-06,Google Ads,VIP
+708,Sergio Lopez,Tijuana,sergio.lopez708@mail.com,2025-05-21,Organic,Returning
+917,Manuel Reyes,Queretaro,manuel.reyes917@mail.com,2024-09-11,Referral,New
+52,Natalia Gonzalez,Toluca,natalia.gonzalez52@mail.com,2024-02-16,Social Media,Returning
+772,Manuel Hernandez,Toluca,manuel.hernandez772@mail.com,2024-01-22,Google Ads,Inactive
+641,Valentina Aguilar,Queretaro,valentina.aguilar641@mail.com,2025-02-22,Organic,Returning
+720,Roberto Morales,Mexico City,roberto.morales720@mail.com,2025-11-29,Organic,New
+1054,Diego Castro,Monterrey,diego.castro1054@mail.com,2024-07-29,Marketplace Ads,Returning
+391,Pedro Hernandez,Cancun,pedro.hernandez391@mail.com,2025-12-13,Email Marketing,New
+1517,Laura Rodriguez,Mexico City,laura.rodriguez1517@mail.com,2024-11-02,Google Ads,Returning
+2135,Victoria Chavez,Mexico City,victoria.chavez2135@mail.com,2025-03-29,Referral,VIP
+1762,Elena Aguilar,Puebla,elena.aguilar1762@mail.com,2024-07-14,Referral,Returning
+1675,Mariana Martinez,Cancun,mariana.martinez1675@mail.com,2024-06-30,Google Ads,VIP
+562,Lucia Cruz,Leon,lucia.cruz562@mail.com,2025-03-02,Google Ads,New
+95,Victoria Jimenez,Monterrey,victoria.jimenez95@mail.com,2024-08-23,Not specified,Returning
+2143,Manuel Hernandez,Leon,manuel.hernandez2143@mail.com,2024-11-17,Referral,Returning
+1735,DANIELA GOMEZ,Merida,daniela.gomez1735@mail.com,2025-12-04,Organic,Returning
+1398,Isabella Aguilar,Tijuana,isabella.aguilar1398@mail.com,2024-11-04,Referral,VIP
+665,Laura Reyes,Toluca,LAURA.REYES665@MAIL.COM,2025-11-04,Social Media,New
+1530,MARIA CHAVEZ,Not specified,maria.chavez1530@mail.com,2024-12-23,Google Ads,Returning
+1820,Fernando Gonzalez,Monterrey,fernando.gonzalez1820@mail.com,2024-02-19,Social Media,Returning
+1954,Carlos Vargas,Guadalajara,carlos.vargas1954@mail.com,2025-06-07,Google Ads,New
+609,Gabriela Gutierrez,Cancun,gabriela.gutierrez609@mail.com,2025-08-10,Organic,Inactive
+2142,Isabella Medina,Merida,isabella.medina2142@mail.com,2024-12-23,Marketplace Ads,Returning
+1686,Valentina Rodriguez,Merida,valentina.rodriguez1686@mail.com,2025-08-20,Email Marketing,Returning
+2122,Laura Martinez,Puebla,laura.martinez2122@mail.com,2025-10-23,Organic,New
+1288,Paula Ortiz,Guadalajara,paula.ortiz1288@mail.com,2024-12-30,Email Marketing,Returning
+1609,SERGIO RAMIREZ,Merida,sergio.ramirez1609@mail.com,2025-09-19,Email Marketing,New
+1182,Ana Castro,Puebla,ana.castro1182@mail.com,2024-08-01,Referral,New
+1302,Sergio Chavez,Tijuana,sergio.chavez1302@mail.com,2024-09-28,Email Marketing,Returning
+1218,Gabriela Sanchez,Leon,gabriela.sanchez1218@mail.com,2024-01-24,Organic,VIP
+1856,Isabella Cruz,Puebla,isabella.cruz1856@mail.com,2025-07-04,Email Marketing,Inactive
+1291,Mariana Gutierrez,Leon,mariana.gutierrez1291@mail.com,2024-02-21,Referral,New
+1240,Francisco Ortiz,Queretaro,francisco.ortiz1240@mail.com,2024-05-21,Organic,Returning
+1842,Patricia Garcia,Leon,patricia.garcia1842@mail.com,2025-01-22,Social Media,New
+161,Lucia Ortiz,Merida,lucia.ortiz161@mail.com,2025-11-18,Organic,VIP
+1551,MARIA RODRIGUEZ,Toluca,maria.rodriguez1551@mail.com,2024-09-11,Referral,Returning
+1899,Valentina Reyes,Puebla,valentina.reyes1899@mail.com,2024-10-12,Social Media,New
+1167,Juan Diaz,Puebla,juan.diaz1167@mail.com,2024-08-13,Marketplace Ads,Returning
+1221,Ricardo Gomez,Guadalajara,ricardo.gomez1221@mail.com,2024-06-27,Social Media,Inactive
+985,Fernando Mendoza,Mexico City,fernando.mendoza985@mail.com,2024-02-12,Google Ads,Inactive
+921,Daniela Sanchez,Leon,daniela.sanchez921@mail.com,2024-11-06,Referral,New
+421,Alejandro Hernandez,Mexico City,alejandro.hernandez421@mail.com,2025-10-02,Referral,Returning
+1906,Lucia Diaz,Toluca,lucia.diaz1906@mail.com,2025-12-17,Marketplace Ads,New
+287,Monica Castro,Toluca,monica.castro287@mail.com,2024-07-24,Google Ads,Returning
+1132,Carmen Martinez,Merida,carmen.martinez1132@mail.com,2025-12-07,Email Marketing,New
+1637,Carmen Cruz,Monterrey,Not specified,2025-11-20,Social Media,New
+17,JORGE MEDINA,Guadalajara,jorge.medina17@mail.com,2024-08-30,Google Ads,Returning
+1499,Fernando Hernandez,Leon,fernando.hernandez1499@mail.com,2025-08-17,Referral,Returning
+1894,Carmen Morales,Tijuana,carmen.morales1894@mail.com,2024-05-29,Email Marketing,New
+1035,Natalia Lopez,Tijuana,Not specified,2025-10-05,Organic,Returning
+131,Manuel Cruz,Cancun,manuel.cruz131@mail.com,2024-11-22,Marketplace Ads,Inactive
+932,ROBERTO GARCIA,Merida,roberto.garcia932@mail.com,2024-09-22,Google Ads,Returning
+488,Diego Vasquez,Mexico City,diego.vasquez488@mail.com,2024-04-11,Google Ads,Inactive
+136,Laura Lopez,Tijuana,laura.lopez136@mail.com,2024-12-13,Not specified,Inactive
+1131,Laura Morales,Queretaro,laura.morales1131@mail.com,2024-12-30,Social Media,Returning
+1827,Ana Vargas,Guadalajara,ana.vargas1827@mail.com,2025-07-03,Google Ads,New
+2014,Manuel Ramos,Merida,manuel.ramos2014@mail.com,2025-07-04,Marketplace Ads,Returning
+212,Mariana Gutierrez,Guadalajara,mariana.gutierrez212@mail.com,2024-09-01,Social Media,New
+2071,DANIELA MENDOZA,Puebla,daniela.mendoza2071@mail.com,2024-12-19,Social Media,VIP
+922,Eduardo Garcia,Tijuana,eduardo.garcia922@mail.com,2025-02-22,Referral,Returning
+275,Daniela Medina,Leon,daniela.medina275@mail.com,2025-10-26,Google Ads,New
+89,Patricia Ortiz,Guadalajara,patricia.ortiz89@mail.com,2025-11-12,Organic,VIP
+980,Raul Gonzalez,Monterrey,raul.gonzalez980@mail.com,2025-03-31,Social Media,Returning
+1429,Lucia Torres,Guadalajara,lucia.torres1429@mail.com,2025-09-20,Referral,Inactive
+299,Luis Jimenez,Mexico City,luis.jimenez299@mail.com,2024-12-05,Social Media,New
+1577,Manuel Medina,Guadalajara,Not specified,2025-05-23,Marketplace Ads,New
+1979,Andres Flores,Cancun,ANDRES.FLORES1979@MAIL.COM,2025-08-14,Email Marketing,Inactive
+603,Eduardo Rivera,Merida,eduardo.rivera603@mail.com,2024-01-26,Google Ads,Returning
+2185,Andres Aguilar,Leon,andres.aguilar2185@mail.com,2025-02-03,Organic,Inactive
+889,Carmen Flores,Queretaro,carmen.flores889@mail.com,2024-01-23,Google Ads,Inactive
+1411,Victoria Vargas,Tijuana,victoria.vargas1411@mail.com,2024-09-25,Email Marketing,VIP
+1323,Ana Medina,Toluca,ana.medina1323@mail.com,2025-12-05,Social Media,Returning
+1136,Monica Jimenez,Guadalajara,monica.jimenez1136@mail.com,2024-02-03,Marketplace Ads,New
+1083,Laura Flores,Queretaro,laura.flores1083@mail.com,2024-08-24,Not specified,Returning
+104,Patricia Vargas,Merida,patricia.vargas104@mail.com,2025-11-02,Marketplace Ads,Returning
+1832,Fernando Castro,Merida,fernando.castro1832@mail.com,2024-03-20,Email Marketing,New
+217,Luis Gutierrez,Toluca,luis.gutierrez217@mail.com,2024-02-23,Google Ads,New
+46,Carlos Diaz,Leon,carlos.diaz46@mail.com,2025-03-21,Google Ads,Returning
+1816,JORGE GOMEZ,Merida,jorge.gomez1816@mail.com,2024-04-11,Marketplace Ads,VIP
+1901,Miguel Vargas,Toluca,miguel.vargas1901@mail.com,2025-08-08,Referral,VIP
+2091,DIEGO JIMENEZ,Mexico City,diego.jimenez2091@mail.com,2024-03-31,Google Ads,Inactive
+1934,Sofia Rodriguez,Cancun,sofia.rodriguez1934@mail.com,2025-02-14,Referral,Returning
+1822,Natalia Torres,Guadalajara,natalia.torres1822@mail.com,2025-04-22,Email Marketing,Returning
+529,Patricia Perez,Mexico City,patricia.perez529@mail.com,2025-08-07,Google Ads,Returning
+45,Paula Castro,Guadalajara,paula.castro45@mail.com,2025-08-02,Social Media,New
+1685,MARIANA HERNANDEZ,Leon,mariana.hernandez1685@mail.com,2024-07-20,Marketplace Ads,New
+482,Maria Lopez,Merida,maria.lopez482@mail.com,2025-02-25,Referral,Inactive
+2016,JORGE MEDINA,Puebla,jorge.medina2016@mail.com,2025-06-23,Email Marketing,Returning
+449,Daniela Reyes,Puebla,daniela.reyes449@mail.com,2025-09-17,Marketplace Ads,New
+1853,Ana Diaz,Cancun,ana.diaz1853@mail.com,2024-05-15,Google Ads,New
+572,Patricia Sanchez,Toluca,patricia.sanchez572@mail.com,2024-04-27,Referral,New
+111,Carlos Medina,Merida,carlos.medina111@mail.com,2024-05-20,Social Media,New
+1393,Raul Vargas,Merida,raul.vargas1393@mail.com,2025-02-15,Email Marketing,Returning
+2134,Paula Torres,Toluca,paula.torres2134@mail.com,2025-12-23,Referral,New
+2100,Sofia Reyes,Leon,sofia.reyes2100@mail.com,2025-01-31,Marketplace Ads,Returning
+1563,Valentina Perez,Monterrey,valentina.perez1563@mail.com,2025-10-04,Not specified,New
+1216,DIEGO RAMOS,Leon,diego.ramos1216@mail.com,2025-08-26,Email Marketing,VIP
+1246,Luis Reyes,Monterrey,luis.reyes1246@mail.com,2024-04-18,Marketplace Ads,New
+309,Patricia Gutierrez,Cancun,patricia.gutierrez309@mail.com,2024-02-07,Email Marketing,New
+834,Elena Flores,Toluca,elena.flores834@mail.com,2025-10-03,Social Media,Inactive
+63,Isabella Castillo,Toluca,isabella.castillo63@mail.com,2025-02-21,Social Media,New
+1348,MIGUEL PEREZ,Leon,MIGUEL.PEREZ1348@MAIL.COM,2025-03-16,Email Marketing,New
+1509,Ana Gonzalez,Leon,ana.gonzalez1509@mail.com,2025-04-18,Marketplace Ads,Returning
+333,Camila Sanchez,Puebla,camila.sanchez333@mail.com,2024-12-30,Google Ads,VIP
+1882,Lucia Gutierrez,Puebla,lucia.gutierrez1882@mail.com,2024-03-12,Marketplace Ads,Returning
+2,Jose Ortiz,Toluca,jose.ortiz2@mail.com,2025-04-04,Email Marketing,New
+1360,Victoria Hernandez,Puebla,victoria.hernandez1360@mail.com,2025-04-19,Email Marketing,Returning
+1365,Roberto Castillo,Queretaro,roberto.castillo1365@mail.com,2024-09-04,Organic,Returning
+143,Raul Vargas,Tijuana,raul.vargas143@mail.com,2024-05-29,Referral,New
+630,Sofia Perez,Monterrey,sofia.perez630@mail.com,2024-07-28,Google Ads,Returning
+400,Sergio Ramirez,Cancun,sergio.ramirez400@mail.com,2024-05-12,Email Marketing,Returning
+1382,Eduardo Flores,Tijuana,eduardo.flores1382@mail.com,2024-07-20,Social Media,Returning
+1234,Victoria Mendoza,Queretaro,victoria.mendoza1234@mail.com,2024-11-09,Marketplace Ads,Returning
+1993,MONICA DIAZ,Toluca,monica.diaz1993@mail.com,2024-12-05,Organic,New
+1407,Alejandro Medina,Puebla,alejandro.medina1407@mail.com,2024-05-31,Google Ads,New
+1640,LUCIA AGUILAR,Merida,LUCIA.AGUILAR1640@MAIL.COM,2024-04-12,Email Marketing,Returning
+1626,Maria Torres,Leon,maria.torres1626@mail.com,2025-03-17,Organic,Returning
+2048,Elena Ramirez,Puebla,elena.ramirez2048@mail.com,2025-11-09,Email Marketing,New
+199,Pedro Vasquez,Guadalajara,pedro.vasquez199@mail.com,2024-03-01,Referral,VIP
+1643,Raul Rodriguez,Leon,Not specified,2025-06-12,Organic,Returning
+461,Camila Aguilar,Cancun,camila.aguilar461@mail.com,2024-02-26,Not specified,Inactive
+1010,Andres Ramos,Guadalajara,andres.ramos1010@mail.com,2024-01-17,Email Marketing,VIP
+160,Sergio Sanchez,Monterrey,sergio.sanchez160@mail.com,2025-06-17,Google Ads,Returning
+740,Diego Gutierrez,Puebla,diego.gutierrez740@mail.com,2025-02-04,Google Ads,Returning
+2030,Laura Lopez,Guadalajara,laura.lopez2030@mail.com,2024-02-15,Referral,Returning
+1872,Gabriela Torres,Leon,gabriela.torres1872@mail.com,2025-06-27,Marketplace Ads,Returning
+1534,Monica Morales,Tijuana,monica.morales1534@mail.com,2025-08-11,Organic,New
+2021,Fernando Martinez,Queretaro,fernando.martinez2021@mail.com,2024-03-31,Google Ads,New
+1439,Eduardo Gonzalez,Monterrey,Not specified,2024-07-18,Referral,Returning
+84,Jose Gonzalez,Monterrey,jose.gonzalez84@mail.com,2025-06-22,Social Media,Returning
+1423,Carmen Ramos,Merida,carmen.ramos1423@mail.com,2024-02-01,Email Marketing,Returning
+1787,Jorge Morales,Guadalajara,jorge.morales1787@mail.com,2024-03-27,Referral,New
+1886,Daniela Lopez,Queretaro,daniela.lopez1886@mail.com,2025-11-25,Social Media,New
+1263,Valentina Rodriguez,Mexico City,valentina.rodriguez1263@mail.com,2024-12-17,Not specified,Returning
+2104,Alejandro Hernandez,Cancun,alejandro.hernandez2104@mail.com,2024-07-10,Marketplace Ads,VIP
+428,Victoria Martinez,Not specified,victoria.martinez428@mail.com,2024-10-11,Referral,New
+290,Jorge Rodriguez,Leon,jorge.rodriguez290@mail.com,2025-11-22,Marketplace Ads,Returning
+1978,Miguel Torres,Guadalajara,miguel.torres1978@mail.com,2025-09-30,Not specified,Returning
+530,Laura Gomez,Guadalajara,laura.gomez530@mail.com,2024-06-06,Social Media,New
+240,RICARDO HERNANDEZ,Monterrey,ricardo.hernandez240@mail.com,2024-06-13,Marketplace Ads,New
+1387,Juan Cruz,Tijuana,Not specified,2025-12-02,Referral,Returning
+1604,Jorge Rivera,Queretaro,JORGE.RIVERA1604@MAIL.COM,2025-02-17,Not specified,Returning
+770,MANUEL GUTIERREZ,Puebla,manuel.gutierrez770@mail.com,2024-02-16,Social Media,Returning
+600,Luis Gonzalez,Toluca,luis.gonzalez600@mail.com,2025-06-15,Organic,New
+402,Not specified,Queretaro,camila.garcia402@mail.com,2024-11-11,Referral,Returning
+640,Fernando Jimenez,Monterrey,fernando.jimenez640@mail.com,2024-05-17,Not specified,Returning
+1219,Ana Gomez,Leon,Not specified,2025-02-18,Email Marketing,VIP
+155,Luis Ortiz,Guadalajara,luis.ortiz155@mail.com,2025-04-28,Social Media,New
+2171,Roberto Cruz,Toluca,roberto.cruz2171@mail.com,2024-08-05,Social Media,New
+1767,Pedro Torres,Leon,pedro.torres1767@mail.com,2024-10-27,Social Media,Inactive
+296,Alejandro Cruz,Cancun,alejandro.cruz296@mail.com,2024-09-06,Social Media,Returning
+2090,Natalia Cruz,Merida,natalia.cruz2090@mail.com,2025-05-06,Not specified,New
+1316,Diego Rivera,Toluca,diego.rivera1316@mail.com,2024-05-10,Not specified,Returning
+453,Eduardo Perez,Merida,eduardo.perez453@mail.com,2024-04-22,Referral,New
+582,RAUL GONZALEZ,Monterrey,raul.gonzalez582@mail.com,2024-05-10,Referral,Inactive
+2102,Elena Lopez,Toluca,Not specified,2025-10-01,Organic,VIP
+280,Isabella Martinez,Not specified,isabella.martinez280@mail.com,2025-05-25,Organic,New
+1250,Valentina Castillo,Guadalajara,valentina.castillo1250@mail.com,2024-06-28,Social Media,Returning
+2160,Raul Gutierrez,Tijuana,raul.gutierrez2160@mail.com,2024-10-04,Organic,VIP
+719,Pedro Perez,Tijuana,pedro.perez719@mail.com,2024-05-12,Not specified,Returning
+824,Raul Morales,Puebla,raul.morales824@mail.com,2025-04-09,Social Media,New
+633,Valentina Ramirez,Queretaro,valentina.ramirez633@mail.com,2025-01-19,Not specified,Returning
+2145,Lucia Sanchez,Mexico City,lucia.sanchez2145@mail.com,2024-01-01,Organic,Returning
+596,Fernando Gonzalez,Queretaro,fernando.gonzalez596@mail.com,2024-12-13,Email Marketing,New
+970,Ricardo Diaz,Puebla,ricardo.diaz970@mail.com,2024-12-31,Social Media,Inactive
+576,JORGE GUTIERREZ,Guadalajara,jorge.gutierrez576@mail.com,2024-05-23,Marketplace Ads,Returning
+1611,Lucia Castillo,Tijuana,lucia.castillo1611@mail.com,2024-06-24,Organic,VIP
+699,Mariana Lopez,Tijuana,mariana.lopez699@mail.com,2025-05-05,Social Media,Returning
+977,Paula Rivera,Tijuana,paula.rivera977@mail.com,2025-05-26,Social Media,New
+1708,Monica Chavez,Merida,monica.chavez1708@mail.com,2024-10-17,Referral,VIP
+993,LAURA SANCHEZ,Tijuana,laura.sanchez993@mail.com,2025-12-11,Social Media,New
+751,Juan Reyes,Tijuana,JUAN.REYES751@MAIL.COM,2025-10-22,Email Marketing,Returning
+315,Valentina Gonzalez,Guadalajara,valentina.gonzalez315@mail.com,2025-02-28,Not specified,Returning
+1830,Jose Medina,Merida,Not specified,2025-03-29,Google Ads,New
+1415,Isabella Garcia,Not specified,isabella.garcia1415@mail.com,2025-07-26,Referral,VIP
+951,Natalia Ortiz,Toluca,natalia.ortiz951@mail.com,2024-06-11,Social Media,Returning
+1229,ANDREA GUTIERREZ,Guadalajara,andrea.gutierrez1229@mail.com,2024-06-29,Marketplace Ads,New
+954,Diego Ramos,Cancun,diego.ramos954@mail.com,2024-12-24,Social Media,New
+1672,Pedro Ortiz,Merida,pedro.ortiz1672@mail.com,2025-08-06,Organic,Inactive
+1812,Luis Castro,Cancun,luis.castro1812@mail.com,2024-03-16,Referral,Inactive
+427,Fernando Torres,Cancun,fernando.torres427@mail.com,2025-07-31,Not specified,New
+1715,Monica Cruz,Mexico City,monica.cruz1715@mail.com,2024-02-20,Google Ads,Inactive
+176,Sergio Garcia,Leon,sergio.garcia176@mail.com,2024-12-30,Email Marketing,Inactive
+900,Eduardo Garcia,Puebla,eduardo.garcia900@mail.com,2025-10-02,Organic,Returning
+80,Andrea Rivera,Toluca,andrea.rivera80@mail.com,2024-06-07,Organic,Returning
+594,Maria Ramos,Puebla,maria.ramos594@mail.com,2024-08-06,Google Ads,Returning
+1299,Jose Gonzalez,Queretaro,jose.gonzalez1299@mail.com,2025-05-22,Google Ads,New
+491,Luis Vasquez,Leon,luis.vasquez491@mail.com,2025-01-11,Google Ads,New
+522,Eduardo Aguilar,Queretaro,eduardo.aguilar522@mail.com,2024-08-29,Email Marketing,Returning
+1538,JOSE RODRIGUEZ,Puebla,jose.rodriguez1538@mail.com,2025-07-30,Social Media,New
+1353,Patricia Ortiz,Queretaro,patricia.ortiz1353@mail.com,2025-07-08,Email Marketing,New
+492,Mariana Gomez,Guadalajara,mariana.gomez492@mail.com,2024-06-21,Social Media,Returning
+1714,Lucia Jimenez,Tijuana,lucia.jimenez1714@mail.com,2025-03-15,Referral,Returning
+423,Miguel Martinez,Tijuana,miguel.martinez423@mail.com,2025-12-13,Email Marketing,Inactive
+2059,Not specified,Leon,lucia.ortiz2059@mail.com,2025-02-24,Email Marketing,New
+1464,Jorge Morales,Queretaro,jorge.morales1464@mail.com,2024-04-16,Email Marketing,New
+825,Juan Medina,Monterrey,juan.medina825@mail.com,2024-05-15,Email Marketing,VIP
+495,Sergio Lopez,Cancun,sergio.lopez495@mail.com,2024-03-19,Marketplace Ads,VIP
+800,Gabriela Mendoza,Mexico City,gabriela.mendoza800@mail.com,2025-07-31,Email Marketing,Returning
+1873,Raul Ramos,Mexico City,raul.ramos1873@mail.com,2024-03-03,Referral,New
+1370,Miguel Chavez,Queretaro,miguel.chavez1370@mail.com,2024-12-08,Organic,New
+848,Carmen Hernandez,Puebla,carmen.hernandez848@mail.com,2025-05-16,Email Marketing,New
+1401,Victoria Rodriguez,Puebla,victoria.rodriguez1401@mail.com,2024-06-16,Marketplace Ads,Inactive
+1157,Daniela Ramos,Leon,daniela.ramos1157@mail.com,2024-04-05,Not specified,Inactive
+444,Jorge Lopez,Puebla,Not specified,2024-02-07,Not specified,New
+1745,Victoria Ramos,Puebla,victoria.ramos1745@mail.com,2025-11-24,Not specified,VIP
+888,Isabella Medina,Toluca,ISABELLA.MEDINA888@MAIL.COM,2024-02-11,Social Media,New
+2172,Miguel Mendoza,Not specified,miguel.mendoza2172@mail.com,2025-04-28,Email Marketing,New
+2068,FRANCISCO JIMENEZ,Tijuana,francisco.jimenez2068@mail.com,2025-10-23,Referral,Returning
+2151,Andres Cruz,Tijuana,andres.cruz2151@mail.com,2025-04-22,Email Marketing,New
+765,Camila Lopez,Tijuana,camila.lopez765@mail.com,2024-02-24,Organic,New
+1607,Juan Vasquez,Mexico City,juan.vasquez1607@mail.com,2024-10-25,Email Marketing,New
+55,Lucia Torres,Mexico City,lucia.torres55@mail.com,2024-04-11,Not specified,Returning
+2184,Elena Gomez,Puebla,elena.gomez2184@mail.com,2024-06-06,Organic,Returning
+1647,Andrea Lopez,Tijuana,andrea.lopez1647@mail.com,2025-02-17,Email Marketing,Inactive
+1699,DIEGO LOPEZ,Puebla,diego.lopez1699@mail.com,2025-04-26,Marketplace Ads,New
+1256,Sergio Lopez,Toluca,SERGIO.LOPEZ1256@MAIL.COM,2025-06-15,Google Ads,New
+1697,Carmen Ortiz,Queretaro,carmen.ortiz1697@mail.com,2024-03-21,Social Media,New
+410,Jorge Flores,Guadalajara,jorge.flores410@mail.com,2024-10-07,Social Media,New
+13,Mariana Vargas,Leon,mariana.vargas13@mail.com,2025-04-07,Social Media,New
+1293,Andrea Gutierrez,Tijuana,andrea.gutierrez1293@mail.com,2025-10-17,Social Media,VIP
+405,Sofia Ramirez,Merida,sofia.ramirez405@mail.com,2025-10-03,Email Marketing,VIP
+1769,Diego Chavez,Monterrey,Not specified,2024-08-27,Social Media,Returning
+952,Lucia Castro,Mexico City,lucia.castro952@mail.com,2025-02-14,Not specified,Returning
+1864,Andres Torres,Leon,andres.torres1864@mail.com,2025-12-07,Marketplace Ads,Returning
+975,MARIA CHAVEZ,Merida,maria.chavez975@mail.com,2024-03-13,Email Marketing,New
+1797,Raul Ortiz,Merida,raul.ortiz1797@mail.com,2025-04-28,Google Ads,Returning
+216,Natalia Gomez,Monterrey,natalia.gomez216@mail.com,2024-02-06,Email Marketing,VIP
+2110,Manuel Ortiz,Tijuana,MANUEL.ORTIZ2110@MAIL.COM,2025-10-14,Organic,Returning
+1625,Ricardo Castro,Guadalajara,ricardo.castro1625@mail.com,2024-08-29,Marketplace Ads,VIP
+472,Juan Lopez,Guadalajara,juan.lopez472@mail.com,2025-09-24,Google Ads,Returning
+1277,Alejandro Cruz,Tijuana,alejandro.cruz1277@mail.com,2025-05-23,Social Media,New
+539,MARIANA HERNANDEZ,Leon,mariana.hernandez539@mail.com,2025-02-18,Marketplace Ads,Inactive
+1085,Laura Hernandez,Tijuana,laura.hernandez1085@mail.com,2025-04-15,Email Marketing,New
+991,Laura Hernandez,Leon,laura.hernandez991@mail.com,2025-07-03,Referral,New
+2199,Laura Martinez,Puebla,laura.martinez2199@mail.com,2025-03-12,Referral,New
+1009,Jose Morales,Cancun,jose.morales1009@mail.com,2024-12-13,Social Media,VIP
+1198,Elena Torres,Not specified,elena.torres1198@mail.com,2025-10-14,Email Marketing,New
+875,Manuel Vargas,Mexico City,manuel.vargas875@mail.com,2024-08-27,Email Marketing,New
+497,Monica Vargas,Queretaro,monica.vargas497@mail.com,2024-06-17,Organic,Returning
+312,Ricardo Rivera,Puebla,ricardo.rivera312@mail.com,2025-01-04,Organic,Returning
+132,Andrea Hernandez,Puebla,andrea.hernandez132@mail.com,2024-02-21,Referral,Inactive
+252,Andres Cruz,Tijuana,andres.cruz252@mail.com,2025-06-12,Referral,VIP
+1048,Isabella Cruz,Cancun,isabella.cruz1048@mail.com,2024-10-06,Referral,New
+137,Gabriela Aguilar,Leon,gabriela.aguilar137@mail.com,2025-06-11,Google Ads,New
+648,Monica Castro,Leon,monica.castro648@mail.com,2025-05-08,Marketplace Ads,Returning
+595,MARIA RIVERA,Merida,Not specified,2024-04-27,Google Ads,New
+1752,Pedro Lopez,Monterrey,pedro.lopez1752@mail.com,2025-01-05,Referral,Returning
+585,Jose Jimenez,Tijuana,jose.jimenez585@mail.com,2024-09-12,Google Ads,New
+811,Monica Gomez,Queretaro,monica.gomez811@mail.com,2025-07-01,Organic,Returning
+1576,Ana Castillo,Cancun,Not specified,2025-08-29,Email Marketing,Returning
+279,Diego Reyes,Leon,diego.reyes279@mail.com,2024-03-17,Organic,New
+360,Natalia Mendoza,Merida,natalia.mendoza360@mail.com,2025-11-05,Email Marketing,VIP
+1261,Andres Garcia,Leon,andres.garcia1261@mail.com,2025-12-04,Email Marketing,Returning
+1859,Lucia Gomez,Tijuana,lucia.gomez1859@mail.com,2024-08-13,Referral,New
+351,Victoria Perez,Monterrey,Not specified,2024-01-23,Google Ads,Inactive
+1211,Ricardo Martinez,Puebla,ricardo.martinez1211@mail.com,2024-08-25,Social Media,Inactive
+1692,Maria Gutierrez,Mexico City,maria.gutierrez1692@mail.com,2024-11-22,Referral,New
+1195,Elena Lopez,Puebla,elena.lopez1195@mail.com,2025-01-18,Email Marketing,Returning
+28,Javier Perez,Leon,javier.perez28@mail.com,2024-08-21,Google Ads,New
+1651,Miguel Gonzalez,Tijuana,miguel.gonzalez1651@mail.com,2025-05-01,Email Marketing,Returning
+660,Laura Sanchez,Queretaro,laura.sanchez660@mail.com,2024-06-25,Marketplace Ads,Returning
+1226,ROBERTO MENDOZA,Cancun,roberto.mendoza1226@mail.com,2025-10-04,Marketplace Ads,Inactive
+571,SERGIO GONZALEZ,Mexico City,sergio.gonzalez571@mail.com,2024-11-23,Google Ads,Returning
+1113,Lucia Morales,Monterrey,lucia.morales1113@mail.com,2024-01-03,Organic,New
+1542,Gabriela Gonzalez,Not specified,gabriela.gonzalez1542@mail.com,2024-03-25,Google Ads,Inactive
+1579,Gabriela Castro,Mexico City,gabriela.castro1579@mail.com,2024-03-19,Google Ads,Inactive
+650,Victoria Martinez,Merida,victoria.martinez650@mail.com,2025-08-12,Email Marketing,New
+869,MIGUEL TORRES,Queretaro,miguel.torres869@mail.com,2025-08-01,Referral,Returning
+1449,VALENTINA RAMIREZ,Merida,valentina.ramirez1449@mail.com,2024-08-20,Email Marketing,VIP
+891,Valentina Ramirez,Mexico City,VALENTINA.RAMIREZ891@MAIL.COM,2024-07-04,Marketplace Ads,New
+1052,Patricia Gomez,Merida,patricia.gomez1052@mail.com,2024-05-31,Marketplace Ads,VIP
+828,Valentina Reyes,Queretaro,valentina.reyes828@mail.com,2024-04-09,Google Ads,New
+1652,Camila Reyes,Cancun,camila.reyes1652@mail.com,2024-02-17,Organic,Returning
+1566,Paula Morales,Queretaro,paula.morales1566@mail.com,2025-03-07,Social Media,Returning
+1706,Juan Rodriguez,Toluca,juan.rodriguez1706@mail.com,2024-05-16,Organic,New
+1936,ANDRES VASQUEZ,Puebla,Not specified,2024-09-11,Organic,VIP
+1428,Roberto Sanchez,Mexico City,roberto.sanchez1428@mail.com,2025-08-30,Organic,Returning
+1058,Jose Torres,Monterrey,jose.torres1058@mail.com,2025-11-27,Social Media,New
+598,Miguel Aguilar,Not specified,miguel.aguilar598@mail.com,2025-01-18,Referral,Returning
+1011,Jose Morales,Monterrey,jose.morales1011@mail.com,2025-12-18,Referral,New
+861,Camila Chavez,Puebla,camila.chavez861@mail.com,2024-07-02,Marketplace Ads,Inactive
+1238,Roberto Chavez,Guadalajara,Not specified,2025-06-20,Organic,Returning
+91,Monica Garcia,Queretaro,monica.garcia91@mail.com,2025-12-20,Referral,Inactive
+1400,Monica Ramirez,Puebla,monica.ramirez1400@mail.com,2025-11-04,Referral,Returning
+790,Sofia Rivera,Cancun,sofia.rivera790@mail.com,2024-05-23,Referral,VIP
+263,Eduardo Rodriguez,Monterrey,eduardo.rodriguez263@mail.com,2024-12-16,Organic,Inactive
+712,Carlos Vargas,Not specified,carlos.vargas712@mail.com,2024-06-10,Social Media,New
+1441,Daniela Gomez,Mexico City,daniela.gomez1441@mail.com,2025-10-24,Marketplace Ads,Inactive
+1347,Andrea Vasquez,Guadalajara,andrea.vasquez1347@mail.com,2024-03-23,Marketplace Ads,VIP
+149,Mariana Medina,Merida,mariana.medina149@mail.com,2025-11-16,Social Media,New
+1910,ALEJANDRO AGUILAR,Toluca,alejandro.aguilar1910@mail.com,2025-10-25,Not specified,VIP
+2046,Not specified,Cancun,lucia.torres2046@mail.com,2025-06-26,Email Marketing,Returning
+79,Luis Ramos,Queretaro,LUIS.RAMOS79@MAIL.COM,2024-04-29,Google Ads,New
+1731,Luis Vargas,Guadalajara,LUIS.VARGAS1731@MAIL.COM,2025-07-29,Referral,New
+1751,Maria Gomez,Cancun,maria.gomez1751@mail.com,2025-10-19,Marketplace Ads,New
+998,Luis Garcia,Leon,luis.garcia998@mail.com,2025-10-22,Organic,New
+36,Andrea Vargas,Toluca,andrea.vargas36@mail.com,2025-03-29,Email Marketing,VIP
+235,Gabriela Torres,Monterrey,gabriela.torres235@mail.com,2025-03-23,Marketplace Ads,Inactive
+1665,Jose Cruz,Toluca,jose.cruz1665@mail.com,2024-12-13,Email Marketing,New
+324,Laura Jimenez,Monterrey,laura.jimenez324@mail.com,2025-02-14,Referral,VIP
+1595,Luis Medina,Merida,luis.medina1595@mail.com,2025-11-18,Google Ads,Returning
+1031,JAVIER RAMOS,Merida,javier.ramos1031@mail.com,2025-05-09,Email Marketing,New
+2127,Manuel Gutierrez,Mexico City,manuel.gutierrez2127@mail.com,2024-02-21,Email Marketing,New
+816,Juan Ortiz,Mexico City,Not specified,2024-09-22,Referral,New
+1049,Jose Rodriguez,Leon,jose.rodriguez1049@mail.com,2024-01-14,Email Marketing,VIP
+2017,Ana Aguilar,Queretaro,ana.aguilar2017@mail.com,2025-11-24,Social Media,Inactive
+396,Monica Medina,Mexico City,monica.medina396@mail.com,2025-10-30,Not specified,New
+1949,PATRICIA MENDOZA,Queretaro,patricia.mendoza1949@mail.com,2024-11-07,Referral,New
+1650,Lucia Gutierrez,Puebla,lucia.gutierrez1650@mail.com,2025-05-09,Marketplace Ads,Returning
+2141,Luis Martinez,Monterrey,luis.martinez2141@mail.com,2024-03-30,Google Ads,New
+2064,Paula Medina,Toluca,paula.medina2064@mail.com,2025-02-22,Organic,New
+504,Elena Morales,Merida,elena.morales504@mail.com,2025-10-29,Referral,Returning
+1890,MARIA CRUZ,Queretaro,maria.cruz1890@mail.com,2024-09-06,Not specified,New
+384,SOFIA JIMENEZ,Merida,sofia.jimenez384@mail.com,2025-02-27,Organic,New
+311,Pedro Lopez,Monterrey,Not specified,2025-08-02,Marketplace Ads,VIP
+1780,Paula Castro,Merida,paula.castro1780@mail.com,2024-11-10,Google Ads,VIP
+905,Francisco Diaz,Guadalajara,francisco.diaz905@mail.com,2025-08-16,Social Media,Returning
+521,Camila Perez,Queretaro,camila.perez521@mail.com,2025-01-26,Google Ads,Returning
+1809,Carmen Chavez,Mexico City,carmen.chavez1809@mail.com,2025-07-17,Google Ads,New
+760,Laura Reyes,Cancun,laura.reyes760@mail.com,2025-05-16,Referral,New
+190,LUCIA GOMEZ,Cancun,LUCIA.GOMEZ190@MAIL.COM,2025-04-05,Email Marketing,Returning
+1605,Patricia Castro,Monterrey,PATRICIA.CASTRO1605@MAIL.COM,2025-02-27,Email Marketing,VIP
+664,Laura Gonzalez,Monterrey,laura.gonzalez664@mail.com,2024-11-17,Social Media,New
+1016,Not specified,Monterrey,carlos.chavez1016@mail.com,2024-03-24,Google Ads,New
+575,DIEGO GARCIA,Leon,diego.garcia575@mail.com,2024-09-13,Marketplace Ads,Returning
+316,Juan Lopez,Monterrey,juan.lopez316@mail.com,2024-02-10,Email Marketing,New
+743,Miguel Cruz,Merida,miguel.cruz743@mail.com,2025-10-30,Google Ads,New
+1355,Raul Gonzalez,Mexico City,raul.gonzalez1355@mail.com,2025-07-07,Referral,Inactive
+2097,Gabriela Hernandez,Queretaro,gabriela.hernandez2097@mail.com,2025-06-30,Social Media,Returning
+1698,Monica Flores,Merida,monica.flores1698@mail.com,2025-02-12,Google Ads,New
+787,Isabella Gonzalez,Toluca,isabella.gonzalez787@mail.com,2025-05-06,Referral,New
+1887,Lucia Hernandez,Cancun,lucia.hernandez1887@mail.com,2024-04-20,Organic,Returning
+962,EDUARDO AGUILAR,Leon,eduardo.aguilar962@mail.com,2024-09-16,Referral,VIP
+27,Jose Gonzalez,Merida,jose.gonzalez27@mail.com,2025-02-25,Marketplace Ads,VIP
+1442,Sergio Rodriguez,Toluca,sergio.rodriguez1442@mail.com,2025-01-10,Social Media,New
+1207,Jose Rodriguez,Tijuana,jose.rodriguez1207@mail.com,2025-09-18,Marketplace Ads,New
+667,Camila Lopez,Puebla,camila.lopez667@mail.com,2024-10-11,Google Ads,Returning
+257,Elena Medina,Cancun,elena.medina257@mail.com,2025-06-07,Marketplace Ads,Inactive
+1501,Valentina Diaz,Toluca,valentina.diaz1501@mail.com,2025-07-01,Not specified,VIP
+1516,Manuel Torres,Merida,manuel.torres1516@mail.com,2024-09-06,Marketplace Ads,Returning
+967,Mariana Lopez,Guadalajara,Not specified,2024-10-27,Email Marketing,Returning
+683,Victoria Aguilar,Monterrey,victoria.aguilar683@mail.com,2025-05-28,Marketplace Ads,Inactive
+689,Carlos Diaz,Leon,CARLOS.DIAZ689@MAIL.COM,2024-11-07,Social Media,New
+864,Sofia Castillo,Monterrey,sofia.castillo864@mail.com,2024-02-27,Organic,Returning
+499,JOSE GUTIERREZ,Merida,jose.gutierrez499@mail.com,2025-08-20,Social Media,VIP
+42,Eduardo Ramirez,Leon,eduardo.ramirez42@mail.com,2025-07-06,Social Media,Inactive
+992,Fernando Castro,Guadalajara,fernando.castro992@mail.com,2025-02-08,Google Ads,Inactive
+1781,Luis Gutierrez,Merida,luis.gutierrez1781@mail.com,2025-10-20,Organic,VIP
+100,Paula Aguilar,Mexico City,paula.aguilar100@mail.com,2024-11-13,Organic,Returning
+1511,Daniela Aguilar,Tijuana,daniela.aguilar1511@mail.com,2024-06-12,Email Marketing,Inactive
+923,Ricardo Torres,Mexico City,ricardo.torres923@mail.com,2024-11-29,Email Marketing,Returning
+1354,MIGUEL ORTIZ,Merida,miguel.ortiz1354@mail.com,2025-03-30,Referral,Returning
+2004,DANIELA JIMENEZ,Tijuana,daniela.jimenez2004@mail.com,2024-12-31,Marketplace Ads,Returning
+721,Diego Reyes,Cancun,diego.reyes721@mail.com,2024-12-15,Organic,VIP
+437,Luis Ramirez,Tijuana,luis.ramirez437@mail.com,2024-03-02,Referral,Inactive
+1101,Lucia Martinez,Merida,lucia.martinez1101@mail.com,2025-07-18,Organic,New
+1900,Ana Ramirez,Leon,ana.ramirez1900@mail.com,2024-03-31,Google Ads,VIP
+1478,Jorge Ramos,Queretaro,jorge.ramos1478@mail.com,2024-07-01,Marketplace Ads,Returning
+1814,Juan Jimenez,Cancun,juan.jimenez1814@mail.com,2024-09-09,Referral,New
+517,Valentina Ramos,Monterrey,valentina.ramos517@mail.com,2025-10-05,Referral,New
+1117,Isabella Aguilar,Queretaro,isabella.aguilar1117@mail.com,2024-08-03,Google Ads,Returning
+157,JAVIER MEDINA,Mexico City,javier.medina157@mail.com,2025-04-19,Marketplace Ads,Returning
+2117,Mariana Rodriguez,Merida,mariana.rodriguez2117@mail.com,2025-07-09,Google Ads,New
+420,Alejandro Martinez,Cancun,Not specified,2025-02-17,Google Ads,VIP
+832,Laura Castillo,Guadalajara,laura.castillo832@mail.com,2025-03-18,Organic,New
+1729,Ricardo Chavez,Toluca,ricardo.chavez1729@mail.com,2025-08-26,Marketplace Ads,Returning
+778,Juan Morales,Puebla,juan.morales778@mail.com,2025-10-14,Organic,Returning
+503,Ricardo Rodriguez,Cancun,ricardo.rodriguez503@mail.com,2024-08-19,Email Marketing,Returning
+1854,Manuel Ramos,Merida,manuel.ramos1854@mail.com,2024-06-03,Google Ads,Returning
+938,Lucia Castro,Puebla,lucia.castro938@mail.com,2024-03-27,Not specified,Returning
+1427,MANUEL PEREZ,Tijuana,manuel.perez1427@mail.com,2025-08-01,Organic,Returning
+1619,Ana Hernandez,Leon,Not specified,2024-03-18,Organic,Returning
+1719,Sofia Rodriguez,Monterrey,sofia.rodriguez1719@mail.com,2024-09-14,Marketplace Ads,Inactive
+1543,Manuel Vasquez,Cancun,manuel.vasquez1543@mail.com,2025-11-21,Google Ads,Returning
+350,Daniela Torres,Toluca,daniela.torres350@mail.com,2025-02-26,Google Ads,VIP
+1537,Isabella Gomez,Not specified,isabella.gomez1537@mail.com,2024-03-12,Email Marketing,Returning
+1057,Pedro Aguilar,Monterrey,pedro.aguilar1057@mail.com,2025-12-12,Not specified,New
+636,Isabella Sanchez,Merida,isabella.sanchez636@mail.com,2025-11-23,Social Media,Returning
+1702,Roberto Martinez,Queretaro,Not specified,2025-05-12,Email Marketing,Inactive
+319,SOFIA CHAVEZ,Leon,sofia.chavez319@mail.com,2025-09-06,Social Media,VIP
+1791,Carlos Hernandez,Monterrey,carlos.hernandez1791@mail.com,2025-05-06,Social Media,New
+544,Raul Flores,Queretaro,raul.flores544@mail.com,2025-03-03,Organic,New
+356,Maria Rodriguez,Leon,maria.rodriguez356@mail.com,2024-06-07,Not specified,VIP
+2128,Diego Gomez,Monterrey,diego.gomez2128@mail.com,2025-08-31,Google Ads,Inactive
+494,Carlos Hernandez,Leon,carlos.hernandez494@mail.com,2024-05-17,Social Media,New
+2157,Ana Lopez,Queretaro,ana.lopez2157@mail.com,2025-11-04,Social Media,Inactive
+1606,Luis Rodriguez,Mexico City,luis.rodriguez1606@mail.com,2025-04-06,Organic,VIP
+724,Francisco Ramos,Guadalajara,francisco.ramos724@mail.com,2025-05-14,Social Media,Returning
+181,Maria Gomez,Cancun,maria.gomez181@mail.com,2024-12-03,Organic,New
+2065,Eduardo Gonzalez,Queretaro,eduardo.gonzalez2065@mail.com,2024-11-03,Social Media,Returning
+245,Alejandro Aguilar,Cancun,alejandro.aguilar245@mail.com,2024-03-03,Organic,VIP
+167,Fernando Lopez,Puebla,fernando.lopez167@mail.com,2024-09-08,Organic,Returning
+2015,CARLOS PEREZ,Puebla,CARLOS.PEREZ2015@MAIL.COM,2024-03-19,Email Marketing,Returning
+393,Diego Gomez,Mexico City,diego.gomez393@mail.com,2024-12-09,Email Marketing,VIP
+1230,Miguel Rivera,Cancun,miguel.rivera1230@mail.com,2025-10-15,Google Ads,Returning
+941,Paula Gomez,Queretaro,paula.gomez941@mail.com,2024-01-30,Social Media,New
+1059,Paula Flores,Puebla,paula.flores1059@mail.com,2025-09-26,Email Marketing,Inactive
+86,Carmen Flores,Guadalajara,carmen.flores86@mail.com,2025-10-10,Email Marketing,Returning
+747,Maria Gonzalez,Queretaro,MARIA.GONZALEZ747@MAIL.COM,2024-07-16,Email Marketing,New
+1181,Monica Castillo,Monterrey,monica.castillo1181@mail.com,2024-10-09,Not specified,Returning
+1932,Ana Torres,Merida,ana.torres1932@mail.com,2025-08-27,Email Marketing,New
+1525,Patricia Sanchez,Puebla,PATRICIA.SANCHEZ1525@MAIL.COM,2025-08-12,Organic,Returning
+913,Elena Sanchez,Monterrey,elena.sanchez913@mail.com,2025-10-28,Google Ads,New
+1664,Mariana Lopez,Cancun,mariana.lopez1664@mail.com,2025-07-17,Google Ads,Returning
+1329,Elena Gomez,Tijuana,elena.gomez1329@mail.com,2024-01-31,Email Marketing,VIP
+1498,Ana Rivera,Guadalajara,ana.rivera1498@mail.com,2024-11-10,Referral,Returning
+2008,Luis Torres,Leon,luis.torres2008@mail.com,2024-04-05,Email Marketing,Returning
+381,Ana Ramos,Tijuana,ana.ramos381@mail.com,2024-01-31,Email Marketing,Inactive
+1984,Gabriela Garcia,Puebla,gabriela.garcia1984@mail.com,2024-01-23,Email Marketing,VIP
+2137,Andres Sanchez,Toluca,andres.sanchez2137@mail.com,2024-08-14,Not specified,New
+1039,Sofia Castro,Not specified,sofia.castro1039@mail.com,2025-10-11,Marketplace Ads,Returning
+510,Miguel Sanchez,Toluca,miguel.sanchez510@mail.com,2025-06-18,Marketplace Ads,VIP
+1761,Pedro Vargas,Tijuana,pedro.vargas1761@mail.com,2025-09-14,Organic,Inactive
+22,ALEJANDRO VASQUEZ,Puebla,alejandro.vasquez22@mail.com,2024-06-10,Organic,VIP
+1480,Diego Flores,Cancun,diego.flores1480@mail.com,2025-03-21,Not specified,Returning
+1721,Gabriela Medina,Merida,gabriela.medina1721@mail.com,2025-02-02,Social Media,Inactive
+188,Andrea Aguilar,Not specified,andrea.aguilar188@mail.com,2024-04-09,Organic,Returning
+1015,ISABELLA MENDOZA,Guadalajara,isabella.mendoza1015@mail.com,2024-12-15,Email Marketing,New
+1408,Valentina Garcia,Leon,valentina.garcia1408@mail.com,2024-08-15,Referral,New
+394,Not specified,Leon,Not specified,2024-07-04,Social Media,VIP
+171,Carlos Reyes,Puebla,carlos.reyes171@mail.com,2024-09-15,Referral,New
+1571,Alejandro Gonzalez,Cancun,alejandro.gonzalez1571@mail.com,2024-01-18,Organic,Returning
+75,MIGUEL RAMOS,Mexico City,miguel.ramos75@mail.com,2024-02-04,Email Marketing,Returning
+1159,Lucia Castillo,Merida,lucia.castillo1159@mail.com,2025-07-23,Marketplace Ads,New
+1488,Alejandro Jimenez,Tijuana,ALEJANDRO.JIMENEZ1488@MAIL.COM,2025-09-02,Referral,Returning
+10,Valentina Reyes,Queretaro,valentina.reyes10@mail.com,2025-06-03,Email Marketing,New
+11,Victoria Garcia,Merida,victoria.garcia11@mail.com,2024-11-10,Google Ads,New
+1334,PAULA CASTRO,Guadalajara,paula.castro1334@mail.com,2024-08-18,Referral,New
+1935,Miguel Morales,Merida,Not specified,2025-04-22,Google Ads,Returning
+827,Lucia Torres,Monterrey,lucia.torres827@mail.com,2025-08-26,Email Marketing,New
+1239,Pedro Reyes,Merida,pedro.reyes1239@mail.com,2024-05-20,Referral,Returning
+1584,Mariana Gonzalez,Guadalajara,mariana.gonzalez1584@mail.com,2025-01-28,Not specified,Returning
+1372,Sofia Cruz,Toluca,sofia.cruz1372@mail.com,2024-09-18,Organic,Inactive
+285,Lucia Medina,Toluca,lucia.medina285@mail.com,2024-06-30,Marketplace Ads,Returning
+1585,Francisco Vargas,Guadalajara,francisco.vargas1585@mail.com,2025-12-07,Social Media,New
+617,Ricardo Perez,Leon,ricardo.perez617@mail.com,2025-10-16,Not specified,Returning
+1274,Daniela Mendoza,Leon,daniela.mendoza1274@mail.com,2025-06-12,Social Media,Returning
+1990,Mariana Morales,Tijuana,Not specified,2024-11-29,Social Media,Returning
+1974,Daniela Hernandez,Toluca,daniela.hernandez1974@mail.com,2024-08-23,Social Media,Returning
+1150,Alejandro Torres,Leon,alejandro.torres1150@mail.com,2024-10-09,Organic,Inactive
+2147,Patricia Rodriguez,Guadalajara,patricia.rodriguez2147@mail.com,2025-03-03,Marketplace Ads,New
+1878,Andres Gonzalez,Leon,andres.gonzalez1878@mail.com,2024-11-24,Social Media,New
+474,Natalia Gomez,Tijuana,natalia.gomez474@mail.com,2025-01-16,Social Media,New
+140,LAURA PEREZ,Merida,laura.perez140@mail.com,2025-02-26,Marketplace Ads,New
+1190,Juan Castillo,Queretaro,juan.castillo1190@mail.com,2025-02-21,Marketplace Ads,New
+1251,Valentina Medina,Merida,valentina.medina1251@mail.com,2024-06-07,Email Marketing,Inactive
+1927,Andres Ortiz,Merida,andres.ortiz1927@mail.com,2024-12-16,Social Media,New
+192,Alejandro Castro,Monterrey,alejandro.castro192@mail.com,2025-12-23,Referral,Inactive
+1257,Ana Ortiz,Mexico City,ana.ortiz1257@mail.com,2024-09-28,Email Marketing,Returning
+56,Francisco Castillo,Queretaro,francisco.castillo56@mail.com,2025-12-24,Referral,Returning
+483,Elena Castro,Toluca,elena.castro483@mail.com,2024-04-26,Organic,Returning
+1972,Carlos Cruz,Puebla,carlos.cruz1972@mail.com,2024-04-05,Organic,Returning
+1704,PATRICIA HERNANDEZ,Puebla,patricia.hernandez1704@mail.com,2025-08-29,Not specified,Inactive
+321,Raul Hernandez,Queretaro,raul.hernandez321@mail.com,2024-08-26,Social Media,New
+2077,Mariana Mendoza,Leon,mariana.mendoza2077@mail.com,2025-10-06,Marketplace Ads,New
+755,Raul Garcia,Cancun,raul.garcia755@mail.com,2025-04-17,Referral,New
+1042,Mariana Hernandez,Leon,mariana.hernandez1042@mail.com,2025-09-09,Marketplace Ads,Returning
+1473,Roberto Vargas,Puebla,roberto.vargas1473@mail.com,2025-05-10,Organic,Inactive
+431,Laura Rodriguez,Tijuana,laura.rodriguez431@mail.com,2025-05-02,Marketplace Ads,Inactive
+210,Raul Diaz,Monterrey,RAUL.DIAZ210@MAIL.COM,2024-03-15,Social Media,Returning
+1696,Pedro Reyes,Not specified,pedro.reyes1696@mail.com,2025-06-01,Marketplace Ads,Inactive
+1586,Not specified,Tijuana,Not specified,2024-05-28,Organic,New
+1712,Miguel Gonzalez,Guadalajara,miguel.gonzalez1712@mail.com,2024-11-30,Referral,Returning
+208,Carmen Sanchez,Cancun,carmen.sanchez208@mail.com,2024-10-18,Marketplace Ads,New
+238,Not specified,Puebla,gabriela.cruz238@mail.com,2024-03-10,Referral,New
+1004,Raul Mendoza,Tijuana,raul.mendoza1004@mail.com,2024-07-21,Google Ads,Returning
+1815,Ricardo Vasquez,Mexico City,ricardo.vasquez1815@mail.com,2024-03-17,Organic,New
+346,Monica Cruz,Toluca,monica.cruz346@mail.com,2025-09-03,Organic,Returning
+963,Ricardo Mendoza,Puebla,ricardo.mendoza963@mail.com,2025-07-14,Marketplace Ads,New
+1396,Gabriela Gonzalez,Cancun,gabriela.gonzalez1396@mail.com,2025-01-15,Email Marketing,Returning
+1754,Lucia Flores,Toluca,lucia.flores1754@mail.com,2025-04-03,Social Media,Returning
+2138,Javier Diaz,Monterrey,javier.diaz2138@mail.com,2024-09-16,Social Media,Returning
+2082,Eduardo Vargas,Tijuana,eduardo.vargas2082@mail.com,2025-07-10,Google Ads,VIP
+458,Elena Gomez,Guadalajara,ELENA.GOMEZ458@MAIL.COM,2024-09-03,Social Media,Returning
+1200,Monica Morales,Guadalajara,monica.morales1200@mail.com,2025-03-03,Social Media,Returning
+301,Luis Rivera,Guadalajara,luis.rivera301@mail.com,2024-11-04,Email Marketing,New
+1443,Gabriela Jimenez,Monterrey,gabriela.jimenez1443@mail.com,2025-06-16,Google Ads,Returning
+460,Natalia Ramos,Mexico City,natalia.ramos460@mail.com,2024-03-13,Organic,VIP
+943,Maria Torres,Queretaro,maria.torres943@mail.com,2025-07-06,Referral,Inactive
+1399,Jose Garcia,Guadalajara,jose.garcia1399@mail.com,2025-06-27,Referral,Inactive
+2013,Paula Medina,Puebla,paula.medina2013@mail.com,2024-09-25,Referral,New
+1260,Carmen Garcia,Cancun,CARMEN.GARCIA1260@MAIL.COM,2025-08-23,Marketplace Ads,New
+1843,Gabriela Vargas,Merida,gabriela.vargas1843@mail.com,2024-08-15,Not specified,New
+475,Eduardo Aguilar,Monterrey,eduardo.aguilar475@mail.com,2025-03-10,Marketplace Ads,VIP
+1315,Elena Ramirez,Leon,elena.ramirez1315@mail.com,2025-03-16,Referral,Returning
+1375,MONICA ORTIZ,Cancun,monica.ortiz1375@mail.com,2025-08-05,Not specified,Returning
+1109,Mariana Rodriguez,Queretaro,mariana.rodriguez1109@mail.com,2024-09-20,Social Media,VIP
+464,Manuel Castillo,Toluca,manuel.castillo464@mail.com,2025-04-07,Email Marketing,Returning
+6,Sergio Medina,Mexico City,sergio.medina6@mail.com,2024-11-19,Organic,New
+842,Natalia Ortiz,Monterrey,natalia.ortiz842@mail.com,2025-02-09,Marketplace Ads,New
+327,Juan Rivera,Mexico City,juan.rivera327@mail.com,2024-03-29,Referral,VIP
+1381,Miguel Castillo,Not specified,miguel.castillo1381@mail.com,2024-05-10,Marketplace Ads,VIP
+1418,Gabriela Flores,Mexico City,gabriela.flores1418@mail.com,2025-11-17,Social Media,Returning
+1359,Laura Flores,Monterrey,laura.flores1359@mail.com,2024-12-21,Marketplace Ads,Returning
+1805,Diego Mendoza,Mexico City,Not specified,2024-10-07,Email Marketing,Returning
+893,Roberto Morales,Mexico City,roberto.morales893@mail.com,2024-12-20,Organic,New
+1084,Patricia Flores,Monterrey,PATRICIA.FLORES1084@MAIL.COM,2025-01-27,Google Ads,Returning
+14,ANA SANCHEZ,Mexico City,ana.sanchez14@mail.com,2024-03-13,Email Marketing,New
+1154,Daniela Gutierrez,Tijuana,daniela.gutierrez1154@mail.com,2025-09-08,Email Marketing,Returning
+695,Elena Ramirez,Puebla,elena.ramirez695@mail.com,2024-10-01,Email Marketing,New
+388,Lucia Gomez,Cancun,lucia.gomez388@mail.com,2025-01-24,Marketplace Ads,New
+524,Alejandro Chavez,Cancun,alejandro.chavez524@mail.com,2024-02-16,Not specified,New
+1560,Alejandro Ramos,Tijuana,ALEJANDRO.RAMOS1560@MAIL.COM,2024-08-15,Referral,Inactive
+2166,Luis Torres,Puebla,luis.torres2166@mail.com,2024-04-22,Email Marketing,New
+1622,SOFIA CASTILLO,Cancun,sofia.castillo1622@mail.com,2025-04-04,Google Ads,New
+1286,JORGE AGUILAR,Merida,jorge.aguilar1286@mail.com,2025-09-21,Email Marketing,Returning
+604,Carmen Aguilar,Puebla,carmen.aguilar604@mail.com,2024-03-14,Referral,New
+843,JUAN CASTRO,Toluca,juan.castro843@mail.com,2025-02-11,Organic,New
+323,Daniela Vargas,Puebla,daniela.vargas323@mail.com,2025-07-24,Organic,New
+2023,Monica Torres,Merida,monica.torres2023@mail.com,2025-02-20,Marketplace Ads,VIP
+2146,Pedro Aguilar,Tijuana,pedro.aguilar2146@mail.com,2025-04-16,Not specified,New
+1014,Carmen Aguilar,Merida,carmen.aguilar1014@mail.com,2024-04-26,Social Media,VIP
+1732,Andres Medina,Toluca,andres.medina1732@mail.com,2024-11-07,Organic,New
+1939,Carlos Gutierrez,Tijuana,carlos.gutierrez1939@mail.com,2024-03-18,Referral,Returning
+1111,Ana Diaz,Tijuana,ana.diaz1111@mail.com,2025-04-29,Social Media,New
+1520,Isabella Gutierrez,Not specified,isabella.gutierrez1520@mail.com,2024-04-13,Organic,New
+555,Eduardo Gomez,Toluca,eduardo.gomez555@mail.com,2024-11-17,Referral,New
+2044,Victoria Ramirez,Leon,victoria.ramirez2044@mail.com,2024-03-30,Marketplace Ads,New
+831,Juan Vasquez,Puebla,juan.vasquez831@mail.com,2024-01-27,Referral,New
+1734,Elena Rodriguez,Guadalajara,elena.rodriguez1734@mail.com,2024-07-23,Marketplace Ads,Returning
+456,Raul Ortiz,Guadalajara,Not specified,2025-06-18,Organic,VIP
+308,Valentina Ramos,Queretaro,valentina.ramos308@mail.com,2024-05-23,Email Marketing,New
+73,Andrea Castro,Tijuana,Not specified,2024-04-19,Google Ads,Returning
+258,Gabriela Ramirez,Queretaro,gabriela.ramirez258@mail.com,2025-10-29,Referral,New
+1646,Elena Ramirez,Leon,elena.ramirez1646@mail.com,2025-01-19,Social Media,Returning
+3,GABRIELA HERNANDEZ,Guadalajara,gabriela.hernandez3@mail.com,2025-09-10,Referral,VIP
+1303,Monica Cruz,Toluca,monica.cruz1303@mail.com,2024-11-15,Marketplace Ads,VIP
+1908,Victoria Gomez,Toluca,victoria.gomez1908@mail.com,2025-07-24,Referral,Inactive
+1358,MARIA VASQUEZ,Monterrey,maria.vasquez1358@mail.com,2025-08-02,Referral,VIP
+2164,Fernando Mendoza,Cancun,fernando.mendoza2164@mail.com,2025-07-24,Organic,VIP
+930,Pedro Castro,Cancun,pedro.castro930@mail.com,2025-09-16,Marketplace Ads,Inactive
+1847,Sofia Rodriguez,Cancun,sofia.rodriguez1847@mail.com,2025-08-13,Google Ads,Returning
+480,Sergio Cruz,Monterrey,sergio.cruz480@mail.com,2024-10-06,Referral,Returning
+2179,Raul Castillo,Mexico City,raul.castillo2179@mail.com,2024-10-11,Email Marketing,New
+1709,Victoria Chavez,Merida,victoria.chavez1709@mail.com,2025-01-24,Social Media,New
+910,Natalia Gomez,Leon,natalia.gomez910@mail.com,2025-06-21,Organic,New
+118,Natalia Diaz,Leon,natalia.diaz118@mail.com,2025-01-30,Referral,Inactive
+1508,Diego Ortiz,Merida,diego.ortiz1508@mail.com,2025-05-17,Referral,Returning
+2035,Miguel Medina,Guadalajara,miguel.medina2035@mail.com,2024-07-17,Email Marketing,Returning
+1030,Carmen Reyes,Cancun,carmen.reyes1030@mail.com,2024-09-29,Social Media,Returning
+1235,MANUEL GONZALEZ,Toluca,manuel.gonzalez1235@mail.com,2024-12-07,Email Marketing,New
+467,Gabriela Ramos,Merida,gabriela.ramos467@mail.com,2025-11-12,Marketplace Ads,Returning
+2144,Miguel Ramirez,Mexico City,miguel.ramirez2144@mail.com,2025-03-16,Social Media,Returning
+1976,Natalia Garcia,Queretaro,natalia.garcia1976@mail.com,2024-12-25,Marketplace Ads,VIP
+446,Lucia Flores,Tijuana,Not specified,2025-12-01,Email Marketing,Returning
+1829,PAULA RODRIGUEZ,Guadalajara,paula.rodriguez1829@mail.com,2024-10-01,Organic,Returning
+1036,Raul Rodriguez,Mexico City,raul.rodriguez1036@mail.com,2025-12-31,Google Ads,Returning
+1199,Andres Gonzalez,Guadalajara,andres.gonzalez1199@mail.com,2024-10-28,Google Ads,VIP
+1999,Ana Cruz,Guadalajara,ana.cruz1999@mail.com,2024-11-04,Referral,VIP
+777,Alejandro Vasquez,Toluca,alejandro.vasquez777@mail.com,2025-07-28,Google Ads,Inactive
+605,Miguel Castro,Toluca,miguel.castro605@mail.com,2024-01-09,Referral,New
+569,PATRICIA CRUZ,Toluca,patricia.cruz569@mail.com,2025-02-15,Email Marketing,New
+1869,Camila Diaz,Cancun,camila.diaz1869@mail.com,2025-06-05,Google Ads,Inactive
+2198,Eduardo Mendoza,Queretaro,eduardo.mendoza2198@mail.com,2024-10-12,Google Ads,VIP
+1079,Camila Chavez,Merida,camila.chavez1079@mail.com,2025-10-25,Organic,Returning
+1093,Manuel Diaz,Puebla,manuel.diaz1093@mail.com,2024-07-19,Email Marketing,Returning
+1258,Camila Castillo,Merida,camila.castillo1258@mail.com,2024-12-31,Google Ads,New
+85,Juan Jimenez,Toluca,juan.jimenez85@mail.com,2025-10-20,Social Media,New
+1963,Camila Morales,Toluca,camila.morales1963@mail.com,2025-08-10,Google Ads,Returning
+1991,Fernando Ramirez,Monterrey,Not specified,2024-07-31,Referral,Returning
+1438,Andres Ramirez,Tijuana,andres.ramirez1438@mail.com,2024-03-27,Social Media,New
+1212,Mariana Hernandez,Guadalajara,mariana.hernandez1212@mail.com,2024-07-28,Google Ads,Returning
+756,LUIS MORALES,Tijuana,luis.morales756@mail.com,2024-10-08,Referral,VIP
+1678,MIGUEL GOMEZ,Mexico City,miguel.gomez1678@mail.com,2024-10-23,Referral,New
+152,Camila Mendoza,Cancun,camila.mendoza152@mail.com,2024-03-24,Email Marketing,Returning
+1888,Roberto Reyes,Puebla,roberto.reyes1888@mail.com,2024-09-29,Social Media,New
+1989,Carmen Castro,Leon,carmen.castro1989@mail.com,2024-03-23,Social Media,Inactive
+389,Francisco Cruz,Mexico City,francisco.cruz389@mail.com,2024-09-08,Email Marketing,Returning
+1162,DIEGO PEREZ,Tijuana,diego.perez1162@mail.com,2024-08-22,Marketplace Ads,VIP
+732,Patricia Chavez,Merida,patricia.chavez732@mail.com,2025-04-14,Google Ads,Returning
+173,Carlos Vasquez,Mexico City,carlos.vasquez173@mail.com,2024-10-04,Social Media,Inactive
+1460,Laura Martinez,Tijuana,laura.martinez1460@mail.com,2024-06-04,Email Marketing,New
+531,Gabriela Rodriguez,Leon,GABRIELA.RODRIGUEZ531@MAIL.COM,2025-08-05,Google Ads,New
+1839,Alejandro Sanchez,Toluca,alejandro.sanchez1839@mail.com,2025-05-05,Marketplace Ads,Returning
+766,Valentina Chavez,Cancun,valentina.chavez766@mail.com,2025-03-19,Social Media,Returning
+736,Lucia Ramos,Cancun,lucia.ramos736@mail.com,2024-04-11,Social Media,VIP
+1362,Alejandro Lopez,Puebla,alejandro.lopez1362@mail.com,2025-06-02,Email Marketing,Returning
+1858,Luis Vasquez,Not specified,luis.vasquez1858@mail.com,2024-05-22,Social Media,New
+1682,Ricardo Ortiz,Tijuana,ricardo.ortiz1682@mail.com,2025-08-05,Email Marketing,Inactive
+1684,Fernando Castro,Queretaro,fernando.castro1684@mail.com,2025-05-17,Referral,New
+375,Alejandro Chavez,Leon,alejandro.chavez375@mail.com,2025-03-27,Social Media,Inactive
+1420,Carmen Lopez,Puebla,carmen.lopez1420@mail.com,2025-03-16,Email Marketing,Returning
+710,ISABELLA RIVERA,Mexico City,isabella.rivera710@mail.com,2024-05-16,Social Media,New
+2125,Andres Ramos,Queretaro,andres.ramos2125@mail.com,2025-04-18,Email Marketing,Returning
+1185,Victoria Mendoza,Not specified,victoria.mendoza1185@mail.com,2025-05-27,Organic,VIP
+1075,Paula Castro,Toluca,paula.castro1075@mail.com,2025-12-05,Email Marketing,Returning
+1925,Victoria Chavez,Merida,victoria.chavez1925@mail.com,2024-04-12,Social Media,New
+2053,NATALIA JIMENEZ,Guadalajara,natalia.jimenez2053@mail.com,2024-12-31,Referral,Returning
+671,Paula Gutierrez,Leon,Not specified,2024-12-23,Marketplace Ads,Returning
+33,Francisco Vargas,Leon,francisco.vargas33@mail.com,2024-06-22,Marketplace Ads,New
+239,Victoria Vasquez,Toluca,victoria.vasquez239@mail.com,2025-05-05,Not specified,Returning
+128,Carmen Ramirez,Toluca,carmen.ramirez128@mail.com,2025-10-02,Referral,Returning
+355,Paula Perez,Mexico City,paula.perez355@mail.com,2024-08-11,Social Media,New
+165,Camila Gomez,Toluca,camila.gomez165@mail.com,2024-10-16,Organic,Returning
+1477,Daniela Sanchez,Cancun,daniela.sanchez1477@mail.com,2025-09-13,Organic,Inactive
+2194,CAMILA MENDOZA,Tijuana,camila.mendoza2194@mail.com,2024-05-04,Organic,Returning
+1521,Manuel Morales,Not specified,manuel.morales1521@mail.com,2025-07-11,Email Marketing,Returning
+1956,Daniela Ortiz,Cancun,daniela.ortiz1956@mail.com,2024-08-21,Organic,Returning
+493,Victoria Ramirez,Cancun,victoria.ramirez493@mail.com,2025-10-21,Organic,Returning
+473,DANIELA PEREZ,Toluca,daniela.perez473@mail.com,2025-11-24,Marketplace Ads,Inactive
+974,Camila Vargas,Toluca,camila.vargas974@mail.com,2024-11-07,Referral,New
+1792,Mariana Diaz,Not specified,mariana.diaz1792@mail.com,2025-06-15,Google Ads,New
+1782,Roberto Castro,Guadalajara,Not specified,2024-01-27,Google Ads,Inactive
+2103,Eduardo Lopez,Leon,eduardo.lopez2103@mail.com,2024-07-07,Marketplace Ads,VIP
+90,Sofia Vargas,Guadalajara,sofia.vargas90@mail.com,2025-01-11,Social Media,VIP
+1575,Mariana Rodriguez,Toluca,mariana.rodriguez1575@mail.com,2024-09-02,Organic,New
+98,Laura Reyes,Merida,laura.reyes98@mail.com,2025-10-22,Google Ads,New
+1067,Manuel Rodriguez,Toluca,manuel.rodriguez1067@mail.com,2024-03-09,Social Media,New
+1024,Valentina Lopez,Monterrey,valentina.lopez1024@mail.com,2025-02-04,Organic,New
+2039,MARIANA MORALES,Toluca,mariana.morales2039@mail.com,2025-06-06,Email Marketing,Returning
+1602,Valentina Morales,Tijuana,valentina.morales1602@mail.com,2024-05-13,Organic,Returning
+450,Maria Ortiz,Guadalajara,maria.ortiz450@mail.com,2024-04-07,Email Marketing,Returning
+551,Carlos Lopez,Merida,carlos.lopez551@mail.com,2024-05-05,Google Ads,Returning
+1975,Jorge Hernandez,Queretaro,jorge.hernandez1975@mail.com,2024-10-30,Email Marketing,VIP
+1505,Lucia Ramirez,Not specified,LUCIA.RAMIREZ1505@MAIL.COM,2025-08-24,Email Marketing,Returning
+219,Andres Jimenez,Puebla,andres.jimenez219@mail.com,2025-02-23,Social Media,New
+179,Maria Torres,Guadalajara,maria.torres179@mail.com,2025-07-26,Google Ads,Returning
+434,Valentina Flores,Mexico City,valentina.flores434@mail.com,2024-01-13,Not specified,New
+1341,Miguel Diaz,Monterrey,miguel.diaz1341@mail.com,2024-12-08,Email Marketing,Returning
+1321,Jorge Reyes,Queretaro,jorge.reyes1321@mail.com,2024-08-22,Referral,VIP
+568,Jorge Gutierrez,Cancun,Not specified,2025-05-02,Email Marketing,VIP
+1937,Patricia Morales,Guadalajara,patricia.morales1937@mail.com,2024-05-30,Marketplace Ads,Returning
+1410,Carlos Garcia,Monterrey,carlos.garcia1410@mail.com,2025-10-22,Email Marketing,New
+742,Diego Flores,Guadalajara,diego.flores742@mail.com,2025-10-05,Email Marketing,New
+1306,Sergio Rivera,Tijuana,sergio.rivera1306@mail.com,2024-02-20,Social Media,Returning
+2121,FRANCISCO MEDINA,Queretaro,francisco.medina2121@mail.com,2024-07-21,Organic,Returning
+484,Miguel Medina,Cancun,MIGUEL.MEDINA484@MAIL.COM,2024-12-16,Google Ads,Returning
+1818,Jorge Cruz,Queretaro,jorge.cruz1818@mail.com,2025-12-14,Social Media,VIP
+1929,Carlos Diaz,Puebla,carlos.diaz1929@mail.com,2025-01-29,Social Media,Inactive
+2195,Ricardo Mendoza,Tijuana,ricardo.mendoza2195@mail.com,2025-03-09,Email Marketing,New
+438,Victoria Hernandez,Tijuana,victoria.hernandez438@mail.com,2025-10-20,Social Media,Inactive
+781,EDUARDO CRUZ,Toluca,eduardo.cruz781@mail.com,2025-03-07,Social Media,VIP
+549,Sofia Castro,Toluca,sofia.castro549@mail.com,2024-04-16,Marketplace Ads,New
+854,Valentina Lopez,Mexico City,valentina.lopez854@mail.com,2024-07-23,Marketplace Ads,New
+1086,Roberto Cruz,Guadalajara,roberto.cruz1086@mail.com,2025-02-22,Marketplace Ads,Returning
+2116,Daniela Gomez,Leon,daniela.gomez2116@mail.com,2024-01-19,Social Media,Returning
+783,Carlos Flores,Queretaro,carlos.flores783@mail.com,2025-12-08,Referral,VIP
+1768,Luis Diaz,Monterrey,luis.diaz1768@mail.com,2025-05-06,Google Ads,VIP
+1930,Diego Mendoza,Guadalajara,diego.mendoza1930@mail.com,2024-01-30,Email Marketing,New
+2056,Luis Cruz,Merida,luis.cruz2056@mail.com,2025-08-09,Marketplace Ads,Returning
+1008,CARLOS MENDOZA,Tijuana,carlos.mendoza1008@mail.com,2025-05-03,Google Ads,VIP
+1557,Isabella Ramirez,Mexico City,isabella.ramirez1557@mail.com,2025-01-19,Email Marketing,Returning
+1982,Andres Ramirez,Puebla,andres.ramirez1982@mail.com,2025-11-21,Email Marketing,Returning
+674,Lucia Reyes,Puebla,lucia.reyes674@mail.com,2024-03-30,Referral,Returning
+2189,Natalia Flores,Mexico City,natalia.flores2189@mail.com,2025-02-02,Social Media,New
+687,CARMEN CASTRO,Tijuana,carmen.castro687@mail.com,2025-12-17,Marketplace Ads,Inactive
+1632,VALENTINA CHAVEZ,Mexico City,valentina.chavez1632@mail.com,2025-11-01,Organic,Returning
+459,Carmen Garcia,Queretaro,carmen.garcia459@mail.com,2025-08-07,Marketplace Ads,Returning
+818,Sergio Chavez,Merida,Not specified,2025-10-29,Referral,Returning
+1268,Natalia Gomez,Monterrey,natalia.gomez1268@mail.com,2024-09-22,Social Media,VIP
+753,Roberto Torres,Toluca,roberto.torres753@mail.com,2025-07-28,Referral,Returning
+122,Francisco Rivera,Guadalajara,francisco.rivera122@mail.com,2025-06-26,Referral,Returning
+700,Jose Torres,Monterrey,jose.torres700@mail.com,2025-12-04,Email Marketing,New
+877,Andrea Gomez,Mexico City,andrea.gomez877@mail.com,2024-07-24,Google Ads,New
+1512,Pedro Flores,Toluca,pedro.flores1512@mail.com,2024-03-24,Email Marketing,New
+1041,Jorge Garcia,Cancun,jorge.garcia1041@mail.com,2025-07-23,Referral,Returning
+897,Alejandro Mendoza,Cancun,alejandro.mendoza897@mail.com,2025-01-06,Marketplace Ads,New
+579,Francisco Vargas,Not specified,francisco.vargas579@mail.com,2025-01-01,Organic,New
+1445,Lucia Lopez,Cancun,lucia.lopez1445@mail.com,2024-11-18,Google Ads,VIP
+856,Monica Ortiz,Puebla,monica.ortiz856@mail.com,2024-06-05,Social Media,Returning
+2051,Mariana Rodriguez,Tijuana,Not specified,2024-09-30,Marketplace Ads,VIP
+39,PATRICIA CASTILLO,Cancun,patricia.castillo39@mail.com,2024-01-07,Referral,New
+1318,Francisco Torres,Cancun,francisco.torres1318@mail.com,2025-05-18,Marketplace Ads,Inactive
+32,Eduardo Vargas,Monterrey,EDUARDO.VARGAS32@MAIL.COM,2024-11-04,Organic,Returning
+1705,Ricardo Flores,Puebla,ricardo.flores1705@mail.com,2025-04-16,Referral,Returning
+107,Diego Jimenez,Tijuana,diego.jimenez107@mail.com,2024-08-31,Organic,Returning
+24,Ricardo Reyes,Mexico City,ricardo.reyes24@mail.com,2024-10-10,Social Media,New
+711,Monica Diaz,Not specified,monica.diaz711@mail.com,2024-05-21,Not specified,Inactive
+70,Fernando Sanchez,Tijuana,Not specified,2025-10-10,Marketplace Ads,VIP
+200,Mariana Morales,Queretaro,mariana.morales200@mail.com,2025-01-19,Organic,New
+1903,Francisco Chavez,Monterrey,francisco.chavez1903@mail.com,2024-05-07,Marketplace Ads,New
+1120,Victoria Cruz,Tijuana,victoria.cruz1120@mail.com,2024-11-27,Organic,New
+2101,Pedro Ramirez,Tijuana,pedro.ramirez2101@mail.com,2024-12-23,Marketplace Ads,Returning
+1128,Gabriela Gonzalez,Puebla,gabriela.gonzalez1128@mail.com,2025-03-15,Social Media,New
+1191,Juan Reyes,Guadalajara,juan.reyes1191@mail.com,2025-03-12,Social Media,Inactive
+1817,Paula Castro,Monterrey,paula.castro1817@mail.com,2025-11-16,Social Media,New
+1271,Fernando Rodriguez,Guadalajara,fernando.rodriguez1271@mail.com,2025-02-19,Organic,Returning
+1174,Juan Ortiz,Leon,juan.ortiz1174@mail.com,2024-07-31,Google Ads,Returning
+1099,Patricia Aguilar,Monterrey,PATRICIA.AGUILAR1099@MAIL.COM,2024-11-05,Organic,New
+2130,Luis Ramirez,Merida,luis.ramirez2130@mail.com,2024-01-14,Social Media,Returning
+1243,Laura Aguilar,Merida,LAURA.AGUILAR1243@MAIL.COM,2024-01-06,Referral,New
+385,Carlos Lopez,Not specified,carlos.lopez385@mail.com,2025-09-12,Email Marketing,Returning
+1149,Ana Jimenez,Queretaro,ana.jimenez1149@mail.com,2024-10-21,Google Ads,New
+266,Maria Ramos,Puebla,maria.ramos266@mail.com,2024-12-18,Referral,New
+1593,Lucia Mendoza,Monterrey,lucia.mendoza1593@mail.com,2025-03-28,Social Media,New
+1017,Roberto Flores,Puebla,roberto.flores1017@mail.com,2024-07-21,Marketplace Ads,Inactive
+1459,JOSE DIAZ,Tijuana,jose.diaz1459@mail.com,2024-03-26,Google Ads,VIP
+1135,Eduardo Jimenez,Merida,eduardo.jimenez1135@mail.com,2024-03-28,Google Ads,VIP
+1065,Valentina Mendoza,Queretaro,valentina.mendoza1065@mail.com,2025-11-30,Email Marketing,VIP
+505,Andrea Vargas,Monterrey,andrea.vargas505@mail.com,2025-10-04,Marketplace Ads,Returning
+277,Laura Vasquez,Mexico City,laura.vasquez277@mail.com,2024-01-13,Marketplace Ads,VIP
+810,Gabriela Medina,Cancun,gabriela.medina810@mail.com,2024-01-29,Referral,Returning
+340,Gabriela Ramirez,Toluca,gabriela.ramirez340@mail.com,2024-09-20,Referral,New
+1841,JUAN RAMIREZ,Monterrey,juan.ramirez1841@mail.com,2024-12-04,Referral,New
+946,ANDRES GONZALEZ,Mexico City,ANDRES.GONZALEZ946@MAIL.COM,2024-08-31,Google Ads,Returning
+1867,Francisco Garcia,Tijuana,Not specified,2025-11-18,Google Ads,VIP
+186,Mariana Mendoza,Tijuana,mariana.mendoza186@mail.com,2024-04-10,Referral,New
+799,Jorge Castillo,Cancun,jorge.castillo799@mail.com,2024-09-26,Marketplace Ads,New
+931,Sofia Ramos,Monterrey,Not specified,2024-12-13,Organic,Returning
+745,Victoria Castro,Puebla,victoria.castro745@mail.com,2025-05-17,Social Media,Returning
+979,Jose Aguilar,Cancun,jose.aguilar979@mail.com,2024-03-12,Google Ads,New
+1121,Valentina Garcia,Monterrey,valentina.garcia1121@mail.com,2025-03-01,Social Media,Returning
+62,Ana Perez,Cancun,ana.perez62@mail.com,2025-10-02,Organic,VIP
+798,Ricardo Gomez,Guadalajara,ricardo.gomez798@mail.com,2024-06-10,Referral,New
+1654,Ana Ramirez,Not specified,ana.ramirez1654@mail.com,2025-12-17,Social Media,Returning
+652,Roberto Gutierrez,Queretaro,roberto.gutierrez652@mail.com,2024-07-13,Organic,Inactive
+2136,MARIANA GUTIERREZ,Merida,mariana.gutierrez2136@mail.com,2025-11-18,Email Marketing,VIP
+142,Andres Sanchez,Queretaro,andres.sanchez142@mail.com,2024-10-22,Marketplace Ads,New
+2078,Luis Hernandez,Toluca,Not specified,2025-12-13,Referral,New
+2076,Diego Flores,Tijuana,diego.flores2076@mail.com,2024-04-20,Email Marketing,Returning
+1332,Patricia Flores,Guadalajara,patricia.flores1332@mail.com,2024-01-18,Organic,VIP
+194,Fernando Lopez,Leon,fernando.lopez194@mail.com,2025-01-02,Social Media,Returning
+647,Carlos Jimenez,Not specified,carlos.jimenez647@mail.com,2024-05-26,Email Marketing,VIP
+1527,Gabriela Ortiz,Leon,gabriela.ortiz1527@mail.com,2025-05-17,Social Media,Returning
+34,Javier Aguilar,Mexico City,javier.aguilar34@mail.com,2025-09-17,Social Media,Returning
+2054,Andrea Flores,Toluca,andrea.flores2054@mail.com,2024-06-11,Organic,New
+801,Carmen Vasquez,Monterrey,carmen.vasquez801@mail.com,2024-04-16,Not specified,Returning
+58,Andrea Castillo,Tijuana,andrea.castillo58@mail.com,2025-05-27,Not specified,Returning
+939,Isabella Gonzalez,Monterrey,ISABELLA.GONZALEZ939@MAIL.COM,2024-05-23,Marketplace Ads,Returning
+2012,Juan Torres,Leon,juan.torres2012@mail.com,2024-08-06,Email Marketing,Returning
+359,MONICA GONZALEZ,Monterrey,MONICA.GONZALEZ359@MAIL.COM,2024-09-26,Email Marketing,Returning
+1070,Maria Torres,Monterrey,maria.torres1070@mail.com,2025-05-06,Google Ads,New
+1942,Ana Gonzalez,Toluca,ana.gonzalez1942@mail.com,2025-02-10,Social Media,New
+1540,Ricardo Flores,Queretaro,ricardo.flores1540@mail.com,2024-04-24,Organic,New
+69,MARIANA RAMOS,Merida,mariana.ramos69@mail.com,2025-06-30,Organic,Inactive
+1343,Raul Lopez,Merida,raul.lopez1343@mail.com,2024-01-01,Marketplace Ads,Returning
+292,Natalia Mendoza,Cancun,natalia.mendoza292@mail.com,2024-07-17,Referral,Returning
+47,Patricia Ramirez,Puebla,patricia.ramirez47@mail.com,2024-03-29,Referral,VIP
+924,Diego Flores,Cancun,diego.flores924@mail.com,2024-02-17,Marketplace Ads,Returning
+278,Carlos Diaz,Puebla,carlos.diaz278@mail.com,2025-11-10,Marketplace Ads,Returning
+2148,Carlos Ortiz,Mexico City,carlos.ortiz2148@mail.com,2025-11-03,Social Media,Returning
+2200,Alejandro Chavez,Mexico City,alejandro.chavez2200@mail.com,2025-02-01,Marketplace Ads,VIP
+225,Valentina Garcia,Leon,valentina.garcia225@mail.com,2025-07-17,Google Ads,New
+865,Jose Flores,Merida,jose.flores865@mail.com,2024-06-22,Email Marketing,Returning
+382,Javier Diaz,Monterrey,javier.diaz382@mail.com,2024-11-15,Email Marketing,New
+1778,Javier Ramirez,Toluca,javier.ramirez1778@mail.com,2024-08-01,Marketplace Ads,Returning
+365,Andrea Castillo,Guadalajara,andrea.castillo365@mail.com,2025-07-17,Organic,Returning
+2006,Juan Ramirez,Cancun,juan.ramirez2006@mail.com,2024-03-12,Social Media,Returning
+1391,Fernando Cruz,Monterrey,fernando.cruz1391@mail.com,2025-11-13,Social Media,Returning
+934,Sergio Sanchez,Not specified,sergio.sanchez934@mail.com,2025-03-10,Referral,New
+1025,Andres Morales,Leon,andres.morales1025@mail.com,2024-06-12,Organic,Inactive
+774,Alejandro Vasquez,Cancun,alejandro.vasquez774@mail.com,2024-10-09,Referral,New
+2089,Sofia Castro,Cancun,sofia.castro2089@mail.com,2025-01-11,Not specified,New
+67,Eduardo Rodriguez,Leon,eduardo.rodriguez67@mail.com,2025-01-25,Organic,Inactive
+1204,Carlos Vargas,Monterrey,carlos.vargas1204@mail.com,2025-06-25,Referral,Returning
+1056,Mariana Sanchez,Tijuana,mariana.sanchez1056@mail.com,2024-04-18,Google Ads,Returning
+868,Jose Mendoza,Mexico City,jose.mendoza868@mail.com,2025-04-16,Social Media,VIP
+29,Pedro Gomez,Toluca,Not specified,2024-01-29,Social Media,VIP
+295,Carmen Rivera,Puebla,carmen.rivera295@mail.com,2024-12-05,Referral,New
+114,Carmen Reyes,Guadalajara,Not specified,2025-07-11,Email Marketing,VIP
+246,Carmen Gomez,Mexico City,carmen.gomez246@mail.com,2025-06-13,Email Marketing,Returning
+1440,Patricia Diaz,Tijuana,patricia.diaz1440@mail.com,2025-07-07,Social Media,New
+1023,Andrea Cruz,Tijuana,andrea.cruz1023@mail.com,2024-01-26,Google Ads,VIP
+1186,Jose Gutierrez,Tijuana,JOSE.GUTIERREZ1186@MAIL.COM,2024-05-10,Email Marketing,Returning
+981,Carlos Rivera,Cancun,carlos.rivera981@mail.com,2024-04-12,Organic,New
+412,Valentina Castillo,Cancun,valentina.castillo412@mail.com,2025-12-07,Marketplace Ads,Returning
+1915,Raul Cruz,Leon,raul.cruz1915@mail.com,2025-10-12,Referral,Inactive
+1756,ANDREA REYES,Cancun,andrea.reyes1756@mail.com,2025-05-20,Email Marketing,New
+117,ANDRES VASQUEZ,Queretaro,andres.vasquez117@mail.com,2025-07-10,Organic,New
+2155,Sofia Garcia,Monterrey,sofia.garcia2155@mail.com,2025-03-14,Not specified,VIP
+1971,Juan Ramos,Queretaro,juan.ramos1971@mail.com,2025-07-05,Organic,New
+248,Monica Gomez,Queretaro,monica.gomez248@mail.com,2024-01-13,Marketplace Ads,Returning
+1514,Javier Medina,Guadalajara,javier.medina1514@mail.com,2025-11-03,Referral,Returning
+666,Raul Morales,Toluca,raul.morales666@mail.com,2024-12-26,Email Marketing,Returning
+752,Camila Vargas,Monterrey,CAMILA.VARGAS752@MAIL.COM,2024-05-05,Social Media,New
+1823,Fernando Reyes,Cancun,fernando.reyes1823@mail.com,2024-02-29,Social Media,Returning
+1352,Elena Mendoza,Puebla,Not specified,2024-06-04,Organic,Returning
+93,ANA VARGAS,Leon,ana.vargas93@mail.com,2025-05-12,Email Marketing,Returning
+1406,Sofia Reyes,Monterrey,sofia.reyes1406@mail.com,2024-01-28,Email Marketing,Returning
+115,RICARDO JIMENEZ,Guadalajara,ricardo.jimenez115@mail.com,2025-11-03,Marketplace Ads,New
+1377,Pedro Gutierrez,Monterrey,pedro.gutierrez1377@mail.com,2024-10-09,Referral,Inactive
+430,Sofia Medina,Tijuana,sofia.medina430@mail.com,2024-08-31,Marketplace Ads,Returning
+589,Roberto Cruz,Cancun,roberto.cruz589@mail.com,2024-12-13,Not specified,Inactive
+1964,DIEGO CASTILLO,Puebla,diego.castillo1964@mail.com,2024-01-14,Organic,New
+119,Carmen Diaz,Monterrey,carmen.diaz119@mail.com,2024-11-24,Social Media,New
+1414,Isabella Medina,Leon,isabella.medina1414@mail.com,2024-09-07,Social Media,VIP
+133,Sergio Perez,Leon,sergio.perez133@mail.com,2025-04-23,Organic,VIP
+1759,Raul Ramos,Toluca,raul.ramos1759@mail.com,2025-11-02,Social Media,Returning
+264,Victoria Flores,Monterrey,victoria.flores264@mail.com,2024-01-05,Organic,New
+1876,Andrea Aguilar,Guadalajara,andrea.aguilar1876@mail.com,2025-09-12,Email Marketing,Returning
+1314,Maria Aguilar,Monterrey,maria.aguilar1314@mail.com,2025-02-22,Not specified,VIP
+247,ANDRES LOPEZ,Guadalajara,andres.lopez247@mail.com,2025-03-21,Google Ads,Inactive
+1600,EDUARDO JIMENEZ,Merida,eduardo.jimenez1600@mail.com,2025-04-05,Organic,Inactive
+776,Not specified,Leon,luis.aguilar776@mail.com,2024-10-16,Email Marketing,New
+553,Andrea Castro,Merida,andrea.castro553@mail.com,2025-03-29,Google Ads,VIP
+1114,Carmen Rodriguez,Queretaro,carmen.rodriguez1114@mail.com,2025-08-19,Social Media,Inactive
+1217,Gabriela Jimenez,Cancun,gabriela.jimenez1217@mail.com,2025-03-12,Google Ads,VIP
+1710,Francisco Garcia,Monterrey,francisco.garcia1710@mail.com,2025-02-19,Social Media,New
+581,Juan Ramirez,Cancun,juan.ramirez581@mail.com,2024-07-19,Marketplace Ads,Returning
+1788,Maria Morales,Guadalajara,maria.morales1788@mail.com,2024-04-09,Social Media,Returning
+1461,Sofia Ramos,Cancun,sofia.ramos1461@mail.com,2025-11-11,Google Ads,New
+1661,Pedro Castro,Tijuana,pedro.castro1661@mail.com,2025-10-18,Referral,Returning
+1836,Patricia Gutierrez,Mexico City,patricia.gutierrez1836@mail.com,2024-10-11,Google Ads,Returning
+1171,Raul Ortiz,Leon,raul.ortiz1171@mail.com,2024-03-19,Not specified,New
+1143,Eduardo Garcia,Queretaro,eduardo.garcia1143@mail.com,2024-07-11,Organic,Returning
+1862,Roberto Ortiz,Guadalajara,roberto.ortiz1862@mail.com,2024-02-25,Organic,VIP
+197,Isabella Torres,Mexico City,isabella.torres197@mail.com,2024-12-22,Social Media,Returning
+534,Raul Chavez,Tijuana,raul.chavez534@mail.com,2025-09-20,Google Ads,Returning
+863,Jose Castro,Leon,jose.castro863@mail.com,2025-10-09,Organic,Returning
+1673,Miguel Sanchez,Tijuana,miguel.sanchez1673@mail.com,2025-04-19,Email Marketing,VIP
+1747,PAULA LOPEZ,Guadalajara,paula.lopez1747@mail.com,2025-03-26,Marketplace Ads,Returning
+1369,Juan Rivera,Toluca,JUAN.RIVERA1369@MAIL.COM,2025-02-27,Email Marketing,New
+898,Javier Castro,Leon,javier.castro898@mail.com,2025-04-05,Google Ads,Inactive
+1688,Miguel Mendoza,Guadalajara,miguel.mendoza1688@mail.com,2024-01-06,Marketplace Ads,VIP
+1051,Ana Torres,Cancun,ana.torres1051@mail.com,2025-04-28,Email Marketing,New
+677,Juan Chavez,Monterrey,juan.chavez677@mail.com,2025-06-20,Google Ads,New
+15,Isabella Aguilar,Tijuana,isabella.aguilar15@mail.com,2024-04-09,Marketplace Ads,Returning
+501,EDUARDO RAMIREZ,Leon,eduardo.ramirez501@mail.com,2024-11-20,Organic,Returning
+1994,Victoria Diaz,Tijuana,victoria.diaz1994@mail.com,2024-11-04,Email Marketing,Inactive
+1107,Andrea Aguilar,Cancun,andrea.aguilar1107@mail.com,2025-01-16,Organic,Inactive
+1726,Natalia Reyes,Leon,natalia.reyes1726@mail.com,2025-01-15,Email Marketing,Inactive
+241,Lucia Ramos,Tijuana,lucia.ramos241@mail.com,2024-04-13,Referral,New
+2011,Sergio Ramirez,Puebla,sergio.ramirez2011@mail.com,2025-03-08,Google Ads,Inactive
+601,Mariana Ramos,Cancun,mariana.ramos601@mail.com,2024-07-31,Google Ads,VIP
+876,Paula Vasquez,Toluca,paula.vasquez876@mail.com,2025-08-04,Google Ads,New
+274,Miguel Vargas,Merida,miguel.vargas274@mail.com,2025-03-24,Email Marketing,New
+685,Sofia Jimenez,Puebla,sofia.jimenez685@mail.com,2024-04-27,Referral,Inactive
+1828,Sofia Ortiz,Monterrey,sofia.ortiz1828@mail.com,2024-10-17,Social Media,Returning
+1491,Juan Gomez,Not specified,juan.gomez1491@mail.com,2025-07-26,Organic,VIP
+1134,Victoria Ortiz,Tijuana,Not specified,2025-01-12,Google Ads,VIP
+1472,Francisco Gomez,Tijuana,francisco.gomez1472@mail.com,2025-04-13,Organic,Inactive
+372,RAUL REYES,Not specified,raul.reyes372@mail.com,2025-02-07,Google Ads,New
+2112,Miguel Ortiz,Cancun,miguel.ortiz2112@mail.com,2025-05-10,Google Ads,Inactive
+272,Maria Garcia,Guadalajara,maria.garcia272@mail.com,2025-11-16,Organic,New
+606,Pedro Mendoza,Tijuana,pedro.mendoza606@mail.com,2024-08-02,Organic,New
+1474,Mariana Gonzalez,Guadalajara,mariana.gonzalez1474@mail.com,2024-11-08,Social Media,New
+1254,Jose Gutierrez,Queretaro,jose.gutierrez1254@mail.com,2025-05-25,Email Marketing,Returning
+1548,LUCIA TORRES,Tijuana,lucia.torres1548@mail.com,2025-06-25,Google Ads,Returning
+215,Raul Gonzalez,Not specified,raul.gonzalez215@mail.com,2025-08-10,Not specified,Returning
+1833,Monica Diaz,Queretaro,monica.diaz1833@mail.com,2025-10-05,Not specified,Returning
+345,Isabella Jimenez,Monterrey,isabella.jimenez345@mail.com,2024-01-30,Social Media,Returning
+839,Isabella Garcia,Toluca,isabella.garcia839@mail.com,2025-02-22,Social Media,Returning
+1616,Juan Sanchez,Cancun,juan.sanchez1616@mail.com,2025-07-21,Email Marketing,New
+148,Andres Aguilar,Monterrey,ANDRES.AGUILAR148@MAIL.COM,2025-10-25,Referral,Returning
+1022,Paula Mendoza,Toluca,PAULA.MENDOZA1022@MAIL.COM,2024-07-13,Google Ads,Returning
+1850,Javier Martinez,Leon,javier.martinez1850@mail.com,2025-07-01,Social Media,New
+413,Andrea Gutierrez,Leon,andrea.gutierrez413@mail.com,2024-11-13,Marketplace Ads,Returning
+1224,Gabriela Castro,Toluca,gabriela.castro1224@mail.com,2024-03-08,Marketplace Ads,New
+784,Monica Jimenez,Not specified,monica.jimenez784@mail.com,2025-10-17,Google Ads,New
+343,Francisco Mendoza,Merida,francisco.mendoza343@mail.com,2025-06-17,Organic,Returning
+948,ANDREA VARGAS,Merida,andrea.vargas948@mail.com,2024-09-26,Social Media,VIP
+748,Jose Flores,Guadalajara,jose.flores748@mail.com,2024-05-09,Referral,New
+174,Sergio Garcia,Cancun,sergio.garcia174@mail.com,2025-12-30,Organic,Inactive
+378,Andres Aguilar,Queretaro,andres.aguilar378@mail.com,2024-01-09,Social Media,Returning
+1492,Alejandro Chavez,Not specified,alejandro.chavez1492@mail.com,2025-03-11,Google Ads,New
+739,Ricardo Torres,Tijuana,RICARDO.TORRES739@MAIL.COM,2024-01-05,Organic,New
+1330,Monica Martinez,Puebla,monica.martinez1330@mail.com,2024-04-05,Referral,New
+1568,Luis Chavez,Tijuana,luis.chavez1568@mail.com,2025-03-28,Email Marketing,VIP
+2180,Patricia Diaz,Puebla,patricia.diaz2180@mail.com,2025-11-12,Marketplace Ads,Returning
+53,Manuel Morales,Monterrey,manuel.morales53@mail.com,2024-09-15,Organic,New
+19,SERGIO RODRIGUEZ,Leon,sergio.rodriguez19@mail.com,2025-06-27,Google Ads,New
+1310,Not specified,Guadalajara,gabriela.castillo1310@mail.com,2025-09-10,Email Marketing,New
+222,Miguel Sanchez,Merida,miguel.sanchez222@mail.com,2025-02-06,Marketplace Ads,VIP
+2133,Isabella Gomez,Mexico City,isabella.gomez2133@mail.com,2024-05-26,Email Marketing,Returning
+1857,Pedro Castro,Cancun,pedro.castro1857@mail.com,2025-05-05,Email Marketing,Returning
+2193,Isabella Ramos,Merida,isabella.ramos2193@mail.com,2025-03-05,Not specified,Returning
+1390,Eduardo Lopez,Queretaro,eduardo.lopez1390@mail.com,2025-12-29,Social Media,Returning
+1141,Patricia Garcia,Leon,patricia.garcia1141@mail.com,2025-01-04,Organic,Returning
+1946,Maria Sanchez,Guadalajara,maria.sanchez1946@mail.com,2025-12-19,Organic,Inactive
+1386,Mariana Cruz,Mexico City,mariana.cruz1386@mail.com,2024-06-05,Social Media,Returning
+96,Luis Castro,Tijuana,luis.castro96@mail.com,2025-12-27,Marketplace Ads,Returning
+1500,Gabriela Sanchez,Toluca,gabriela.sanchez1500@mail.com,2024-07-18,Social Media,Returning
+262,Patricia Torres,Guadalajara,patricia.torres262@mail.com,2025-10-11,Email Marketing,Returning
+1962,ANDRES MEDINA,Cancun,andres.medina1962@mail.com,2025-01-10,Referral,Returning
+1965,Andres Diaz,Not specified,andres.diaz1965@mail.com,2025-09-20,Email Marketing,New
+1777,Eduardo Diaz,Mexico City,eduardo.diaz1777@mail.com,2025-02-07,Google Ads,New
+180,Diego Diaz,Queretaro,diego.diaz180@mail.com,2024-03-19,Referral,New
+1127,Paula Mendoza,Mexico City,paula.mendoza1127@mail.com,2025-08-17,Google Ads,Returning
+1599,Valentina Rodriguez,Merida,VALENTINA.RODRIGUEZ1599@MAIL.COM,2024-09-22,Social Media,New
+717,Luis Rivera,Merida,luis.rivera717@mail.com,2024-10-15,Google Ads,Returning
+2181,Javier Gutierrez,Leon,javier.gutierrez2181@mail.com,2024-01-28,Google Ads,Returning
+1588,Lucia Chavez,Guadalajara,lucia.chavez1588@mail.com,2024-11-19,Google Ads,New
+185,EDUARDO ORTIZ,Merida,eduardo.ortiz185@mail.com,2025-07-03,Not specified,Returning
+468,Ricardo Sanchez,Queretaro,ricardo.sanchez468@mail.com,2024-02-18,Google Ads,Returning
+2168,Miguel Jimenez,Tijuana,miguel.jimenez2168@mail.com,2025-11-23,Email Marketing,New
+904,JORGE CASTILLO,Not specified,jorge.castillo904@mail.com,2024-03-02,Referral,VIP
+1986,Carlos Medina,Not specified,carlos.medina1986@mail.com,2024-09-21,Organic,New
+72,Andrea Ramos,Queretaro,andrea.ramos72@mail.com,2025-04-21,Referral,Returning
+1170,Jose Jimenez,Merida,jose.jimenez1170@mail.com,2025-11-19,Social Media,VIP
+1801,Sofia Torres,Tijuana,sofia.torres1801@mail.com,2025-08-29,Google Ads,New
+1953,Not specified,Tijuana,luis.torres1953@mail.com,2024-06-29,Organic,Returning
+347,Not specified,Guadalajara,manuel.ortiz347@mail.com,2025-01-09,Organic,New
+1716,ISABELLA CASTRO,Guadalajara,isabella.castro1716@mail.com,2024-06-16,Social Media,Returning
+1208,Valentina Castro,Puebla,valentina.castro1208@mail.com,2025-03-29,Marketplace Ads,Returning
+30,Not specified,Toluca,sergio.diaz30@mail.com,2025-08-13,Google Ads,New
+2139,Juan Flores,Tijuana,juan.flores2139@mail.com,2024-09-11,Google Ads,New
+797,ROBERTO CASTRO,Guadalajara,roberto.castro797@mail.com,2024-11-01,Social Media,New
+1064,Francisco Torres,Mexico City,francisco.torres1064@mail.com,2025-03-12,Social Media,Returning
+1529,Manuel Cruz,Merida,manuel.cruz1529@mail.com,2024-08-15,Marketplace Ads,New
+158,Laura Rodriguez,Tijuana,laura.rodriguez158@mail.com,2024-01-17,Google Ads,New
+933,Raul Lopez,Monterrey,raul.lopez933@mail.com,2024-04-13,Social Media,Returning
+659,DIEGO RODRIGUEZ,Leon,diego.rodriguez659@mail.com,2024-02-23,Social Media,Inactive
+1660,Pedro Jimenez,Puebla,pedro.jimenez1660@mail.com,2025-12-15,Google Ads,VIP
+2105,Andres Vargas,Puebla,andres.vargas2105@mail.com,2024-05-26,Google Ads,Returning
+395,JORGE AGUILAR,Leon,jorge.aguilar395@mail.com,2025-08-25,Marketplace Ads,Returning
+1077,Raul Perez,Queretaro,raul.perez1077@mail.com,2025-06-14,Marketplace Ads,Returning
+989,Ricardo Vasquez,Cancun,ricardo.vasquez989@mail.com,2025-10-03,Referral,New
+2005,Lucia Rivera,Monterrey,lucia.rivera2005@mail.com,2025-11-24,Google Ads,Inactive
+1384,Roberto Castro,Monterrey,roberto.castro1384@mail.com,2025-06-27,Google Ads,New
+1738,Alejandro Hernandez,Monterrey,alejandro.hernandez1738@mail.com,2024-10-08,Social Media,New
+403,Jose Medina,Merida,jose.medina403@mail.com,2025-11-19,Organic,Inactive
+990,Roberto Ramirez,Puebla,roberto.ramirez990@mail.com,2025-05-14,Referral,Returning
+1446,Patricia Ortiz,Not specified,patricia.ortiz1446@mail.com,2024-01-30,Google Ads,New
+678,Natalia Hernandez,Puebla,natalia.hernandez678@mail.com,2024-04-30,Referral,New
+1309,Andres Aguilar,Cancun,andres.aguilar1309@mail.com,2024-05-13,Google Ads,VIP
+1617,Isabella Gomez,Cancun,isabella.gomez1617@mail.com,2024-01-08,Email Marketing,New
+1252,Sergio Vargas,Guadalajara,sergio.vargas1252@mail.com,2024-08-29,Email Marketing,Returning
+1378,MANUEL GONZALEZ,Monterrey,manuel.gonzalez1378@mail.com,2025-09-21,Not specified,Returning
+823,Miguel Ortiz,Tijuana,miguel.ortiz823@mail.com,2025-11-12,Google Ads,Returning
+964,Jorge Jimenez,Puebla,jorge.jimenez964@mail.com,2024-11-09,Social Media,Inactive
+836,Victoria Ortiz,Monterrey,victoria.ortiz836@mail.com,2024-09-26,Email Marketing,Returning
+1034,Sergio Hernandez,Leon,sergio.hernandez1034@mail.com,2025-12-24,Email Marketing,Returning
+2027,Mariana Gonzalez,Tijuana,MARIANA.GONZALEZ2027@MAIL.COM,2025-08-05,Organic,Inactive
+940,Eduardo Medina,Monterrey,eduardo.medina940@mail.com,2024-06-04,Marketplace Ads,VIP
+1055,Maria Ramirez,Monterrey,maria.ramirez1055@mail.com,2025-12-01,Marketplace Ads,VIP
+1102,Diego Garcia,Monterrey,diego.garcia1102@mail.com,2025-07-29,Referral,New
+692,Monica Castillo,Toluca,monica.castillo692@mail.com,2025-01-09,Organic,Returning
+1973,Francisco Garcia,Monterrey,FRANCISCO.GARCIA1973@MAIL.COM,2024-08-19,Marketplace Ads,New
+1765,Carlos Mendoza,Puebla,carlos.mendoza1765@mail.com,2024-11-26,Social Media,New
+335,Miguel Rodriguez,Tijuana,miguel.rodriguez335@mail.com,2025-07-07,Social Media,Returning
+874,Jorge Gonzalez,Leon,jorge.gonzalez874@mail.com,2025-04-12,Email Marketing,Returning
+806,Paula Rivera,Queretaro,paula.rivera806@mail.com,2024-09-07,Email Marketing,VIP
+2113,Raul Rivera,Monterrey,Not specified,2024-04-25,Organic,Inactive
+8,CARMEN MENDOZA,Guadalajara,carmen.mendoza8@mail.com,2025-11-27,Organic,Returning
+518,Eduardo Aguilar,Leon,eduardo.aguilar518@mail.com,2024-05-16,Referral,New
+198,Lucia Gonzalez,Puebla,lucia.gonzalez198@mail.com,2024-03-01,Email Marketing,Returning
+297,Jose Reyes,Merida,jose.reyes297@mail.com,2025-06-04,Organic,Returning
+1417,Juan Rivera,Cancun,juan.rivera1417@mail.com,2024-06-27,Marketplace Ads,Returning
+1803,Jorge Lopez,Leon,jorge.lopez1803@mail.com,2024-08-30,Email Marketing,Returning
+220,Roberto Castro,Queretaro,roberto.castro220@mail.com,2024-08-31,Organic,Returning
+1255,Valentina Gutierrez,Guadalajara,valentina.gutierrez1255@mail.com,2024-09-09,Marketplace Ads,Inactive
+1531,Ricardo Aguilar,Mexico City,Not specified,2024-03-10,Marketplace Ads,VIP
+1535,Maria Ramirez,Puebla,maria.ramirez1535@mail.com,2024-04-12,Social Media,Returning
+1746,Ricardo Ramirez,Mexico City,ricardo.ramirez1746@mail.com,2024-04-02,Referral,Inactive
+123,Monica Hernandez,Queretaro,monica.hernandez123@mail.com,2024-08-07,Email Marketing,New
+1713,Sergio Castillo,Leon,sergio.castillo1713@mail.com,2024-11-22,Marketplace Ads,Returning
+379,Roberto Sanchez,Toluca,roberto.sanchez379@mail.com,2024-04-11,Referral,Returning
+1063,Francisco Martinez,Leon,francisco.martinez1063@mail.com,2025-08-01,Organic,VIP
+723,Sergio Gonzalez,Monterrey,sergio.gonzalez723@mail.com,2025-01-07,Referral,New
+1810,Raul Garcia,Puebla,raul.garcia1810@mail.com,2024-10-05,Marketplace Ads,Returning
+163,Francisco Castro,Toluca,francisco.castro163@mail.com,2024-07-14,Social Media,New
+1187,Fernando Medina,Guadalajara,fernando.medina1187@mail.com,2025-03-01,Social Media,VIP
+1092,Lucia Ramirez,Monterrey,lucia.ramirez1092@mail.com,2024-06-19,Email Marketing,New
+125,Pedro Sanchez,Puebla,pedro.sanchez125@mail.com,2024-08-30,Organic,New
+552,Diego Martinez,Tijuana,diego.martinez552@mail.com,2025-11-11,Google Ads,New
+5,Camila Vargas,Guadalajara,camila.vargas5@mail.com,2024-06-24,Email Marketing,Returning
+1570,CAMILA TORRES,Tijuana,camila.torres1570@mail.com,2025-01-22,Email Marketing,New
+2028,Maria Rivera,Monterrey,maria.rivera2028@mail.com,2025-10-11,Not specified,Inactive
+959,Victoria Sanchez,Queretaro,victoria.sanchez959@mail.com,2025-05-14,Email Marketing,Returning
+2047,Pedro Medina,Guadalajara,pedro.medina2047@mail.com,2024-02-08,Social Media,VIP
+612,MANUEL JIMENEZ,Puebla,manuel.jimenez612@mail.com,2024-07-29,Referral,Returning
+1772,Laura Rivera,Cancun,laura.rivera1772@mail.com,2024-10-17,Marketplace Ads,New
+288,Sergio Castillo,Merida,sergio.castillo288@mail.com,2025-08-19,Email Marketing,Inactive
+1773,Francisco Garcia,Monterrey,francisco.garcia1773@mail.com,2024-03-19,Email Marketing,Returning
+1452,Alejandro Castillo,Cancun,alejandro.castillo1452@mail.com,2024-03-16,Organic,VIP
+957,Victoria Mendoza,Toluca,victoria.mendoza957@mail.com,2025-09-09,Email Marketing,VIP
+1633,Gabriela Medina,Not specified,gabriela.medina1633@mail.com,2024-07-17,Not specified,New
+1670,Ana Sanchez,Leon,Not specified,2024-10-27,Google Ads,Returning
+1826,Roberto Reyes,Tijuana,Not specified,2024-09-23,Social Media,VIP
+1851,Laura Chavez,Merida,laura.chavez1851@mail.com,2025-09-21,Marketplace Ads,Inactive
+909,Patricia Garcia,Toluca,patricia.garcia909@mail.com,2025-06-13,Organic,Returning
+507,Eduardo Flores,Guadalajara,eduardo.flores507@mail.com,2025-02-26,Referral,VIP
+357,Sofia Castillo,Guadalajara,sofia.castillo357@mail.com,2024-11-20,Email Marketing,VIP
+1424,Patricia Martinez,Mexico City,patricia.martinez1424@mail.com,2025-05-12,Organic,New
+1342,Natalia Ramirez,Guadalajara,natalia.ramirez1342@mail.com,2024-12-20,Not specified,New
+353,Mariana Martinez,Monterrey,mariana.martinez353@mail.com,2025-01-25,Social Media,New
+845,Sofia Hernandez,Tijuana,sofia.hernandez845@mail.com,2025-09-12,Referral,VIP
+1155,Alejandro Morales,Toluca,ALEJANDRO.MORALES1155@MAIL.COM,2024-08-21,Organic,Inactive
+1549,Daniela Reyes,Leon,daniela.reyes1549@mail.com,2024-02-10,Email Marketing,New
+1723,Victoria Cruz,Puebla,victoria.cruz1723@mail.com,2024-03-18,Organic,VIP
+1959,Manuel Flores,Toluca,manuel.flores1959@mail.com,2025-06-17,Not specified,New
+837,Javier Vasquez,Leon,javier.vasquez837@mail.com,2025-10-07,Organic,Returning
+947,Camila Cruz,Toluca,camila.cruz947@mail.com,2024-10-13,Marketplace Ads,VIP
+668,Carmen Ramirez,Monterrey,carmen.ramirez668@mail.com,2024-03-13,Marketplace Ads,Returning
+887,ALEJANDRO JIMENEZ,Tijuana,alejandro.jimenez887@mail.com,2024-03-27,Email Marketing,New
+1285,Miguel Garcia,Mexico City,miguel.garcia1285@mail.com,2025-07-07,Google Ads,New
+2041,Laura Reyes,Puebla,laura.reyes2041@mail.com,2024-02-12,Organic,VIP
+334,Jorge Rodriguez,Merida,jorge.rodriguez334@mail.com,2025-05-19,Email Marketing,VIP
+154,Pedro Diaz,Mexico City,pedro.diaz154@mail.com,2025-11-19,Referral,Returning
+1421,Luis Gonzalez,Not specified,luis.gonzalez1421@mail.com,2025-09-08,Google Ads,New
+788,Carlos Cruz,Not specified,carlos.cruz788@mail.com,2024-10-17,Organic,New
+502,Pedro Aguilar,Merida,pedro.aguilar502@mail.com,2024-11-02,Referral,Inactive
+1737,Sergio Jimenez,Toluca,sergio.jimenez1737@mail.com,2024-10-11,Referral,Returning
+722,Luis Lopez,Leon,luis.lopez722@mail.com,2024-01-16,Google Ads,VIP
+374,Lucia Flores,Cancun,Not specified,2025-11-18,Organic,Returning
+591,Ana Lopez,Tijuana,ana.lopez591@mail.com,2025-10-29,Referral,New
+313,Daniela Medina,Cancun,daniela.medina313@mail.com,2024-06-27,Organic,Returning
+1623,MIGUEL RAMIREZ,Monterrey,miguel.ramirez1623@mail.com,2024-03-05,Referral,Returning
+43,ANDRES MEDINA,Monterrey,andres.medina43@mail.com,2025-11-16,Social Media,Returning
+1902,Javier Martinez,Not specified,javier.martinez1902@mail.com,2025-11-28,Email Marketing,Inactive
+646,NATALIA CASTRO,Merida,natalia.castro646@mail.com,2024-08-27,Email Marketing,Returning
+2067,Natalia Castillo,Mexico City,natalia.castillo2067@mail.com,2024-07-14,Email Marketing,VIP
+972,RAUL MEDINA,Cancun,raul.medina972@mail.com,2025-08-28,Organic,New
+2094,Monica Gutierrez,Puebla,monica.gutierrez2094@mail.com,2025-07-26,Referral,New
+523,Sergio Castillo,Puebla,sergio.castillo523@mail.com,2025-12-26,Organic,Returning
+1981,Andres Chavez,Not specified,andres.chavez1981@mail.com,2024-11-08,Google Ads,New
+763,Francisco Castro,Puebla,francisco.castro763@mail.com,2024-07-11,Social Media,New
+658,Sofia Perez,Puebla,sofia.perez658@mail.com,2024-01-10,Referral,Returning
+1165,Jorge Castro,Leon,jorge.castro1165@mail.com,2025-10-27,Email Marketing,Returning
+1837,Alejandro Vasquez,Cancun,alejandro.vasquez1837@mail.com,2025-03-15,Social Media,Returning
+705,Laura Sanchez,Not specified,laura.sanchez705@mail.com,2024-12-07,Social Media,Returning
+2037,Monica Gonzalez,Cancun,Not specified,2024-03-16,Email Marketing,Returning
+2119,Jorge Flores,Guadalajara,JORGE.FLORES2119@MAIL.COM,2025-04-16,Social Media,New
+2031,ELENA GOMEZ,Not specified,elena.gomez2031@mail.com,2025-07-19,Social Media,New
+1923,Alejandro Vargas,Mexico City,alejandro.vargas1923@mail.com,2024-03-05,Organic,New
+945,Andrea Vargas,Toluca,andrea.vargas945@mail.com,2024-09-30,Google Ads,New
+169,Eduardo Lopez,Puebla,eduardo.lopez169@mail.com,2024-06-03,Social Media,New
+2092,RAUL GUTIERREZ,Puebla,Not specified,2025-09-09,Organic,New
+1567,Valentina Gomez,Mexico City,valentina.gomez1567@mail.com,2025-03-04,Marketplace Ads,VIP
+361,SERGIO HERNANDEZ,Guadalajara,sergio.hernandez361@mail.com,2024-07-01,Social Media,New
+1807,Sofia Jimenez,Monterrey,sofia.jimenez1807@mail.com,2024-10-30,Referral,VIP
+1019,Javier Gonzalez,Cancun,javier.gonzalez1019@mail.com,2025-02-26,Email Marketing,Returning
+1470,Alejandro Perez,Not specified,alejandro.perez1470@mail.com,2025-07-11,Organic,New
+908,Manuel Castillo,Queretaro,manuel.castillo908@mail.com,2024-05-11,Google Ads,Returning
+1694,Daniela Ramos,Mexico City,daniela.ramos1694@mail.com,2025-06-30,Email Marketing,New
+744,Daniela Martinez,Mexico City,daniela.martinez744@mail.com,2025-08-16,Social Media,New
+273,Andrea Torres,Mexico City,andrea.torres273@mail.com,2024-02-10,Not specified,Returning
+1494,Javier Ortiz,Mexico City,javier.ortiz1494@mail.com,2024-03-24,Not specified,New
+520,Lucia Chavez,Guadalajara,lucia.chavez520@mail.com,2024-06-23,Email Marketing,New
+815,Daniela Ramirez,Monterrey,daniela.ramirez815@mail.com,2024-05-30,Email Marketing,Returning
+819,Jose Hernandez,Merida,jose.hernandez819@mail.com,2025-06-04,Email Marketing,Returning
+1402,Not specified,Cancun,francisco.cruz1402@mail.com,2025-11-29,Referral,Returning
+735,Alejandro Rivera,Tijuana,alejandro.rivera735@mail.com,2024-12-09,Social Media,Inactive
+1523,Camila Flores,Queretaro,camila.flores1523@mail.com,2024-09-28,Social Media,Inactive
+1639,Roberto Reyes,Tijuana,roberto.reyes1639@mail.com,2024-02-02,Organic,VIP
+2170,Javier Gonzalez,Guadalajara,Not specified,2025-08-24,Marketplace Ads,New
+1510,Jorge Perez,Leon,jorge.perez1510@mail.com,2025-04-18,Social Media,Inactive
+2096,Juan Sanchez,Queretaro,juan.sanchez2096@mail.com,2025-03-06,Marketplace Ads,VIP
+1909,Francisco Hernandez,Tijuana,francisco.hernandez1909@mail.com,2025-07-18,Email Marketing,New
+915,Ana Flores,Guadalajara,ana.flores915@mail.com,2025-03-28,Social Media,Returning
+1701,Victoria Aguilar,Tijuana,victoria.aguilar1701@mail.com,2025-02-21,Google Ads,New
+1122,Daniela Perez,Tijuana,daniela.perez1122@mail.com,2024-01-10,Marketplace Ads,Returning
+2055,Mariana Garcia,Cancun,mariana.garcia2055@mail.com,2024-01-23,Organic,VIP
+129,Gabriela Medina,Mexico City,gabriela.medina129@mail.com,2024-01-30,Social Media,New
+999,Andrea Morales,Monterrey,andrea.morales999@mail.com,2025-01-03,Google Ads,New
+690,Patricia Reyes,Puebla,patricia.reyes690@mail.com,2024-08-03,Email Marketing,Returning
+545,Andres Morales,Puebla,andres.morales545@mail.com,2025-08-24,Marketplace Ads,New
+380,Jose Rodriguez,Toluca,JOSE.RODRIGUEZ380@MAIL.COM,2025-05-16,Organic,Returning
+2029,Andres Gonzalez,Mexico City,andres.gonzalez2029@mail.com,2025-11-07,Organic,Inactive
+204,Natalia Vargas,Monterrey,Not specified,2024-11-08,Marketplace Ads,Returning
+344,MARIANA HERNANDEZ,Leon,mariana.hernandez344@mail.com,2024-01-27,Organic,Returning
+2072,Paula Chavez,Tijuana,paula.chavez2072@mail.com,2024-08-18,Referral,Returning
+1679,Luis Aguilar,Not specified,luis.aguilar1679@mail.com,2024-10-18,Marketplace Ads,Inactive
+2156,Andres Hernandez,Toluca,andres.hernandez2156@mail.com,2025-08-29,Google Ads,VIP
+519,Roberto Medina,Puebla,roberto.medina519@mail.com,2024-01-24,Not specified,Returning
+1804,Pedro Martinez,Toluca,pedro.martinez1804@mail.com,2025-12-12,Organic,New
+2109,Natalia Rivera,Monterrey,natalia.rivera2109@mail.com,2024-01-07,Referral,New
+489,Alejandro Gomez,Toluca,alejandro.gomez489@mail.com,2024-04-25,Referral,New
+1262,Diego Hernandez,Leon,diego.hernandez1262@mail.com,2025-11-07,Google Ads,New
+1002,Natalia Vasquez,Tijuana,natalia.vasquez1002@mail.com,2024-11-10,Google Ads,Returning
+1574,Carlos Medina,Mexico City,carlos.medina1574@mail.com,2025-01-14,Referral,New
+1425,Maria Lopez,Toluca,maria.lopez1425@mail.com,2024-11-09,Referral,Returning
+918,Sergio Vasquez,Leon,sergio.vasquez918@mail.com,2024-07-02,Social Media,VIP
+233,VALENTINA MORALES,Mexico City,valentina.morales233@mail.com,2024-01-21,Email Marketing,Returning
+795,Elena Aguilar,Not specified,ELENA.AGUILAR795@MAIL.COM,2025-10-06,Marketplace Ads,New
+1707,PATRICIA LOPEZ,Queretaro,patricia.lopez1707@mail.com,2025-09-11,Referral,Returning
+1467,Valentina Martinez,Mexico City,valentina.martinez1467@mail.com,2024-02-16,Referral,New
+2165,Fernando Torres,Mexico City,fernando.torres2165@mail.com,2025-12-11,Email Marketing,New
+1743,LUCIA RAMOS,Cancun,lucia.ramos1743@mail.com,2025-05-11,Email Marketing,VIP
+1821,VALENTINA GOMEZ,Toluca,valentina.gomez1821@mail.com,2024-12-18,Not specified,New
+1123,Sofia Flores,Toluca,sofia.flores1123@mail.com,2025-02-04,Email Marketing,Inactive
+515,Sergio Vasquez,Tijuana,sergio.vasquez515@mail.com,2024-10-07,Social Media,VIP
+512,Jorge Rivera,Guadalajara,jorge.rivera512@mail.com,2025-05-01,Marketplace Ads,New
+113,Laura Medina,Not specified,laura.medina113@mail.com,2025-10-09,Email Marketing,Returning
+1000,Jose Diaz,Monterrey,jose.diaz1000@mail.com,2025-12-28,Email Marketing,VIP
+218,PAULA FLORES,Leon,paula.flores218@mail.com,2024-07-24,Referral,Returning
+1385,Roberto Gomez,Cancun,ROBERTO.GOMEZ1385@MAIL.COM,2024-07-26,Social Media,Returning
+1583,Monica Rivera,Leon,monica.rivera1583@mail.com,2025-05-27,Social Media,New
+500,Isabella Sanchez,Queretaro,Not specified,2025-12-05,Social Media,VIP
+935,Roberto Garcia,Puebla,roberto.garcia935@mail.com,2025-04-02,Organic,Returning
+226,Mariana Rivera,Guadalajara,mariana.rivera226@mail.com,2024-09-22,Social Media,New
+1043,Camila Perez,Queretaro,camila.perez1043@mail.com,2025-11-21,Google Ads,VIP
+1193,Lucia Reyes,Tijuana,lucia.reyes1193@mail.com,2025-05-12,Marketplace Ads,VIP
+741,Valentina Gomez,Toluca,valentina.gomez741@mail.com,2024-08-24,Social Media,Returning
+1317,Lucia Ramirez,Merida,lucia.ramirez1317@mail.com,2025-04-23,Referral,Returning
+2153,RICARDO GUTIERREZ,Tijuana,ricardo.gutierrez2153@mail.com,2025-06-11,Marketplace Ads,Returning
+1918,Fernando Ortiz,Puebla,fernando.ortiz1918@mail.com,2024-12-27,Marketplace Ads,Returning
+398,Paula Flores,Tijuana,paula.flores398@mail.com,2025-03-13,Email Marketing,New
+1764,Javier Reyes,Queretaro,javier.reyes1764@mail.com,2025-01-11,Email Marketing,Returning
+1667,Isabella Chavez,Mexico City,isabella.chavez1667@mail.com,2024-06-28,Organic,New
+541,JORGE PEREZ,Leon,jorge.perez541@mail.com,2025-03-08,Social Media,New
+329,Valentina Diaz,Toluca,valentina.diaz329@mail.com,2024-10-28,Referral,Inactive
+796,Luis Flores,Toluca,luis.flores796@mail.com,2024-07-31,Email Marketing,VIP
+849,Ana Mendoza,Tijuana,ana.mendoza849@mail.com,2024-12-11,Google Ads,New
+1327,Elena Sanchez,Guadalajara,ELENA.SANCHEZ1327@MAIL.COM,2025-10-23,Marketplace Ads,Returning
+622,Luis Sanchez,Guadalajara,LUIS.SANCHEZ622@MAIL.COM,2025-11-11,Google Ads,Returning
+1948,Daniela Ortiz,Mexico City,daniela.ortiz1948@mail.com,2025-11-18,Email Marketing,VIP
+94,Patricia Morales,Queretaro,patricia.morales94@mail.com,2025-09-05,Social Media,New
+214,Laura Mendoza,Merida,laura.mendoza214@mail.com,2024-10-05,Not specified,New
+771,Carlos Torres,Not specified,carlos.torres771@mail.com,2024-12-25,Email Marketing,New
+338,Daniela Aguilar,Not specified,daniela.aguilar338@mail.com,2024-07-19,Google Ads,VIP
+1450,Luis Gonzalez,Cancun,luis.gonzalez1450@mail.com,2025-08-21,Marketplace Ads,New
+804,JORGE GUTIERREZ,Not specified,jorge.gutierrez804@mail.com,2024-09-12,Social Media,New
+213,MIGUEL CASTILLO,Leon,miguel.castillo213@mail.com,2025-06-19,Email Marketing,VIP
+619,Diego Gonzalez,Cancun,diego.gonzalez619@mail.com,2024-10-28,Social Media,Returning
+1140,Monica Vargas,Tijuana,monica.vargas1140@mail.com,2024-02-11,Referral,Inactive
+1183,CARLOS MARTINEZ,Cancun,carlos.martinez1183@mail.com,2025-04-22,Marketplace Ads,VIP
+1169,Diego Mendoza,Cancun,diego.mendoza1169@mail.com,2025-12-05,Google Ads,Returning
+1137,Miguel Castillo,Tijuana,miguel.castillo1137@mail.com,2024-10-14,Referral,VIP
+37,Manuel Cruz,Puebla,manuel.cruz37@mail.com,2024-10-10,Email Marketing,Returning
+106,Fernando Castro,Toluca,fernando.castro106@mail.com,2025-06-23,Social Media,Returning
+363,Eduardo Medina,Mexico City,eduardo.medina363@mail.com,2024-09-29,Email Marketing,New
+851,Maria Gonzalez,Guadalajara,maria.gonzalez851@mail.com,2024-04-26,Social Media,VIP
+1741,Francisco Garcia,Tijuana,francisco.garcia1741@mail.com,2025-09-29,Not specified,VIP
+757,Andrea Morales,Guadalajara,ANDREA.MORALES757@MAIL.COM,2025-09-24,Social Media,New
+1758,Mariana Vargas,Guadalajara,mariana.vargas1758@mail.com,2025-11-14,Email Marketing,New
+759,Gabriela Castillo,Tijuana,gabriela.castillo759@mail.com,2024-06-23,Google Ads,Returning
+366,Sergio Castro,Tijuana,sergio.castro366@mail.com,2024-11-27,Email Marketing,New
+857,Not specified,Cancun,roberto.flores857@mail.com,2025-09-22,Marketplace Ads,Inactive
+1466,Fernando Castro,Queretaro,fernando.castro1466@mail.com,2024-05-01,Email Marketing,Returning
+682,Andres Hernandez,Mexico City,andres.hernandez682@mail.com,2024-12-05,Social Media,New
+566,Miguel Reyes,Leon,miguel.reyes566@mail.com,2024-06-01,Marketplace Ads,New
+1376,Ana Mendoza,Merida,ana.mendoza1376@mail.com,2025-05-05,Email Marketing,VIP
+1515,Sergio Perez,Tijuana,sergio.perez1515@mail.com,2024-05-04,Social Media,Returning
+250,Sofia Chavez,Tijuana,Not specified,2024-12-05,Marketplace Ads,New
+477,Roberto Torres,Not specified,Not specified,2024-11-05,Email Marketing,New
+1659,Roberto Chavez,Cancun,roberto.chavez1659@mail.com,2025-07-05,Organic,New
+1475,Sofia Hernandez,Toluca,sofia.hernandez1475@mail.com,2024-08-17,Referral,VIP
+1431,Paula Chavez,Cancun,paula.chavez1431@mail.com,2025-08-26,Google Ads,VIP
+1189,Eduardo Perez,Monterrey,eduardo.perez1189@mail.com,2025-09-13,Email Marketing,Returning
+782,Raul Vasquez,Tijuana,raul.vasquez782@mail.com,2025-11-17,Social Media,Returning
+455,Juan Castillo,Queretaro,juan.castillo455@mail.com,2025-04-14,Organic,New
+318,Ricardo Gonzalez,Not specified,ricardo.gonzalez318@mail.com,2025-09-02,Email Marketing,New
+1201,Javier Flores,Cancun,Not specified,2025-10-27,Google Ads,VIP
+1776,ALEJANDRO JIMENEZ,Cancun,alejandro.jimenez1776@mail.com,2024-07-10,Social Media,Returning
+1108,Sergio Reyes,Cancun,sergio.reyes1108@mail.com,2024-10-12,Email Marketing,VIP
+231,Isabella Ramirez,Mexico City,isabella.ramirez231@mail.com,2024-08-12,Email Marketing,VIP
+1320,Maria Ramos,Guadalajara,maria.ramos1320@mail.com,2025-01-31,Google Ads,VIP
+653,Patricia Sanchez,Mexico City,patricia.sanchez653@mail.com,2025-04-16,Referral,New
+71,Natalia Diaz,Toluca,natalia.diaz71@mail.com,2025-11-29,Google Ads,New
+1668,Valentina Ramos,Toluca,VALENTINA.RAMOS1668@MAIL.COM,2025-05-11,Social Media,New
+611,Javier Torres,Guadalajara,javier.torres611@mail.com,2025-01-12,Email Marketing,New
+1175,Elena Gonzalez,Mexico City,elena.gonzalez1175@mail.com,2024-05-05,Organic,New
+1089,Manuel Garcia,Cancun,manuel.garcia1089@mail.com,2025-12-15,Social Media,Returning
+2159,Fernando Sanchez,Mexico City,Not specified,2024-10-25,Google Ads,New
+2132,Manuel Aguilar,Guadalajara,manuel.aguilar2132@mail.com,2024-09-12,Email Marketing,New
+411,Fernando Gutierrez,Guadalajara,FERNANDO.GUTIERREZ411@MAIL.COM,2025-07-07,Organic,New
+2150,Not specified,Toluca,diego.gomez2150@mail.com,2025-05-05,Google Ads,Returning
+1152,MARIANA GARCIA,Guadalajara,mariana.garcia1152@mail.com,2024-09-15,Google Ads,VIP
+339,Elena Ortiz,Leon,elena.ortiz339@mail.com,2025-07-29,Email Marketing,New
+1026,Sofia Sanchez,Leon,sofia.sanchez1026@mail.com,2025-03-02,Organic,New
+44,Laura Mendoza,Queretaro,laura.mendoza44@mail.com,2024-11-15,Email Marketing,Returning
+540,Mariana Aguilar,Monterrey,mariana.aguilar540@mail.com,2024-04-24,Social Media,Returning
+602,Natalia Ramirez,Monterrey,natalia.ramirez602@mail.com,2024-10-29,Organic,Returning
+1333,Patricia Gomez,Guadalajara,patricia.gomez1333@mail.com,2024-02-17,Organic,Returning
+1610,Victoria Gonzalez,Guadalajara,victoria.gonzalez1610@mail.com,2024-04-30,Organic,New
+966,Monica Ortiz,Cancun,monica.ortiz966@mail.com,2024-07-22,Social Media,New
+2123,Laura Aguilar,Monterrey,laura.aguilar2123@mail.com,2024-08-31,Email Marketing,Returning
+1435,Manuel Aguilar,Monterrey,manuel.aguilar1435@mail.com,2024-02-13,Referral,New
+172,Carmen Ramos,Mexico City,carmen.ramos172@mail.com,2025-01-21,Email Marketing,Returning
+418,Carlos Vargas,Tijuana,carlos.vargas418@mail.com,2025-10-22,Marketplace Ads,New
+2062,Ricardo Hernandez,Queretaro,ricardo.hernandez2062@mail.com,2025-10-11,Organic,New
+838,Francisco Flores,Tijuana,francisco.flores838@mail.com,2025-04-20,Referral,Returning
+2173,Patricia Chavez,Toluca,patricia.chavez2173@mail.com,2025-09-10,Google Ads,New
+2038,Francisco Lopez,Cancun,francisco.lopez2038@mail.com,2024-04-05,Marketplace Ads,Returning
+1628,Pedro Aguilar,Toluca,pedro.aguilar1628@mail.com,2025-07-08,Not specified,Inactive
+807,VICTORIA RAMIREZ,Monterrey,victoria.ramirez807@mail.com,2025-06-17,Google Ads,New
+883,Maria Morales,Tijuana,maria.morales883@mail.com,2024-02-25,Referral,Returning
+1485,Juan Gonzalez,Leon,juan.gonzalez1485@mail.com,2025-02-13,Referral,Returning
+2162,Roberto Jimenez,Guadalajara,roberto.jimenez2162@mail.com,2025-11-06,Referral,Returning
+638,Diego Medina,Queretaro,diego.medina638@mail.com,2025-06-29,Marketplace Ads,VIP
+424,Valentina Diaz,Cancun,valentina.diaz424@mail.com,2024-08-30,Marketplace Ads,Returning
+728,Andrea Rodriguez,Leon,andrea.rodriguez728@mail.com,2024-08-06,Referral,Returning
+968,Daniela Garcia,Puebla,Not specified,2024-08-19,Organic,Returning
+1947,Lucia Morales,Mexico City,Not specified,2024-03-23,Referral,Returning
+1340,Miguel Morales,Cancun,miguel.morales1340@mail.com,2024-03-17,Social Media,Returning
+377,Jorge Reyes,Toluca,Not specified,2024-05-24,Marketplace Ads,Returning
+525,Valentina Ramirez,Leon,valentina.ramirez525@mail.com,2025-04-24,Google Ads,New
+1357,Francisco Vargas,Monterrey,francisco.vargas1357@mail.com,2025-02-19,Marketplace Ads,Returning
+439,Jose Vasquez,Mexico City,jose.vasquez439@mail.com,2025-11-11,Organic,New
+2080,Carmen Ramirez,Monterrey,carmen.ramirez2080@mail.com,2024-09-24,Marketplace Ads,Returning
+151,Paula Castillo,Queretaro,paula.castillo151@mail.com,2024-08-12,Google Ads,Returning
+1581,Jose Ortiz,Guadalajara,jose.ortiz1581@mail.com,2025-04-26,Google Ads,New
+1950,Laura Chavez,Tijuana,laura.chavez1950@mail.com,2024-08-29,Organic,Returning
+1775,Miguel Gutierrez,Monterrey,miguel.gutierrez1775@mail.com,2024-10-22,Marketplace Ads,Returning
+627,Lucia Mendoza,Guadalajara,lucia.mendoza627@mail.com,2025-05-25,Referral,New
+982,Francisco Hernandez,Not specified,francisco.hernandez982@mail.com,2024-05-24,Google Ads,Inactive
+955,Sofia Perez,Queretaro,sofia.perez955@mail.com,2024-01-12,Marketplace Ads,New
+2129,Daniela Medina,Mexico City,daniela.medina2129@mail.com,2025-11-26,Referral,New
+1749,Elena Castro,Toluca,elena.castro1749@mail.com,2024-10-10,Not specified,Returning
+1846,Maria Gomez,Not specified,maria.gomez1846@mail.com,2024-02-03,Not specified,New
+1434,Raul Cruz,Monterrey,raul.cruz1434@mail.com,2024-02-14,Organic,New
+144,Jorge Ramirez,Queretaro,jorge.ramirez144@mail.com,2025-08-23,Google Ads,New
+718,Juan Sanchez,Not specified,juan.sanchez718@mail.com,2025-07-31,Organic,New
+527,Sofia Ortiz,Leon,SOFIA.ORTIZ527@MAIL.COM,2024-06-01,Not specified,New
+1533,Isabella Medina,Guadalajara,isabella.medina1533@mail.com,2025-09-22,Not specified,New
+584,Elena Cruz,Not specified,elena.cruz584@mail.com,2024-08-17,Social Media,New
+976,Jose Ramos,Guadalajara,jose.ramos976@mail.com,2025-02-17,Email Marketing,Returning
+567,Juan Vargas,Queretaro,juan.vargas567@mail.com,2024-06-18,Marketplace Ads,New
+1967,Laura Lopez,Queretaro,laura.lopez1967@mail.com,2024-08-11,Email Marketing,Returning
+1233,Pedro Hernandez,Tijuana,pedro.hernandez1233@mail.com,2024-01-27,Marketplace Ads,Returning
+1881,Victoria Chavez,Mexico City,victoria.chavez1881@mail.com,2024-07-26,Social Media,New
+441,PAULA GOMEZ,Guadalajara,paula.gomez441@mail.com,2024-03-23,Organic,VIP
+1156,Camila Cruz,Guadalajara,camila.cruz1156@mail.com,2025-03-27,Marketplace Ads,New
+1405,Laura Mendoza,Tijuana,laura.mendoza1405@mail.com,2025-10-04,Marketplace Ads,New
+175,Miguel Aguilar,Guadalajara,miguel.aguilar175@mail.com,2024-12-20,Social Media,New
+1558,ANA HERNANDEZ,Monterrey,ana.hernandez1558@mail.com,2024-01-17,Google Ads,Returning
+1728,Camila Hernandez,Puebla,camila.hernandez1728@mail.com,2025-12-16,Email Marketing,Returning
+1295,Isabella Medina,Queretaro,isabella.medina1295@mail.com,2024-05-08,Social Media,Returning
+1432,Raul Vasquez,Tijuana,raul.vasquez1432@mail.com,2025-06-22,Marketplace Ads,VIP
+2061,Javier Mendoza,Queretaro,javier.mendoza2061@mail.com,2025-11-06,Referral,Returning
+124,Francisco Martinez,Merida,francisco.martinez124@mail.com,2025-12-27,Social Media,Returning
+139,Ricardo Ramos,Cancun,ricardo.ramos139@mail.com,2024-02-22,Not specified,Returning
+880,Valentina Mendoza,Merida,valentina.mendoza880@mail.com,2024-01-02,Email Marketing,Returning
+1076,Victoria Flores,Cancun,victoria.flores1076@mail.com,2024-09-14,Marketplace Ads,New
+733,Miguel Ramos,Cancun,miguel.ramos733@mail.com,2024-08-11,Marketplace Ads,Inactive
+625,Carlos Chavez,Tijuana,carlos.chavez625@mail.com,2025-12-11,Google Ads,New
+2192,Monica Castro,Monterrey,monica.castro2192@mail.com,2024-03-16,Social Media,New
+1300,Raul Diaz,Guadalajara,raul.diaz1300@mail.com,2025-05-10,Marketplace Ads,New
+785,Maria Lopez,Guadalajara,MARIA.LOPEZ785@MAIL.COM,2024-09-10,Google Ads,New
+1367,ALEJANDRO MEDINA,Leon,alejandro.medina1367@mail.com,2025-01-23,Referral,New
+1281,Sergio Sanchez,Guadalajara,sergio.sanchez1281@mail.com,2024-02-13,Referral,Returning
+183,Raul Perez,Toluca,raul.perez183@mail.com,2025-07-17,Social Media,Inactive
+618,Laura Castillo,Merida,laura.castillo618@mail.com,2025-04-20,Organic,Returning
+1325,Ana Torres,Merida,ana.torres1325@mail.com,2025-12-20,Not specified,VIP
+1983,RICARDO JIMENEZ,Tijuana,ricardo.jimenez1983@mail.com,2025-01-05,Referral,New
+691,Andres Perez,Guadalajara,andres.perez691@mail.com,2025-09-25,Referral,New
+2098,ALEJANDRO GOMEZ,Merida,alejandro.gomez2098@mail.com,2024-06-15,Organic,New
+1690,Ricardo Rodriguez,Guadalajara,ricardo.rodriguez1690@mail.com,2024-12-28,Email Marketing,New
+1351,Luis Rodriguez,Mexico City,luis.rodriguez1351@mail.com,2024-08-15,Marketplace Ads,New
+2124,Valentina Torres,Leon,valentina.torres2124@mail.com,2024-08-29,Marketplace Ads,Returning
+1831,Natalia Morales,Mexico City,Not specified,2025-04-20,Email Marketing,New
+1687,Valentina Aguilar,Not specified,valentina.aguilar1687@mail.com,2024-10-20,Email Marketing,Returning
+1693,Carmen Aguilar,Puebla,carmen.aguilar1693@mail.com,2025-02-07,Google Ads,VIP
+466,Jorge Lopez,Tijuana,jorge.lopez466@mail.com,2025-10-22,Social Media,New
+1188,Luis Aguilar,Toluca,luis.aguilar1188@mail.com,2025-08-11,Referral,New
+1192,Carmen Medina,Mexico City,carmen.medina1192@mail.com,2024-03-15,Referral,Inactive
+146,ANA MENDOZA,Not specified,ana.mendoza146@mail.com,2024-02-08,Google Ads,Returning
+325,Sofia Morales,Tijuana,sofia.morales325@mail.com,2024-09-26,Google Ads,Returning
+1763,Camila Hernandez,Merida,camila.hernandez1763@mail.com,2025-11-28,Referral,Returning
+707,Sofia Mendoza,Merida,sofia.mendoza707@mail.com,2025-04-02,Marketplace Ads,VIP
+715,Javier Diaz,Queretaro,javier.diaz715@mail.com,2025-06-18,Organic,Inactive
+1835,Francisco Ramirez,Puebla,francisco.ramirez1835@mail.com,2025-02-16,Email Marketing,Returning
+1112,Mariana Diaz,Queretaro,mariana.diaz1112@mail.com,2024-12-10,Google Ads,Returning
+902,Andrea Cruz,Cancun,andrea.cruz902@mail.com,2024-09-04,Google Ads,Inactive
+688,Not specified,Merida,daniela.rivera688@mail.com,2024-09-09,Referral,VIP
+1631,Monica Diaz,Queretaro,monica.diaz1631@mail.com,2025-10-23,Social Media,New
+1940,Pedro Vargas,Mexico City,pedro.vargas1940@mail.com,2024-10-26,Referral,VIP
+1825,Jose Ramirez,Mexico City,jose.ramirez1825@mail.com,2025-11-10,Social Media,New
+101,Pedro Gomez,Toluca,pedro.gomez101@mail.com,2024-02-12,Organic,Inactive
+291,Ana Gomez,Merida,ana.gomez291@mail.com,2024-02-25,Social Media,Returning
+879,Carlos Gomez,Monterrey,carlos.gomez879@mail.com,2024-10-16,Not specified,Returning
+1456,Jose Torres,Toluca,Not specified,2025-09-05,Email Marketing,Inactive
+392,Carmen Ramirez,Monterrey,carmen.ramirez392@mail.com,2024-05-06,Social Media,New
+87,Laura Castro,Toluca,laura.castro87@mail.com,2024-08-08,Organic,Returning
+1276,Fernando Rivera,Queretaro,fernando.rivera1276@mail.com,2024-07-23,Organic,New
+1524,Camila Garcia,Leon,camila.garcia1524@mail.com,2025-03-08,Google Ads,Inactive
+476,ELENA FLORES,Cancun,elena.flores476@mail.com,2024-03-31,Social Media,Returning
+1695,Lucia Castillo,Puebla,lucia.castillo1695@mail.com,2024-12-16,Marketplace Ads,Returning
+1296,JAVIER CHAVEZ,Tijuana,javier.chavez1296@mail.com,2024-09-21,Not specified,Returning
+1138,Jose Torres,Guadalajara,jose.torres1138@mail.com,2025-06-21,Email Marketing,Returning
+2073,Daniela Reyes,Puebla,daniela.reyes2073@mail.com,2025-11-14,Social Media,Returning
+1236,Andrea Hernandez,Merida,andrea.hernandez1236@mail.com,2024-08-09,Marketplace Ads,New
+833,JAVIER JIMENEZ,Monterrey,javier.jimenez833@mail.com,2024-10-09,Organic,Returning
+592,Maria Reyes,Monterrey,maria.reyes592@mail.com,2025-07-26,Social Media,Returning
+1621,Natalia Sanchez,Monterrey,natalia.sanchez1621@mail.com,2024-10-07,Organic,New
+1636,Ana Morales,Monterrey,ana.morales1636@mail.com,2025-12-26,Email Marketing,Returning
+110,Lucia Martinez,Puebla,lucia.martinez110@mail.com,2024-12-23,Not specified,Returning
+1161,Paula Medina,Monterrey,paula.medina1161@mail.com,2024-06-11,Organic,Returning
+223,Patricia Hernandez,Monterrey,patricia.hernandez223@mail.com,2024-11-17,Organic,New
+1053,Miguel Flores,Leon,MIGUEL.FLORES1053@MAIL.COM,2025-07-06,Marketplace Ads,New
+1312,Valentina Ramirez,Not specified,valentina.ramirez1312@mail.com,2024-09-14,Not specified,VIP
+254,LAURA VARGAS,Merida,laura.vargas254@mail.com,2025-04-01,Google Ads,Inactive
+1073,Miguel Morales,Toluca,miguel.morales1073@mail.com,2025-10-23,Marketplace Ads,New
+1620,DANIELA RAMOS,Puebla,daniela.ramos1620@mail.com,2024-12-16,Email Marketing,Inactive
+1493,Jose Ramirez,Leon,jose.ramirez1493@mail.com,2024-11-06,Email Marketing,New
+546,Roberto Diaz,Merida,roberto.diaz546@mail.com,2024-06-14,Email Marketing,New
+950,Pedro Perez,Puebla,pedro.perez950@mail.com,2024-07-22,Marketplace Ads,Returning
+1572,Victoria Mendoza,Toluca,victoria.mendoza1572@mail.com,2024-05-30,Organic,New
+844,Laura Medina,Tijuana,Not specified,2024-10-03,Social Media,New
+64,Fernando Reyes,Tijuana,fernando.reyes64@mail.com,2025-04-28,Google Ads,Returning
+414,Natalia Gomez,Merida,natalia.gomez414@mail.com,2024-11-28,Organic,Returning
+885,Patricia Ramirez,Cancun,patricia.ramirez885@mail.com,2025-04-10,Organic,New
+452,Andrea Rodriguez,Mexico City,andrea.rodriguez452@mail.com,2024-06-29,Google Ads,VIP
+1259,Daniela Torres,Tijuana,daniela.torres1259@mail.com,2025-08-09,Email Marketing,New
+657,MONICA GOMEZ,Merida,monica.gomez657@mail.com,2025-08-17,Social Media,VIP
+1880,Roberto Gomez,Guadalajara,ROBERTO.GOMEZ1880@MAIL.COM,2025-12-18,Organic,New
+1582,Victoria Mendoza,Puebla,Not specified,2024-08-20,Social Media,Returning
+1487,Manuel Ramirez,Guadalajara,Not specified,2025-03-01,Google Ads,New
+1486,Carlos Mendoza,Toluca,carlos.mendoza1486@mail.com,2025-08-09,Email Marketing,New
+1328,Elena Castro,Not specified,elena.castro1328@mail.com,2025-07-24,Not specified,New
+78,Natalia Vargas,Queretaro,natalia.vargas78@mail.com,2025-10-15,Referral,New
+2070,Andres Aguilar,Puebla,andres.aguilar2070@mail.com,2025-11-20,Referral,Returning
+870,Ricardo Martinez,Not specified,ricardo.martinez870@mail.com,2025-10-19,Email Marketing,Returning
+451,Andres Hernandez,Leon,andres.hernandez451@mail.com,2024-06-12,Marketplace Ads,Inactive
+1020,Ricardo Torres,Guadalajara,ricardo.torres1020@mail.com,2024-12-18,Not specified,New
+1561,Monica Castillo,Toluca,Not specified,2025-03-04,Social Media,Returning
+1980,Lucia Chavez,Monterrey,lucia.chavez1980@mail.com,2024-08-27,Google Ads,Returning
+697,Miguel Diaz,Queretaro,miguel.diaz697@mail.com,2025-10-02,Social Media,VIP
+1742,GABRIELA JIMENEZ,Cancun,gabriela.jimenez1742@mail.com,2024-08-16,Not specified,Inactive
+812,Isabella Lopez,Queretaro,Not specified,2024-10-07,Social Media,Inactive
+911,Sofia Ramirez,Guadalajara,sofia.ramirez911@mail.com,2024-12-31,Organic,Returning
+1522,Carmen Gomez,Queretaro,carmen.gomez1522@mail.com,2025-11-30,Organic,New
+1050,Daniela Garcia,Puebla,DANIELA.GARCIA1050@MAIL.COM,2025-04-03,Social Media,Inactive
+506,Jorge Aguilar,Tijuana,jorge.aguilar506@mail.com,2025-10-03,Social Media,Returning
+406,SERGIO CASTILLO,Tijuana,sergio.castillo406@mail.com,2024-08-31,Referral,Returning
+184,Eduardo Vargas,Queretaro,eduardo.vargas184@mail.com,2024-06-06,Marketplace Ads,Returning
+1718,Andrea Gomez,Cancun,andrea.gomez1718@mail.com,2024-09-21,Google Ads,Returning
+610,Francisco Ramos,Guadalajara,francisco.ramos610@mail.com,2025-07-20,Google Ads,New
+2034,Pedro Cruz,Tijuana,pedro.cruz2034@mail.com,2025-12-14,Email Marketing,Returning
+1969,Carlos Medina,Monterrey,carlos.medina1969@mail.com,2025-02-19,Social Media,New
+21,Miguel Vargas,Leon,miguel.vargas21@mail.com,2024-03-15,Social Media,Returning
+1426,Carmen Diaz,Not specified,carmen.diaz1426@mail.com,2025-03-12,Marketplace Ads,Inactive
+1591,Luis Vasquez,Leon,luis.vasquez1591@mail.com,2024-04-10,Google Ads,New
+328,Monica Torres,Toluca,monica.torres328@mail.com,2024-12-22,Not specified,Inactive
+1875,Mariana Reyes,Tijuana,mariana.reyes1875@mail.com,2024-04-22,Organic,VIP
+267,Andrea Jimenez,Toluca,andrea.jimenez267@mail.com,2025-12-04,Not specified,New
+1891,CARLOS RODRIGUEZ,Monterrey,carlos.rodriguez1891@mail.com,2024-02-01,Email Marketing,New
+1757,Monica Perez,Toluca,monica.perez1757@mail.com,2025-02-24,Google Ads,Returning
+866,Pedro Lopez,Guadalajara,pedro.lopez866@mail.com,2024-10-09,Email Marketing,New
+2152,Elena Mendoza,Cancun,elena.mendoza2152@mail.com,2025-10-18,Referral,New
+490,Carmen Flores,Tijuana,carmen.flores490@mail.com,2025-09-06,Marketplace Ads,New
+607,Sergio Castro,Tijuana,sergio.castro607@mail.com,2025-04-05,Email Marketing,New
+1739,FERNANDO VARGAS,Guadalajara,fernando.vargas1739@mail.com,2024-12-27,Referral,New
+153,Andres Gutierrez,Monterrey,andres.gutierrez153@mail.com,2025-03-28,Social Media,Returning
+2196,Isabella Lopez,Cancun,isabella.lopez2196@mail.com,2025-12-31,Email Marketing,Returning
+270,Maria Torres,Guadalajara,maria.torres270@mail.com,2024-10-03,Email Marketing,Returning
+97,Natalia Martinez,Guadalajara,natalia.martinez97@mail.com,2025-02-14,Email Marketing,New
+965,Victoria Rivera,Leon,victoria.rivera965@mail.com,2024-06-12,Google Ads,New
+1800,Sergio Vargas,Puebla,sergio.vargas1800@mail.com,2025-12-16,Marketplace Ads,Returning
+872,Camila Ramirez,Queretaro,camila.ramirez872@mail.com,2025-06-13,Marketplace Ads,Returning
+1573,Pedro Castro,Monterrey,pedro.castro1573@mail.com,2025-06-24,Email Marketing,New
+533,Victoria Aguilar,Queretaro,victoria.aguilar533@mail.com,2025-09-09,Google Ads,Returning
+1068,MIGUEL HERNANDEZ,Guadalajara,miguel.hernandez1068@mail.com,2025-11-11,Google Ads,Returning
+1100,Natalia Vasquez,Monterrey,natalia.vasquez1100@mail.com,2024-02-22,Google Ads,Inactive
+2126,Paula Sanchez,Mexico City,Not specified,2025-09-20,Email Marketing,New
+716,Monica Chavez,Leon,monica.chavez716@mail.com,2025-10-30,Marketplace Ads,Returning
+1539,DIEGO GONZALEZ,Puebla,diego.gonzalez1539@mail.com,2025-01-24,Email Marketing,New
+470,Sofia Rivera,Monterrey,sofia.rivera470@mail.com,2024-05-04,Social Media,Returning
+565,Victoria Garcia,Merida,victoria.garcia565@mail.com,2024-02-15,Organic,Returning
+1799,Daniela Morales,Merida,daniela.morales1799@mail.com,2025-02-18,Email Marketing,Returning
+462,Natalia Gonzalez,Guadalajara,natalia.gonzalez462@mail.com,2024-07-28,Google Ads,Inactive
+1278,Diego Medina,Leon,diego.medina1278@mail.com,2025-03-23,Organic,Returning
+1796,Lucia Diaz,Monterrey,lucia.diaz1796@mail.com,2025-08-20,Referral,New
+1870,Roberto Garcia,Queretaro,roberto.garcia1870@mail.com,2024-10-19,Organic,VIP
+1394,Natalia Sanchez,Cancun,natalia.sanchez1394@mail.com,2024-10-04,Organic,Returning
+1346,Natalia Garcia,Mexico City,natalia.garcia1346@mail.com,2025-07-29,Marketplace Ads,Returning
+696,Daniela Castro,Puebla,daniela.castro696@mail.com,2024-08-03,Email Marketing,New
+1176,Ricardo Castro,Toluca,ricardo.castro1176@mail.com,2025-05-25,Google Ads,Returning
+1753,Andrea Jimenez,Leon,ANDREA.JIMENEZ1753@MAIL.COM,2025-10-01,Not specified,Inactive
+929,Lucia Rodriguez,Merida,lucia.rodriguez929@mail.com,2025-05-18,Referral,Returning
+1215,Camila Vargas,Guadalajara,camila.vargas1215@mail.com,2024-04-20,Not specified,Inactive
+1373,Alejandro Medina,Toluca,alejandro.medina1373@mail.com,2024-07-12,Organic,Returning
+244,Natalia Vasquez,Monterrey,natalia.vasquez244@mail.com,2024-09-26,Organic,Returning
+1680,Sofia Vasquez,Toluca,sofia.vasquez1680@mail.com,2024-02-03,Email Marketing,Returning
+1313,Manuel Gutierrez,Tijuana,manuel.gutierrez1313@mail.com,2025-05-21,Email Marketing,New
+649,Jose Gonzalez,Merida,jose.gonzalez649@mail.com,2024-10-14,Google Ads,Returning
+314,Javier Reyes,Merida,javier.reyes314@mail.com,2025-05-08,Email Marketing,New
+156,Roberto Cruz,Tijuana,roberto.cruz156@mail.com,2025-11-30,Marketplace Ads,VIP
+1304,Miguel Jimenez,Not specified,miguel.jimenez1304@mail.com,2025-05-04,Referral,New
+1151,Roberto Sanchez,Toluca,roberto.sanchez1151@mail.com,2024-05-28,Social Media,New
+1802,Monica Sanchez,Puebla,Not specified,2024-10-20,Organic,Returning
+1047,Paula Lopez,Puebla,paula.lopez1047@mail.com,2025-10-13,Marketplace Ads,Inactive
+1641,Paula Castillo,Monterrey,paula.castillo1641@mail.com,2025-03-31,Referral,New
+1307,Ana Torres,Tijuana,ana.torres1307@mail.com,2024-10-07,Marketplace Ads,VIP
+1928,SERGIO HERNANDEZ,Queretaro,sergio.hernandez1928@mail.com,2024-11-16,Marketplace Ads,New
+1496,Daniela Ortiz,Puebla,daniela.ortiz1496@mail.com,2025-07-23,Referral,Returning
+26,Camila Vargas,Guadalajara,camila.vargas26@mail.com,2025-02-20,Email Marketing,Returning
+16,Gabriela Aguilar,Puebla,gabriela.aguilar16@mail.com,2025-07-03,Organic,New
+1322,Mariana Cruz,Queretaro,mariana.cruz1322@mail.com,2024-03-09,Organic,New
+884,Manuel Castillo,Toluca,manuel.castillo884@mail.com,2024-04-24,Google Ads,Inactive
+1361,LUIS RODRIGUEZ,Tijuana,luis.rodriguez1361@mail.com,2025-11-24,Not specified,New
+1845,JOSE TORRES,Leon,jose.torres1845@mail.com,2024-06-30,Social Media,Returning
+1613,Jorge Garcia,Guadalajara,jorge.garcia1613@mail.com,2024-06-24,Email Marketing,New
+498,Jorge Gutierrez,Toluca,jorge.gutierrez498@mail.com,2025-06-02,Social Media,Returning
+516,Carlos Medina,Queretaro,Not specified,2024-12-26,Organic,Returning
+1479,Mariana Ortiz,Monterrey,mariana.ortiz1479@mail.com,2024-12-28,Email Marketing,VIP
+1412,Camila Castillo,Monterrey,camila.castillo1412@mail.com,2025-12-30,Email Marketing,New
+1096,Juan Martinez,Monterrey,juan.martinez1096@mail.com,2025-06-25,Organic,Returning
+543,MONICA TORRES,Tijuana,monica.torres543@mail.com,2025-08-28,Not specified,Returning
+634,Pedro Jimenez,Leon,pedro.jimenez634@mail.com,2025-03-01,Organic,Inactive
+432,Lucia Garcia,Leon,LUCIA.GARCIA432@MAIL.COM,2024-11-19,Email Marketing,Returning
+729,Camila Rodriguez,Mexico City,camila.rodriguez729@mail.com,2025-12-01,Organic,New
+1289,JORGE GONZALEZ,Mexico City,jorge.gonzalez1289@mail.com,2025-03-04,Organic,New
+317,Fernando Martinez,Cancun,fernando.martinez317@mail.com,2025-05-08,Google Ads,New
+1921,Jose Mendoza,Queretaro,jose.mendoza1921@mail.com,2025-01-04,Not specified,New
+1338,Carmen Lopez,Not specified,carmen.lopez1338@mail.com,2025-10-08,Email Marketing,Returning
+320,Maria Vasquez,Tijuana,maria.vasquez320@mail.com,2025-01-14,Social Media,Returning
+1032,Andres Chavez,Queretaro,andres.chavez1032@mail.com,2024-07-18,Email Marketing,VIP
+2026,Diego Vargas,Guadalajara,diego.vargas2026@mail.com,2024-05-24,Organic,VIP
+2190,SERGIO DIAZ,Guadalajara,sergio.diaz2190@mail.com,2025-04-15,Google Ads,Returning
+1889,Roberto Vargas,Puebla,roberto.vargas1889@mail.com,2025-10-01,Google Ads,Inactive
+1528,Carlos Mendoza,Queretaro,carlos.mendoza1528@mail.com,2024-02-05,Google Ads,New
+754,Lucia Flores,Puebla,lucia.flores754@mail.com,2025-05-20,Organic,New
+563,Camila Cruz,Monterrey,Not specified,2025-01-13,Social Media,Returning
+669,Eduardo Medina,Tijuana,eduardo.medina669@mail.com,2025-09-10,Google Ads,New
+253,Elena Vasquez,Monterrey,elena.vasquez253@mail.com,2024-02-29,Google Ads,New
+358,Miguel Ramirez,Leon,miguel.ramirez358@mail.com,2025-07-26,Referral,Returning
+1279,MANUEL GARCIA,Queretaro,manuel.garcia1279@mail.com,2025-03-11,Social Media,New
+1301,Jorge Ortiz,Mexico City,jorge.ortiz1301@mail.com,2025-04-17,Email Marketing,New
+1203,Jorge Vargas,Queretaro,Not specified,2025-01-26,Email Marketing,Returning
+130,Jose Morales,Toluca,jose.morales130@mail.com,2024-11-05,Organic,New
+145,Manuel Hernandez,Monterrey,manuel.hernandez145@mail.com,2024-06-10,Organic,Returning
+961,Francisco Castro,Toluca,francisco.castro961@mail.com,2025-02-12,Marketplace Ads,Returning
+906,Carlos Flores,Guadalajara,carlos.flores906@mail.com,2025-12-27,Organic,VIP
+1097,Raul Castillo,Not specified,raul.castillo1097@mail.com,2025-06-20,Organic,New
+236,Javier Vargas,Monterrey,javier.vargas236@mail.com,2025-12-06,Not specified,New
+1062,Manuel Rodriguez,Toluca,manuel.rodriguez1062@mail.com,2025-04-07,Google Ads,Returning

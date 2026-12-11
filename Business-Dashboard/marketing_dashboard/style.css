@@ -1,0 +1,19 @@
+html, body { height: 100%; overflow: hidden; }
+body { background:#F8FAFC; font-family:'Inter',system-ui,-apple-system,sans-serif; }
+.card { background:#fff; border:1px solid #E2E8F0; border-radius:0.9rem; box-shadow:0 1px 2px rgba(0,0,0,0.02); }
+.tabbtn { transition:all .15s ease; }
+.tabbtn.active { background:#2563EB; color:#fff; box-shadow:0 2px 6px rgba(37,99,235,.3); }
+.tabbtn:not(.active) { background:#fff; color:#475569; border:1px solid #E2E8F0; }
+.tabbtn:not(.active):hover { background:#F1F5F9; border-color:#CBD5E1; }
+#methodPanel { transform: translateY(-8px); opacity:0; pointer-events:none; transition:all .15s ease; }
+#methodPanel.show { transform: translateY(0); opacity:1; pointer-events:auto; }
+@media (max-width: 1024px), (max-height: 640px) {
+  html, body { height: auto; overflow: auto; }
+  body { height: auto !important; }
+  body > section.grid { grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); }
+  main { flex-direction: column; }
+  main > nav { width: 100%; }
+  main > div { flex: none !important; }
+  main > div.card { height: 420px; }
+  main > div:last-child > .card { flex: none; height: 260px; }
+}
