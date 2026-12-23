@@ -22,16 +22,16 @@
     </div>
     <nav class="flex items-center gap-1.5">
       <a href="index.html" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-blue-50 text-blue-600">Marketing</a>
-      <a href="ceo.html" class="text-xs font-medium px-3 py-1.5 rounded-lg text-slate-500 hover:bg-slate-50">CEO</a>
-      <a href="cfo.html" class="text-xs font-medium px-3 py-1.5 rounded-lg text-slate-500 hover:bg-slate-50">CFO</a>
-      <a href="coo.html" class="text-xs font-medium px-3 py-1.5 rounded-lg text-slate-500 hover:bg-slate-50">COO</a>
+      <a href="../ceo/index.html" class="text-xs font-medium px-3 py-1.5 rounded-lg text-slate-500 hover:bg-slate-50">CEO</a>
+      <a href="../cfo/index.html" class="text-xs font-medium px-3 py-1.5 rounded-lg text-slate-500 hover:bg-slate-50">CFO</a>
+      <a href="../coo/index.html" class="text-xs font-medium px-3 py-1.5 rounded-lg text-slate-500 hover:bg-slate-50">COO</a>
       <button onclick="document.getElementById('methodPanel').classList.toggle('show')" class="ml-2 w-7 h-7 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-500 text-xs flex items-center justify-center">
         <i class="fa-solid fa-info"></i>
       </button>
     </nav>
     <div id="methodPanel" class="absolute right-5 top-11 w-96 card p-4 text-xs text-slate-500 leading-relaxed shadow-xl">
       <p class="font-semibold text-slate-700 mb-1"><i class="fa-solid fa-circle-info mr-1 text-blue-600"></i>Methodology</p>
-      <code>conversions</code> in <code>marketing_campaigns.csv</code> counts campaign-level events (<span id="methodConvCount">…</span>), not unique customers. Blended CAC and revenue per customer instead cross <code>customers.csv</code> with <code>sales.csv</code> (<span id="methodCustCount">…</span> real customers, real revenue), grouping campaign channels into the same buckets as <code>acquisition_channel</code> (Meta Ads + TikTok Ads + Influencers → "Social Media"). This avoids mixing units and gives an honest, comparable ratio. Revenue is not margin, so this is not a true lifetime value.
+      <code>conversions</code> in <code>marketing_campaigns.csv</code> counts campaign-level events (<span id="methodConvCount">…</span>), not unique customers. Blended CAC and revenue per customer instead cross <code>customers.csv</code> with <code>sales.csv</code> (<span id="methodCustCount">…</span> real customers, real revenue), grouping campaign channels into the same buckets as <code>acquisition_channel</code> (Meta Ads + TikTok Ads + Influencers → "Social Media"). This avoids mixing units and gives an honest, comparable ratio. Revenue is not margin, so this is not a true lifetime value. Blended CAC assumes that all campaign spend went into acquiring these paid customers, so read it as an upper bound. Ratios such as conversion rate use only campaigns that have both values.
     </div>
   </header>
 
@@ -91,14 +91,6 @@
           <option value="all">All channels</option>
         </select>
         <span id="trendFilterNote" class="text-[10px] text-slate-400 leading-snug px-0.5"></span>
-      </div>
-
-      <div id="channelFilters" class="hidden flex-col gap-1.5 mt-1 pt-2.5 border-t border-slate-200 text-[11px]">
-        <span class="text-[10px] font-semibold text-slate-400 uppercase tracking-wide px-0.5 flex items-center gap-1"><i class="fa-solid fa-calendar text-[9px]"></i>Month</span>
-        <select id="filterMonth" class="border border-slate-200 rounded-md px-1.5 py-1 bg-white text-slate-600 w-full focus:outline-none focus:ring-1 focus:ring-blue-400">
-          <option value="all">All months</option>
-        </select>
-        <span id="channelFilterNote" class="text-[10px] text-slate-400 leading-snug px-0.5"></span>
       </div>
 
       <div id="costFilters" class="hidden flex-col gap-1.5 mt-1 pt-2.5 border-t border-slate-200 text-[11px]">
