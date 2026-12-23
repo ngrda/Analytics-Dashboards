@@ -19,7 +19,7 @@ The browser opens at http://localhost:8000/marketing_dashboard/index.html. Don't
 ## Views
 
 - **Trend:** spend vs. conversions by month (or by day within a month), cost per conversion and spend mix. Filter by month and channel.
-- **Channel:** CAC vs. revenue per customer, return on CAC and customers acquired. Filter by month.
+- **Channel:** all-time CAC vs. revenue per customer, return on CAC and customers acquired, for labeled channels.
 - **Funnel:** impressions, clicks, leads and conversions, plus monthly CTR and conversion rate.
 - **Weekday:** conversion rate, cost per conversion and spend by day of the week.
 - **Top Camp.:** the 15 campaigns with most conversions, or all matches when filtered.
@@ -43,7 +43,6 @@ Place the three files in `data/clean/` at the repository root. To update the das
 - Dates use the `YYYY-MM-DD` format.
 - Campaigns without a numeric `spend` are skipped.
 - Campaigns without a date count in totals but not in time-based charts.
-- Monthly filtering of customers and sales only works if those files have a recognized date column, such as `date`, `signup_date` or `order_date`.
 
 ## How the metrics work
 
@@ -52,6 +51,13 @@ Place the three files in `data/clean/` at the repository root. To update the das
 - **Paid customers:** customers with an acquisition channel other than `Organic` or `Referral`.
 - **Channel grouping:** Meta Ads, TikTok Ads and Influencers are grouped as `Social Media` to match customer data.
 - **Conversions:** campaign events, not unique customers.
+- **Ratios:** conversion rate, CTR and cost per conversion use only campaigns that have both values. Cost per lead by channel is total spend divided by total leads.
+
+## Limitations
+
+- Blended CAC assumes all campaign spend acquired the paid customers in `customers.csv`.
+- Channel results are all-time only: many `signup_date` values are later than the customer's first purchase, so they cannot define monthly cohorts.
+- Customers with no channel label count in the blended figures but not in the channel comparison.
 
 ## Structure
 
