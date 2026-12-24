@@ -12,7 +12,9 @@ body { background:#F8FAFC; font-family:'Inter',system-ui,-apple-system,sans-seri
   body { height: auto !important; }
   body > section.grid { grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); }
   main { flex-direction: column; }
-  main > nav { width: 100%; }
+  main > nav { width: 100% !important; }
+  header { height: auto; flex-wrap: wrap; row-gap: 6px; padding-top: 8px; padding-bottom: 8px; }
+  #methodPanel { max-width: calc(100vw - 2.5rem); }
   main > div { flex: none !important; }
   main > div.card { height: 420px; }
   main > div:last-child > .card { flex: none; height: 260px; }
