@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Novastyle — CEO Overview</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="flex flex-col h-screen">
+
+  <!-- Header -->
+  <header class="h-12 shrink-0 flex items-center justify-between px-5 border-b border-slate-200 bg-white relative z-20">
+    <div class="flex items-center gap-2.5">
+      <div class="w-7 h-7 rounded-lg bg-blue-600 flex items-center justify-center text-white font-bold text-xs shadow shadow-blue-200">N</div>
+      <span class="font-bold text-slate-800 text-sm">Novastyle</span>
+      <span class="text-slate-300 text-xs">|</span>
+      <span class="text-slate-500 text-xs font-medium">CEO Overview</span>
+    </div>
+    <nav class="flex items-center gap-1.5">
+      <a href="../marketing_dashboard/index.html" class="text-xs font-medium px-3 py-1.5 rounded-lg text-slate-500 hover:bg-slate-50">Marketing</a>
+      <a href="index.html" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-blue-50 text-blue-600">CEO</a>
+      <a href="../cfo/index.html" class="text-xs font-medium px-3 py-1.5 rounded-lg text-slate-500 hover:bg-slate-50">CFO</a>
+      <a href="../coo/index.html" class="text-xs font-medium px-3 py-1.5 rounded-lg text-slate-500 hover:bg-slate-50">COO</a>
+      <button onclick="document.getElementById('methodPanel').classList.toggle('show')" class="ml-2 w-7 h-7 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-500 text-xs flex items-center justify-center">
+        <i class="fa-solid fa-info"></i>
+      </button>
+    </nav>
+    <div id="methodPanel" class="absolute right-5 top-11 w-[26rem] card p-4 text-xs text-slate-500 leading-relaxed shadow-xl">
+      <p class="font-semibold text-slate-700 mb-1"><i class="fa-solid fa-circle-info mr-1 text-blue-600"></i>Methodology</p>
+      <p class="mb-1.5">Every figure compares the selected period with the same number of months right before it. Revenue comes from <code>sales.csv</code> (<span id="methodOrders">…</span> orders). Costs come from <code>costs.csv</code>.</p>
+      <p class="mb-1.5"><b>Net revenue (est.)</b> subtracts cancelled and returned orders found in <code>operations.csv</code>; orders without that data are not deducted. <b>Cost / revenue</b> is all costs over gross revenue. No product margin is shown because the data has no cost of goods sold.</p>
+      <p class="mb-1.5"><b>Active customers</b> bought at least once in the period. <b>Retention</b> is the share of the previous period's customers who bought again. Customers are counted from orders, not from <code>signup_date</code>, which is later than the first purchase for most customers. Segments are current labels, not history. <b>Delayed</b> uses <code>shipping_status</code>, which does not always match <code>delay_days</code>.</p>
+      <p class="mb-1.5"><b>Returned / cancelled / delayed</b> come from <code>operations.csv</code>, which covers <span id="methodOpsPct">…</span> of orders; rates use only those orders.</p>
+      <p class="mb-1.5"><b>Month filter:</b> picking a month compares it with the month before. Growth and Customers then show daily lines; Costs compares the key figures; trends that need several months show the 12 months ending in the chosen month. Costs are monthly, and retention is not shown for a single month.</p>
+      <p class="mb-1.5">Cost lines labeled "Not specified" are assigned to the one area of the same cost type missing that month: <span id="methodReclass">…</span>.</p>
+      <p>Total costs are <span id="methodCostRatio">…</span>x total revenue in these files, so costs exceed sales. Costs here are also much lower than campaign spend in <code>marketing_campaigns.csv</code>, so the two sources don't reconcile. There is no NPS data; returns, cancellations and delays are the customer-experience signals.</p>
+    </div>
+  </header>
+
+  <!-- KPI strip (computed automatically from the CSVs at load time) -->
+  <section class="shrink-0 grid grid-cols-6 gap-2.5 px-5 pt-3">
+    <div id="kpiRevenueCard" class="card px-3 py-2">
+      <span class="text-[10px] font-semibold text-slate-400 uppercase tracking-wide">Gross Revenue</span>
+      <div id="kpiRevenue" class="text-lg font-bold text-slate-900">…</div>
+      <div id="kpiRevenueDelta" class="text-[10px] font-semibold leading-tight">&nbsp;</div>
+    </div>
+    <div id="kpiGMCard" class="card px-3 py-2">
+      <span class="text-[10px] font-semibold text-slate-400 uppercase tracking-wide">Net Revenue (est.)</span>
+      <div id="kpiGM" class="text-lg font-bold text-slate-900">…</div>
+      <div id="kpiGMDelta" class="text-[10px] font-semibold leading-tight">&nbsp;</div>
+    </div>
+    <div id="kpiOpCard" class="card px-3 py-2">
+      <span class="text-[10px] font-semibold text-slate-400 uppercase tracking-wide">Cost / Revenue</span>
+      <div id="kpiOp" class="text-lg font-bold text-slate-900">…</div>
+      <div id="kpiOpDelta" class="text-[10px] font-semibold leading-tight">&nbsp;</div>
+    </div>
+    <div id="kpiActiveCard" class="card px-3 py-2">
+      <span class="text-[10px] font-semibold text-slate-400 uppercase tracking-wide">Active Customers</span>
+      <div id="kpiActive" class="text-lg font-bold text-slate-900">…</div>
+      <div id="kpiActiveDelta" class="text-[10px] font-semibold leading-tight">&nbsp;</div>
+    </div>
+    <div id="kpiAOVCard" class="card px-3 py-2">
+      <span class="text-[10px] font-semibold text-slate-400 uppercase tracking-wide">Avg Order Value</span>
+      <div id="kpiAOV" class="text-lg font-bold text-slate-900">…</div>
+      <div id="kpiAOVDelta" class="text-[10px] font-semibold leading-tight">&nbsp;</div>
+    </div>
+    <div id="kpiBadCard" class="card px-3 py-2">
+      <span class="text-[10px] font-semibold text-slate-400 uppercase tracking-wide">Returned / Cancelled</span>
+      <div id="kpiBad" class="text-lg font-bold text-slate-900">…</div>
+      <div id="kpiBadDelta" class="text-[10px] font-semibold leading-tight">&nbsp;</div>
+    </div>
+  </section>
+
+  <!-- Insight bar (cycling) -->
+  <section class="shrink-0 mx-5 mt-2.5 min-h-8 py-1 rounded-lg bg-gradient-to-r from-blue-50 to-indigo-50 border-l-4 border-blue-600 flex items-center px-3 overflow-hidden">
+    <i class="fa-solid fa-lightbulb text-blue-600 text-xs mr-2 shrink-0"></i>
+    <p id="insightText" class="text-blue-900 text-xs font-medium leading-snug transition-opacity duration-200"></p>
+  </section>
+
+  <!-- Main area -->
+  <main class="flex-1 min-h-0 flex gap-3 px-5 py-3">
+
+    <!-- Sidebar: view switcher + period -->
+    <nav class="w-36 shrink-0 flex flex-col gap-1.5">
+      <button class="tabbtn active text-xs font-semibold rounded-lg py-2.5 px-3 text-left flex items-center gap-2" data-tab="growth"><i class="fa-solid fa-arrow-trend-up w-3.5 text-center"></i>Growth</button>
+      <button class="tabbtn text-xs font-semibold rounded-lg py-2.5 px-3 text-left flex items-center gap-2" data-tab="margin"><i class="fa-solid fa-percent w-3.5 text-center"></i>Costs</button>
+      <button class="tabbtn text-xs font-semibold rounded-lg py-2.5 px-3 text-left flex items-center gap-2" data-tab="customers"><i class="fa-solid fa-users w-3.5 text-center"></i>Customers</button>
+      <button class="tabbtn text-xs font-semibold rounded-lg py-2.5 px-3 text-left flex items-center gap-2" data-tab="mix"><i class="fa-solid fa-layer-group w-3.5 text-center"></i>Mix</button>
+      <button class="tabbtn text-xs font-semibold rounded-lg py-2.5 px-3 text-left flex items-center gap-2" data-tab="flags"><i class="fa-solid fa-flag w-3.5 text-center"></i>Red flags</button>
+
+      <div class="flex flex-col gap-1.5 mt-1 pt-2.5 border-t border-slate-200 text-[11px]">
+        <span class="text-[10px] font-semibold text-slate-400 uppercase tracking-wide px-0.5 flex items-center gap-1"><i class="fa-solid fa-calendar text-[9px]"></i>Period</span>
+        <select id="filterLength" class="border border-slate-200 rounded-md px-1.5 py-1 bg-white text-slate-600 w-full focus:outline-none focus:ring-1 focus:ring-blue-400">
+          <option value="12" selected>Last 12 months</option>
+          <option value="6">Last 6 months</option>
+          <option value="3">Last 3 months</option>
+        </select>
+        <span class="text-[9px] text-slate-400 px-0.5">Ending</span>
+        <select id="filterEnd" class="border border-slate-200 rounded-md px-1.5 py-1 bg-white text-slate-600 w-full focus:outline-none focus:ring-1 focus:ring-blue-400"></select>
+        <span class="text-[10px] font-semibold text-slate-400 uppercase tracking-wide px-0.5 flex items-center gap-1 mt-1"><i class="fa-solid fa-calendar-day text-[9px]"></i>Month</span>
+        <select id="filterMonth" class="border border-slate-200 rounded-md px-1.5 py-1 bg-white text-slate-600 w-full focus:outline-none focus:ring-1 focus:ring-blue-400">
+          <option value="">Whole period</option>
+        </select>
+        <span id="periodNote" class="text-[10px] text-slate-400 leading-snug px-0.5"></span>
+      </div>
+    </nav>
+
+    <!-- Stage (main chart / scorecard) -->
+    <div class="card p-4 flex flex-col min-h-0" style="flex:1.7">
+      <div class="flex items-center justify-between shrink-0 mb-2">
+        <div>
+          <h3 id="stageTitle" class="font-bold text-slate-800 text-sm"></h3>
+          <p id="stageSub" class="text-[11px] text-slate-400"></p>
+        </div>
+        <span id="stageBadge" class="text-[10px] font-semibold px-2 py-1 rounded-full border"></span>
+      </div>
+      <div class="flex-1 min-h-0 relative">
+        <canvas id="mainChart" class="absolute inset-0"></canvas>
+        <div id="tableWrap" class="absolute inset-0 overflow-y-auto hidden">
+          <table class="w-full text-xs">
+            <thead class="sticky top-0 bg-white z-10">
+              <tr class="text-left text-slate-400 text-[10px] uppercase border-b border-slate-100">
+                <th class="py-1.5 px-2">Metric</th><th class="py-1.5 px-2">Current</th><th class="py-1.5 px-2">Previous</th>
+                <th class="py-1.5 px-2">Change</th><th class="py-1.5 px-2">Status</th><th class="py-1.5 px-2">Rule</th>
+              </tr>
+            </thead>
+            <tbody id="flagsBody" class="divide-y divide-slate-50"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right panel: subgraphs -->
+    <div class="flex flex-col gap-2.5 min-h-0" style="flex:1">
+      <div class="card p-3 flex-1 min-h-0 flex flex-col">
+        <h4 id="sub1Title" class="text-[10px] font-bold text-slate-500 uppercase mb-1 shrink-0"></h4>
+        <div class="flex-1 min-h-0 relative"><canvas id="sub1" class="absolute inset-0"></canvas></div>
+      </div>
+      <div class="card p-3 flex-1 min-h-0 flex flex-col">
+        <h4 id="sub2Title" class="text-[10px] font-bold text-slate-500 uppercase mb-1 shrink-0"></h4>
+        <div class="flex-1 min-h-0 relative"><canvas id="sub2" class="absolute inset-0"></canvas></div>
+      </div>
+    </div>
+  </main>
+
+<script src="main.js"></script>
+</body>
+</html>
